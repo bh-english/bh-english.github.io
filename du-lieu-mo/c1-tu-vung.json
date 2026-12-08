@@ -1,0 +1,7773 @@
+{
+ "_giayPhep": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Danh sách từ C1 dựa trên Octanove Vocabulary Profile C1/C2 1.0 (Octanove Labs, CC BY-SA 4.0); IPA chuyển từ CMU Pronouncing Dictionary (Copyright (C) 1993-2015 Carnegie Mellon University, BSD); nghĩa tiếng Việt do BH English biên soạn. Đã chỉnh sửa: loại 2 từ, thêm IPA và nghĩa.",
+ "tu": [
+  {
+   "en": "mechanism",
+   "ipa": "/ˈmekəˌnɪzəm/",
+   "loai": "danh từ",
+   "vi": [
+    "cơ chế, cách thức vận hành",
+    "bộ phận máy, cơ cấu (máy móc)"
+   ]
+  },
+  {
+   "en": "criteria",
+   "ipa": "/kraɪˈtɪriə/",
+   "loai": "danh từ",
+   "vi": [
+    "các tiêu chí, các tiêu chuẩn (để đánh giá, lựa chọn)"
+   ]
+  },
+  {
+   "en": "premise",
+   "ipa": "/ˈpremɪs/",
+   "loai": "danh từ",
+   "vi": [
+    "tiền đề, giả định ban đầu",
+    "(premises) cơ sở, khuôn viên (của công ty, cửa hàng)"
+   ]
+  },
+  {
+   "en": "coverage",
+   "ipa": "/ˈkʌvərədʒ/",
+   "loai": "danh từ",
+   "vi": [
+    "phạm vi bảo hiểm",
+    "sự đưa tin (của báo chí, truyền hình)",
+    "vùng phủ sóng"
+   ]
+  },
+  {
+   "en": "isolate",
+   "ipa": "/ˈaɪsəˌleɪt/",
+   "loai": "động từ",
+   "vi": [
+    "cô lập, tách biệt",
+    "cách ly",
+    "xác định riêng, tách riêng (vấn đề, nguyên nhân)"
+   ]
+  },
+  {
+   "en": "hence",
+   "ipa": "/hens/",
+   "loai": "trạng từ",
+   "vi": [
+    "vì thế, do đó (trang trọng)"
+   ]
+  },
+  {
+   "en": "cite",
+   "ipa": "/saɪt/",
+   "loai": "động từ",
+   "vi": [
+    "trích dẫn, dẫn nguồn",
+    "nêu ra (làm ví dụ, lý do)"
+   ]
+  },
+  {
+   "en": "clinical",
+   "ipa": "/ˈklɪnəkəl/",
+   "loai": "tính từ",
+   "vi": [
+    "(thuộc) lâm sàng",
+    "lạnh lùng, khô khan, thiếu cảm xúc"
+   ]
+  },
+  {
+   "en": "whilst",
+   "ipa": "/waɪlst/",
+   "loai": "liên từ",
+   "vi": [
+    "trong khi",
+    "trong khi đó, còn (diễn tả sự đối lập)"
+   ],
+   "anhAnh": "while"
+  },
+  {
+   "en": "constraint",
+   "ipa": "/kənˈstreɪnt/",
+   "loai": "danh từ",
+   "vi": [
+    "sự hạn chế, giới hạn",
+    "sự kiềm chế"
+   ]
+  },
+  {
+   "en": "diversity",
+   "ipa": "/dɪˈvɜːrsɪti/",
+   "loai": "danh từ",
+   "vi": [
+    "sự đa dạng"
+   ]
+  },
+  {
+   "en": "allege",
+   "ipa": "/əˈledʒ/",
+   "loai": "động từ",
+   "vi": [
+    "cáo buộc, cho rằng (khi chưa có bằng chứng)"
+   ]
+  },
+  {
+   "en": "comprise",
+   "ipa": "/kəmˈpraɪz/",
+   "loai": "động từ",
+   "vi": [
+    "gồm có, bao gồm",
+    "cấu thành, tạo nên"
+   ]
+  },
+  {
+   "en": "voluntary",
+   "ipa": "/ˈvɑːlənteri/",
+   "loai": "tính từ",
+   "vi": [
+    "tự nguyện",
+    "tình nguyện, không lương"
+   ]
+  },
+  {
+   "en": "structural",
+   "ipa": "/ˈstrʌktʃərəl/",
+   "loai": "tính từ",
+   "vi": [
+    "(thuộc) kết cấu, cấu trúc"
+   ]
+  },
+  {
+   "en": "abound",
+   "ipa": "/əˈbaʊnd/",
+   "loai": "động từ",
+   "vi": [
+    "có rất nhiều, dồi dào"
+   ]
+  },
+  {
+   "en": "abstraction",
+   "ipa": "/æbˈstrækʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự trừu tượng, khái niệm trừu tượng",
+    "sự trừu tượng hóa"
+   ]
+  },
+  {
+   "en": "accustomed",
+   "ipa": "/əˈkʌstəmd/",
+   "loai": "tính từ",
+   "vi": [
+    "quen với, đã quen"
+   ]
+  },
+  {
+   "en": "acidic",
+   "ipa": "/əˈsɪdɪk/",
+   "loai": "tính từ",
+   "vi": [
+    "có tính axit, chua"
+   ]
+  },
+  {
+   "en": "acoustic",
+   "ipa": "/əˈkuːstɪk/",
+   "loai": "tính từ",
+   "vi": [
+    "(nhạc cụ) mộc, không dùng điện",
+    "(thuộc) âm thanh, âm học"
+   ]
+  },
+  {
+   "en": "acoustically",
+   "ipa": "/əˈkuːstɪkli/",
+   "loai": "trạng từ",
+   "vi": [
+    "về mặt âm thanh, về mặt âm học"
+   ]
+  },
+  {
+   "en": "acoustics",
+   "ipa": "/əˈkuːstɪks/",
+   "loai": "danh từ",
+   "vi": [
+    "chất lượng âm thanh (của một căn phòng, hội trường)",
+    "âm học"
+   ]
+  },
+  {
+   "en": "acre",
+   "ipa": "/ˈeɪkər/",
+   "loai": "danh từ",
+   "vi": [
+    "mẫu Anh (đơn vị đo diện tích, khoảng 4.047 m²)"
+   ]
+  },
+  {
+   "en": "acutely",
+   "ipa": "/əˈkjuːtli/",
+   "loai": "trạng từ",
+   "vi": [
+    "sâu sắc, rõ rệt (nhận thức, cảm nhận)",
+    "dữ dội, nghiêm trọng"
+   ]
+  },
+  {
+   "en": "adjoin",
+   "ipa": "/əˈdʒɔɪn/",
+   "loai": "động từ",
+   "vi": [
+    "nằm kề, giáp với"
+   ]
+  },
+  {
+   "en": "adjoining",
+   "ipa": "/əˈdʒɔɪnɪŋ/",
+   "loai": "tính từ",
+   "vi": [
+    "kế bên, liền kề"
+   ]
+  },
+  {
+   "en": "adjustable",
+   "ipa": "/əˈdʒʌstəbəl/",
+   "loai": "tính từ",
+   "vi": [
+    "điều chỉnh được"
+   ]
+  },
+  {
+   "en": "adrenaline",
+   "ipa": "/əˈdrenələn/",
+   "loai": "danh từ",
+   "vi": [
+    "adrenalin (hoóc-môn khiến tim đập nhanh khi hồi hộp, phấn khích)"
+   ]
+  },
+  {
+   "en": "advantageous",
+   "ipa": "/ˌædvənˈteɪdʒəs/",
+   "loai": "tính từ",
+   "vi": [
+    "có lợi, thuận lợi"
+   ]
+  },
+  {
+   "en": "adversary",
+   "ipa": "/ˈædvərˌseri/",
+   "loai": "danh từ",
+   "vi": [
+    "đối thủ, kẻ địch"
+   ]
+  },
+  {
+   "en": "advisory",
+   "ipa": "/ædˈvaɪzəri/",
+   "loai": "tính từ, danh từ",
+   "vi": [
+    "(tính từ) tư vấn, cố vấn",
+    "(danh từ) bản cảnh báo, khuyến cáo (thời tiết, an toàn)"
+   ]
+  },
+  {
+   "en": "aesthetic",
+   "ipa": "/esˈθetɪk/",
+   "loai": "tính từ",
+   "vi": [
+    "(thuộc) thẩm mỹ",
+    "đẹp, có tính thẩm mỹ"
+   ]
+  },
+  {
+   "en": "aesthetically",
+   "ipa": "/esˈθetɪkli/",
+   "loai": "trạng từ",
+   "vi": [
+    "về mặt thẩm mỹ"
+   ]
+  },
+  {
+   "en": "agreeable",
+   "ipa": "/əˈɡriːəbəl/",
+   "loai": "tính từ",
+   "vi": [
+    "dễ chịu, dễ mến",
+    "sẵn lòng đồng ý",
+    "có thể chấp nhận được"
+   ]
+  },
+  {
+   "en": "aimless",
+   "ipa": "/ˈeɪmləs/",
+   "loai": "tính từ",
+   "vi": [
+    "không mục đích, vu vơ"
+   ]
+  },
+  {
+   "en": "aimlessly",
+   "ipa": "/ˈeɪmləsli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách vô định, không mục đích"
+   ]
+  },
+  {
+   "en": "alienate",
+   "ipa": "/ˈeɪljəˌneɪt/",
+   "loai": "động từ",
+   "vi": [
+    "làm xa lánh, làm mất thiện cảm",
+    "khiến cảm thấy lạc lõng, xa cách"
+   ]
+  },
+  {
+   "en": "align",
+   "ipa": "/əˈlaɪn/",
+   "loai": "động từ",
+   "vi": [
+    "căn chỉnh thẳng hàng",
+    "phù hợp, thống nhất với (mục tiêu, giá trị)"
+   ]
+  },
+  {
+   "en": "alignment",
+   "ipa": "/əˈlaɪnmənt/",
+   "loai": "danh từ",
+   "vi": [
+    "sự thẳng hàng, sự căn chỉnh (lề, vị trí)",
+    "sự thống nhất, sự đồng thuận"
+   ]
+  },
+  {
+   "en": "alleviate",
+   "ipa": "/əˈliːviˌeɪt/",
+   "loai": "động từ",
+   "vi": [
+    "làm giảm bớt, làm dịu (đau đớn, vấn đề)"
+   ]
+  },
+  {
+   "en": "altruism",
+   "ipa": "/ˈæltruˌɪzəm/",
+   "loai": "danh từ",
+   "vi": [
+    "lòng vị tha"
+   ]
+  },
+  {
+   "en": "altruistic",
+   "ipa": "/ˌæltruˈɪstɪk/",
+   "loai": "tính từ",
+   "vi": [
+    "vị tha, vì người khác"
+   ]
+  },
+  {
+   "en": "amateur",
+   "ipa": "/ˈæməˌtɜːr/",
+   "loai": "danh từ, tính từ",
+   "vi": [
+    "người không chuyên, nghiệp dư",
+    "(tính từ) nghiệp dư, không chuyên"
+   ]
+  },
+  {
+   "en": "amid",
+   "ipa": "/əˈmɪd/",
+   "loai": "giới từ",
+   "vi": [
+    "giữa, ở giữa",
+    "trong bối cảnh, giữa lúc"
+   ]
+  },
+  {
+   "en": "amplification",
+   "ipa": "/ˌæmpləfəˈkeɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự khuếch đại (âm thanh)",
+    "sự bổ sung, giải thích thêm (ý kiến)"
+   ]
+  },
+  {
+   "en": "amply",
+   "ipa": "/ˈæmpli/",
+   "loai": "trạng từ",
+   "vi": [
+    "đầy đủ, dư dả",
+    "rõ ràng, hoàn toàn"
+   ]
+  },
+  {
+   "en": "anchored",
+   "ipa": "/ˈæŋkərd/",
+   "loai": "tính từ",
+   "vi": [
+    "được thả neo, neo đậu",
+    "gắn chặt, bám chắc"
+   ]
+  },
+  {
+   "en": "animatedly",
+   "ipa": "/ˈænəˌmeɪtɪdli/",
+   "loai": "trạng từ",
+   "vi": [
+    "sôi nổi, hào hứng"
+   ]
+  },
+  {
+   "en": "anthropologist",
+   "ipa": "/ˌænθrəˈpɑːlədʒəst/",
+   "loai": "danh từ",
+   "vi": [
+    "nhà nhân học"
+   ]
+  },
+  {
+   "en": "anthropology",
+   "ipa": "/ˌænθrəˈpɑːlədʒi/",
+   "loai": "danh từ",
+   "vi": [
+    "nhân học (ngành nghiên cứu về con người và văn hóa)"
+   ]
+  },
+  {
+   "en": "anticlimactic",
+   "ipa": "/ˌæntiklaɪˈmæktɪk/",
+   "loai": "tính từ",
+   "vi": [
+    "hụt hẫng, gây thất vọng (vì không hấp dẫn như mong đợi)"
+   ]
+  },
+  {
+   "en": "antics",
+   "ipa": "/ˈæntɪks/",
+   "loai": "danh từ",
+   "vi": [
+    "trò hề, trò nghịch ngợm"
+   ]
+  },
+  {
+   "en": "antiquated",
+   "ipa": "/ˈæntəˌkweɪtɪd/",
+   "loai": "tính từ",
+   "vi": [
+    "lỗi thời, cổ lỗ"
+   ]
+  },
+  {
+   "en": "antiquity",
+   "ipa": "/ænˈtɪkwəti/",
+   "loai": "danh từ",
+   "vi": [
+    "thời cổ đại",
+    "cổ vật (thường dùng số nhiều antiquities)"
+   ]
+  },
+  {
+   "en": "appall",
+   "ipa": "/əˈpɔːl/",
+   "loai": "động từ",
+   "vi": [
+    "làm kinh hoàng, làm sửng sốt (vì điều tệ hại)"
+   ]
+  },
+  {
+   "en": "appalling",
+   "ipa": "/əˈpɔːlɪŋ/",
+   "loai": "tính từ",
+   "vi": [
+    "kinh khủng, tồi tệ"
+   ]
+  },
+  {
+   "en": "appallingly",
+   "ipa": "/əˈpɔːlɪŋli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách kinh khủng, tồi tệ"
+   ]
+  },
+  {
+   "en": "appliance",
+   "ipa": "/əˈplaɪəns/",
+   "loai": "danh từ",
+   "vi": [
+    "thiết bị, đồ gia dụng (tủ lạnh, máy giặt...)"
+   ]
+  },
+  {
+   "en": "apprehensive",
+   "ipa": "/ˌæprɪˈhensɪv/",
+   "loai": "tính từ",
+   "vi": [
+    "lo lắng, e ngại"
+   ]
+  },
+  {
+   "en": "apprentice",
+   "ipa": "/əˈprentəs/",
+   "loai": "danh từ, động từ",
+   "vi": [
+    "người học việc, học nghề",
+    "(động từ) cho học việc, học nghề"
+   ]
+  },
+  {
+   "en": "apprenticeship",
+   "ipa": "/əˈprentəsˌʃɪp/",
+   "loai": "danh từ",
+   "vi": [
+    "thời gian học việc, chương trình học nghề"
+   ]
+  },
+  {
+   "en": "apt",
+   "ipa": "/æpt/",
+   "loai": "tính từ",
+   "vi": [
+    "thích hợp, đúng chỗ (lời nói, nhận xét)",
+    "có xu hướng, hay (làm gì)"
+   ]
+  },
+  {
+   "en": "apt to",
+   "ipa": "/æpt tuː/",
+   "loai": "cụm từ",
+   "vi": [
+    "có xu hướng, hay (làm gì)"
+   ]
+  },
+  {
+   "en": "aqua",
+   "ipa": "/ˈækwə/",
+   "loai": "tính từ",
+   "vi": [
+    "(có) màu xanh ngọc, xanh nước biển nhạt"
+   ]
+  },
+  {
+   "en": "aquarium",
+   "ipa": "/əˈkweriəm/",
+   "loai": "danh từ",
+   "vi": [
+    "thủy cung",
+    "bể cá"
+   ]
+  },
+  {
+   "en": "artistically",
+   "ipa": "/ɑːrˈtɪstɪkli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách nghệ thuật, đầy tính nghệ thuật",
+    "về mặt nghệ thuật"
+   ]
+  },
+  {
+   "en": "assertion",
+   "ipa": "/əˈsɜːrʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự khẳng định, lời quả quyết"
+   ]
+  },
+  {
+   "en": "astray",
+   "ipa": "/əˈstreɪ/",
+   "loai": "trạng từ",
+   "vi": [
+    "lạc đường",
+    "sai hướng, lầm đường (go/lead astray)"
+   ]
+  },
+  {
+   "en": "atmospheric",
+   "ipa": "/ˌætməˈsferɪk/",
+   "loai": "tính từ",
+   "vi": [
+    "(thuộc) khí quyển",
+    "có không khí đặc biệt, gợi cảm xúc (phim, nơi chốn)"
+   ]
+  },
+  {
+   "en": "avid",
+   "ipa": "/ˈævəd/",
+   "loai": "tính từ",
+   "vi": [
+    "say mê, nhiệt tình (với sở thích)"
+   ]
+  },
+  {
+   "en": "baldly",
+   "ipa": "/ˈbɔːldli/",
+   "loai": "trạng từ",
+   "vi": [
+    "thẳng thừng, không úp mở"
+   ]
+  },
+  {
+   "en": "batter",
+   "ipa": "/ˈbætər/",
+   "loai": "danh từ, động từ",
+   "vi": [
+    "người đánh bóng (bóng chày)",
+    "bột nhão (để làm bánh, tẩm chiên)",
+    "đập mạnh liên tục (gió, sóng)"
+   ]
+  },
+  {
+   "en": "battered",
+   "ipa": "/ˈbætərd/",
+   "loai": "tính từ",
+   "vi": [
+    "cũ nát, móp méo (do dùng nhiều)"
+   ]
+  },
+  {
+   "en": "bearded",
+   "ipa": "/ˈbɪrdəd/",
+   "loai": "tính từ",
+   "vi": [
+    "có râu, để râu"
+   ]
+  },
+  {
+   "en": "beforehand",
+   "ipa": "/bɪˈfɔːrˌhænd/",
+   "loai": "trạng từ",
+   "vi": [
+    "trước, sẵn từ trước"
+   ]
+  },
+  {
+   "en": "beguiling",
+   "ipa": "/bɪˈɡaɪlɪŋ/",
+   "loai": "tính từ",
+   "vi": [
+    "quyến rũ, cuốn hút",
+    "dễ đánh lừa (bề ngoài hấp dẫn)"
+   ]
+  },
+  {
+   "en": "beguilingly",
+   "ipa": "/bɪˈɡaɪlɪŋli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách cuốn hút",
+    "(nghe) có vẻ hấp dẫn đến mức dễ bị đánh lừa"
+   ]
+  },
+  {
+   "en": "believably",
+   "ipa": "/bɪˈliːvəbli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách đáng tin, chân thực"
+   ]
+  },
+  {
+   "en": "benign",
+   "ipa": "/bɪˈnaɪn/",
+   "loai": "tính từ",
+   "vi": [
+    "lành tính (khối u)",
+    "hiền hậu, vô hại"
+   ]
+  },
+  {
+   "en": "benignly",
+   "ipa": "/bəˈnaɪnli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách hiền hậu, nhân từ"
+   ]
+  },
+  {
+   "en": "bequeath",
+   "ipa": "/bɪˈkwiːθ/",
+   "loai": "động từ",
+   "vi": [
+    "để lại (tài sản trong di chúc)",
+    "truyền lại (cho thế hệ sau)"
+   ]
+  },
+  {
+   "en": "billiards",
+   "ipa": "/ˈbɪljərdz/",
+   "loai": "danh từ",
+   "vi": [
+    "môn bi-a"
+   ]
+  },
+  {
+   "en": "blankness",
+   "ipa": "/ˈblæŋknəs/",
+   "loai": "danh từ",
+   "vi": [
+    "sự trống rỗng, vô hồn (ánh mắt, tâm trí)"
+   ]
+  },
+  {
+   "en": "bliss",
+   "ipa": "/blɪs/",
+   "loai": "danh từ",
+   "vi": [
+    "hạnh phúc tột cùng, niềm vui sướng trọn vẹn"
+   ]
+  },
+  {
+   "en": "blister",
+   "ipa": "/ˈblɪstər/",
+   "loai": "danh từ, động từ",
+   "vi": [
+    "vết phồng rộp (trên da)",
+    "(động từ) làm phồng rộp, bị phồng rộp"
+   ]
+  },
+  {
+   "en": "blithely",
+   "ipa": "/ˈblaɪθli/",
+   "loai": "trạng từ",
+   "vi": [
+    "vô tư, thản nhiên (không lo đến hậu quả)"
+   ]
+  },
+  {
+   "en": "blockbuster",
+   "ipa": "/ˈblɑːkˌbʌstər/",
+   "loai": "danh từ",
+   "vi": [
+    "bom tấn (phim, sách rất ăn khách)"
+   ]
+  },
+  {
+   "en": "bouquet",
+   "ipa": "/buˈkeɪ/",
+   "loai": "danh từ",
+   "vi": [
+    "bó hoa"
+   ]
+  },
+  {
+   "en": "brainwash",
+   "ipa": "/ˈbreɪnˌwɑːʃ/",
+   "loai": "động từ",
+   "vi": [
+    "tẩy não, nhồi nhét tư tưởng"
+   ]
+  },
+  {
+   "en": "brainwashing",
+   "ipa": "/ˈbreɪnˌwɑːʃɪŋ/",
+   "loai": "danh từ",
+   "vi": [
+    "sự tẩy não"
+   ]
+  },
+  {
+   "en": "bribe",
+   "ipa": "/braɪb/",
+   "loai": "động từ, danh từ",
+   "vi": [
+    "hối lộ, đút lót",
+    "(danh từ) của hối lộ, tiền đút lót"
+   ]
+  },
+  {
+   "en": "bribery",
+   "ipa": "/ˈbraɪbəri/",
+   "loai": "danh từ",
+   "vi": [
+    "sự hối lộ, tội hối lộ"
+   ]
+  },
+  {
+   "en": "bubbly",
+   "ipa": "/ˈbʌbli/",
+   "loai": "tính từ",
+   "vi": [
+    "sôi nổi, hoạt bát",
+    "có nhiều bọt, sủi bọt"
+   ]
+  },
+  {
+   "en": "buffer",
+   "ipa": "/ˈbʌfər/",
+   "loai": "động từ, danh từ",
+   "vi": [
+    "(danh từ) vùng đệm, khoản dự phòng",
+    "(động từ) tải trước, bị đứng hình chờ tải (video)",
+    "(động từ) giảm nhẹ, làm dịu tác động"
+   ]
+  },
+  {
+   "en": "buffoon",
+   "ipa": "/bəˈfuːn/",
+   "loai": "danh từ",
+   "vi": [
+    "người hay pha trò lố bịch, anh hề"
+   ]
+  },
+  {
+   "en": "bulk",
+   "ipa": "/bʌlk/",
+   "loai": "danh từ",
+   "vi": [
+    "(in bulk) số lượng lớn, mua sỉ",
+    "phần lớn, đa số (the bulk of)",
+    "khối lớn, kích thước lớn"
+   ]
+  },
+  {
+   "en": "bulk up",
+   "ipa": "/bʌlk ʌp/",
+   "loai": "cụm động từ",
+   "vi": [
+    "tăng cơ, tập cho to khỏe hơn",
+    "làm dày thêm, tăng thêm"
+   ]
+  },
+  {
+   "en": "bulky",
+   "ipa": "/ˈbʌlki/",
+   "loai": "tính từ",
+   "vi": [
+    "cồng kềnh, to kềnh"
+   ]
+  },
+  {
+   "en": "bureaucratic",
+   "ipa": "/ˌbjʊrəˈkrætɪk/",
+   "loai": "tính từ",
+   "vi": [
+    "quan liêu, rườm rà thủ tục"
+   ]
+  },
+  {
+   "en": "bureaucratically",
+   "ipa": "/ˌbjʊrəˈkrætɪkli/",
+   "loai": "trạng từ",
+   "vi": [
+    "theo kiểu quan liêu, về mặt thủ tục hành chính"
+   ]
+  },
+  {
+   "en": "buzzer",
+   "ipa": "/ˈbʌzər/",
+   "loai": "danh từ",
+   "vi": [
+    "chuông báo, còi báo (kêu rè rè)"
+   ]
+  },
+  {
+   "en": "bypass",
+   "ipa": "/ˈbaɪˌpæs/",
+   "loai": "động từ",
+   "vi": [
+    "đi vòng qua, tránh (một nơi)",
+    "bỏ qua, lách qua (quy trình, vấn đề)"
+   ]
+  },
+  {
+   "en": "calorie",
+   "ipa": "/ˈkæləri/",
+   "loai": "danh từ",
+   "vi": [
+    "calo (đơn vị năng lượng của thức ăn)"
+   ]
+  },
+  {
+   "en": "candid",
+   "ipa": "/ˈkændəd/",
+   "loai": "tính từ",
+   "vi": [
+    "thẳng thắn, bộc trực",
+    "(ảnh) chụp tự nhiên, không tạo dáng"
+   ]
+  },
+  {
+   "en": "candidly",
+   "ipa": "/ˈkændɪdli/",
+   "loai": "trạng từ",
+   "vi": [
+    "thẳng thắn, thành thật"
+   ]
+  },
+  {
+   "en": "canoe",
+   "ipa": "/kəˈnuː/",
+   "loai": "danh từ",
+   "vi": [
+    "xuồng, ca nô chèo tay"
+   ]
+  },
+  {
+   "en": "carpenter",
+   "ipa": "/ˈkɑːrpəntər/",
+   "loai": "danh từ",
+   "vi": [
+    "thợ mộc"
+   ]
+  },
+  {
+   "en": "carpentry",
+   "ipa": "/ˈkɑːrpəntri/",
+   "loai": "danh từ",
+   "vi": [
+    "nghề mộc, việc làm mộc"
+   ]
+  },
+  {
+   "en": "carrier",
+   "ipa": "/ˈkæriər/",
+   "loai": "danh từ",
+   "vi": [
+    "người vận chuyển, hãng vận chuyển (hàng không, giao hàng)",
+    "nhà mạng (điện thoại)",
+    "người/vật mang mầm bệnh"
+   ]
+  },
+  {
+   "en": "cavity",
+   "ipa": "/ˈkævəti/",
+   "loai": "danh từ",
+   "vi": [
+    "lỗ sâu răng",
+    "khoang, hốc"
+   ]
+  },
+  {
+   "en": "ceaseless",
+   "ipa": "/ˈsiːslɪs/",
+   "loai": "tính từ",
+   "vi": [
+    "không ngừng, liên tục"
+   ]
+  },
+  {
+   "en": "ceaselessly",
+   "ipa": "/ˈsiːsləsli/",
+   "loai": "trạng từ",
+   "vi": [
+    "không ngừng, liên tục"
+   ]
+  },
+  {
+   "en": "cessation",
+   "ipa": "/seˈseɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự ngừng lại, sự chấm dứt (trang trọng)"
+   ]
+  },
+  {
+   "en": "chaotically",
+   "ipa": "/keɪˈɑːtɪkli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách hỗn loạn, lộn xộn"
+   ]
+  },
+  {
+   "en": "characterization",
+   "ipa": "/ˌkerəktərɪˈzeɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự khắc họa nhân vật (trong truyện, phim)",
+    "sự mô tả, nhận định về đặc điểm"
+   ]
+  },
+  {
+   "en": "charter",
+   "ipa": "/ˈtʃɑːrtər/",
+   "loai": "động từ, danh từ",
+   "vi": [
+    "thuê trọn chuyến (xe, máy bay, tàu)",
+    "(danh từ) hiến chương, điều lệ"
+   ]
+  },
+  {
+   "en": "chauffer",
+   "ipa": "/ʃoʊˈfɜːr/",
+   "loai": "danh từ, động từ",
+   "vi": [
+    "tài xế riêng",
+    "(động từ) lái xe đưa đón"
+   ]
+  },
+  {
+   "en": "chill",
+   "ipa": "/tʃɪl/",
+   "loai": "động từ, danh từ",
+   "vi": [
+    "làm lạnh, ướp lạnh",
+    "(danh từ) cái lạnh, cảm giác ớn lạnh",
+    "(thân mật) thư giãn, nghỉ ngơi (chill out)"
+   ]
+  },
+  {
+   "en": "chilly",
+   "ipa": "/ˈtʃɪli/",
+   "loai": "tính từ",
+   "vi": [
+    "lạnh, se lạnh",
+    "lạnh nhạt, không thân thiện"
+   ]
+  },
+  {
+   "en": "chisel",
+   "ipa": "/ˈtʃɪzəl/",
+   "loai": "động từ",
+   "vi": [
+    "đục, chạm khắc (bằng cái đục)",
+    "(danh từ) cái đục"
+   ]
+  },
+  {
+   "en": "chiselled",
+   "ipa": "/ˈtʃɪzəld/",
+   "loai": "tính từ",
+   "vi": [
+    "(nét mặt) góc cạnh, sắc nét như tạc"
+   ],
+   "anhAnh": "chiseled"
+  },
+  {
+   "en": "churn",
+   "ipa": "/tʃɜːrn/",
+   "loai": "động từ",
+   "vi": [
+    "khuấy (sữa, kem để làm bơ)",
+    "sôi sục, cồn cào (nước, dạ dày)",
+    "(churn out) sản xuất ồ ạt"
+   ]
+  },
+  {
+   "en": "circulate",
+   "ipa": "/ˈsɜːrkjəˌleɪt/",
+   "loai": "động từ",
+   "vi": [
+    "lưu thông, tuần hoàn",
+    "lan truyền (tin đồn, tài liệu)",
+    "gửi đi, phát cho mọi người"
+   ]
+  },
+  {
+   "en": "circulation",
+   "ipa": "/ˌsɜːrkjəˈleɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự lưu thông, tuần hoàn (máu, không khí, tiền)",
+    "số lượng phát hành (báo, tạp chí)"
+   ]
+  },
+  {
+   "en": "citation",
+   "ipa": "/saɪˈteɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "trích dẫn, nguồn dẫn",
+    "giấy phạt (giao thông)",
+    "lời biểu dương chính thức"
+   ]
+  },
+  {
+   "en": "clammy",
+   "ipa": "/ˈklæmi/",
+   "loai": "tính từ",
+   "vi": [
+    "ẩm ướt, nhớp nháp (khó chịu)"
+   ]
+  },
+  {
+   "en": "clan",
+   "ipa": "/klæn/",
+   "loai": "danh từ",
+   "vi": [
+    "dòng họ, thị tộc",
+    "(thân mật) đại gia đình, nhóm thân thiết"
+   ]
+  },
+  {
+   "en": "classy",
+   "ipa": "/ˈklæsi/",
+   "loai": "tính từ",
+   "vi": [
+    "sang trọng, có đẳng cấp",
+    "lịch sự, đáng trọng (cách cư xử)"
+   ]
+  },
+  {
+   "en": "claustrophobia",
+   "ipa": "/ˌklɔːstrəˈfoʊbiə/",
+   "loai": "danh từ",
+   "vi": [
+    "chứng sợ không gian kín, chật hẹp"
+   ]
+  },
+  {
+   "en": "claustrophobic",
+   "ipa": "/ˌklɔːstrəˈfoʊbɪk/",
+   "loai": "tính từ",
+   "vi": [
+    "sợ không gian kín",
+    "(nơi chốn) chật chội, ngột ngạt"
+   ]
+  },
+  {
+   "en": "cleanly",
+   "ipa": "/ˈkliːnli/",
+   "loai": "trạng từ",
+   "vi": [
+    "gọn gàng, dứt khoát (cắt, vỡ)",
+    "sạch sẽ"
+   ]
+  },
+  {
+   "en": "clench",
+   "ipa": "/klentʃ/",
+   "loai": "động từ",
+   "vi": [
+    "nghiến (răng), nắm chặt (tay)"
+   ]
+  },
+  {
+   "en": "cleverness",
+   "ipa": "/ˈklevərnəs/",
+   "loai": "danh từ",
+   "vi": [
+    "sự thông minh, khéo léo"
+   ]
+  },
+  {
+   "en": "climactic",
+   "ipa": "/klaɪˈmæktɪk/",
+   "loai": "tính từ",
+   "vi": [
+    "(thuộc) cao trào, đỉnh điểm"
+   ]
+  },
+  {
+   "en": "climax",
+   "ipa": "/ˈklaɪˌmæks/",
+   "loai": "danh từ",
+   "vi": [
+    "cao trào, đỉnh điểm"
+   ]
+  },
+  {
+   "en": "cloak",
+   "ipa": "/kloʊk/",
+   "loai": "danh từ",
+   "vi": [
+    "áo choàng (không tay)",
+    "vỏ bọc, lớp che đậy"
+   ]
+  },
+  {
+   "en": "closeness",
+   "ipa": "/ˈkloʊsnɪs/",
+   "loai": "danh từ",
+   "vi": [
+    "sự gần gũi, thân thiết",
+    "sự gần (về khoảng cách)"
+   ]
+  },
+  {
+   "en": "clutch",
+   "ipa": "/klʌtʃ/",
+   "loai": "động từ, danh từ",
+   "vi": [
+    "nắm chặt, ôm chặt",
+    "(danh từ) bàn đạp côn, chân côn (xe)",
+    "(danh từ) ví cầm tay"
+   ]
+  },
+  {
+   "en": "clutter",
+   "ipa": "/ˈklʌtər/",
+   "loai": "danh từ, động từ",
+   "vi": [
+    "đồ đạc bừa bộn, lộn xộn",
+    "(động từ) làm bừa bộn, chất đầy"
+   ]
+  },
+  {
+   "en": "collaborate",
+   "ipa": "/kəˈlæbəˌreɪt/",
+   "loai": "động từ",
+   "vi": [
+    "hợp tác, cộng tác"
+   ]
+  },
+  {
+   "en": "collaboration",
+   "ipa": "/kəˌlæbəˈreɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự hợp tác, cộng tác"
+   ]
+  },
+  {
+   "en": "collaborative",
+   "ipa": "/kəˈlæbəˌreɪtɪv/",
+   "loai": "tính từ",
+   "vi": [
+    "mang tính hợp tác, cùng nhau làm"
+   ]
+  },
+  {
+   "en": "collaborator",
+   "ipa": "/kəˈlæbəˌreɪtər/",
+   "loai": "danh từ",
+   "vi": [
+    "người cộng tác, cộng sự"
+   ]
+  },
+  {
+   "en": "commend",
+   "ipa": "/kəˈmend/",
+   "loai": "động từ",
+   "vi": [
+    "khen ngợi, tuyên dương",
+    "giới thiệu, tiến cử"
+   ]
+  },
+  {
+   "en": "commendation",
+   "ipa": "/ˌkɑːmənˈdeɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "lời khen ngợi, sự tuyên dương",
+    "giấy khen, bằng khen"
+   ]
+  },
+  {
+   "en": "commercially",
+   "ipa": "/kəˈmɜːrʃəli/",
+   "loai": "trạng từ",
+   "vi": [
+    "về mặt thương mại",
+    "(có bán) trên thị trường"
+   ]
+  },
+  {
+   "en": "compel",
+   "ipa": "/kəmˈpel/",
+   "loai": "động từ",
+   "vi": [
+    "buộc, ép buộc",
+    "khiến (người khác cảm thấy, làm gì)"
+   ]
+  },
+  {
+   "en": "complementary",
+   "ipa": "/ˌkɑːmpləˈmentri/",
+   "loai": "tính từ",
+   "vi": [
+    "bổ sung cho nhau, bổ trợ"
+   ]
+  },
+  {
+   "en": "compliance",
+   "ipa": "/kəmˈplaɪəns/",
+   "loai": "danh từ",
+   "vi": [
+    "sự tuân thủ (quy định, luật lệ)",
+    "sự chiều theo, làm theo yêu cầu"
+   ]
+  },
+  {
+   "en": "compliant",
+   "ipa": "/kəmˈplaɪənt/",
+   "loai": "tính từ",
+   "vi": [
+    "tuân thủ, đáp ứng (quy định, tiêu chuẩn)",
+    "dễ bảo, ngoan ngoãn"
+   ]
+  },
+  {
+   "en": "compliantly",
+   "ipa": "/kəmˈplaɪəntli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách ngoan ngoãn, chiều theo"
+   ]
+  },
+  {
+   "en": "complimentary",
+   "ipa": "/ˌkɑːmpləˈmentəri/",
+   "loai": "tính từ",
+   "vi": [
+    "miễn phí, tặng kèm",
+    "khen ngợi, tán dương"
+   ]
+  },
+  {
+   "en": "comply",
+   "ipa": "/kəmˈplaɪ/",
+   "loai": "động từ",
+   "vi": [
+    "tuân thủ, làm theo (quy định, yêu cầu)"
+   ]
+  },
+  {
+   "en": "compromised",
+   "ipa": "/ˈkɑːmprəˌmaɪzd/",
+   "loai": "tính từ",
+   "vi": [
+    "bị xâm phạm, bị lộ (tài khoản, dữ liệu)",
+    "bị suy giảm, bị ảnh hưởng xấu"
+   ]
+  },
+  {
+   "en": "compulsion",
+   "ipa": "/kəmˈpʌlʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự thôi thúc không cưỡng lại được",
+    "sự ép buộc"
+   ]
+  },
+  {
+   "en": "con",
+   "ipa": "/kɑːn/",
+   "loai": "danh từ, động từ",
+   "vi": [
+    "mặt hạn chế, điểm bất lợi (pros and cons)",
+    "(động từ, thân mật) lừa, lừa gạt"
+   ]
+  },
+  {
+   "en": "concerto",
+   "ipa": "/kənˈtʃertoʊ/",
+   "loai": "danh từ",
+   "vi": [
+    "bản công-xéc-tô (nhạc cho một nhạc cụ độc tấu và dàn nhạc)"
+   ]
+  },
+  {
+   "en": "concur",
+   "ipa": "/kənˈkɜːr/",
+   "loai": "động từ",
+   "vi": [
+    "đồng ý, nhất trí (trang trọng)",
+    "trùng hợp, xảy ra cùng lúc"
+   ]
+  },
+  {
+   "en": "conditional",
+   "ipa": "/kənˈdɪʃənəl/",
+   "loai": "tính từ",
+   "vi": [
+    "có điều kiện, tùy thuộc vào điều kiện",
+    "(ngữ pháp) điều kiện (câu điều kiện)"
+   ]
+  },
+  {
+   "en": "conditionally",
+   "ipa": "/kənˈdɪʃənəli/",
+   "loai": "trạng từ",
+   "vi": [
+    "có điều kiện"
+   ]
+  },
+  {
+   "en": "confide",
+   "ipa": "/kənˈfaɪd/",
+   "loai": "động từ",
+   "vi": [
+    "tâm sự, giãi bày (điều bí mật)",
+    "giao phó, tin cậy"
+   ]
+  },
+  {
+   "en": "confinement",
+   "ipa": "/kənˈfaɪnmənt/",
+   "loai": "danh từ",
+   "vi": [
+    "sự giam giữ, giam hãm",
+    "sự hạn chế trong một không gian nhỏ"
+   ]
+  },
+  {
+   "en": "conform",
+   "ipa": "/kənˈfɔːrm/",
+   "loai": "động từ",
+   "vi": [
+    "tuân theo, làm theo (quy tắc, chuẩn mực)",
+    "phù hợp với, đúng theo (tiêu chuẩn)"
+   ]
+  },
+  {
+   "en": "conformity",
+   "ipa": "/kənˈfɔːrməti/",
+   "loai": "danh từ",
+   "vi": [
+    "sự tuân theo chuẩn mực, sự rập khuôn",
+    "sự phù hợp (với quy định, tiêu chuẩn)"
+   ]
+  },
+  {
+   "en": "congregate",
+   "ipa": "/ˈkɑːŋɡrəˌɡeɪt/",
+   "loai": "động từ",
+   "vi": [
+    "tụ tập, tập trung lại"
+   ]
+  },
+  {
+   "en": "conjure",
+   "ipa": "/ˈkɑːndʒər/",
+   "loai": "động từ",
+   "vi": [
+    "(conjure up) gợi lên (hình ảnh, ký ức)",
+    "làm ảo thuật, biến ra (như có phép)"
+   ]
+  },
+  {
+   "en": "connoisseur",
+   "ipa": "/ˌkɑːnəˈsɜːr/",
+   "loai": "danh từ",
+   "vi": [
+    "người sành sỏi, người am hiểu (ẩm thực, nghệ thuật)"
+   ]
+  },
+  {
+   "en": "conscientious",
+   "ipa": "/ˌkɑːnʃiˈenʃəs/",
+   "loai": "tính từ",
+   "vi": [
+    "tận tâm, chu đáo, có trách nhiệm"
+   ]
+  },
+  {
+   "en": "conscientiously",
+   "ipa": "/ˌkɑːntʃiˈentʃəsli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách tận tâm, chu đáo"
+   ]
+  },
+  {
+   "en": "conservatory",
+   "ipa": "/kənˈsɜːrvətɔːri/",
+   "loai": "danh từ",
+   "vi": [
+    "nhạc viện",
+    "nhà kính, phòng kính (gắn liền nhà ở)"
+   ]
+  },
+  {
+   "en": "conserve",
+   "ipa": "/kənˈsɜːrv/",
+   "loai": "động từ",
+   "vi": [
+    "tiết kiệm, giữ gìn (nước, năng lượng)",
+    "bảo tồn"
+   ]
+  },
+  {
+   "en": "consultancy",
+   "ipa": "/kənˈsʌltənsi/",
+   "loai": "danh từ",
+   "vi": [
+    "công ty tư vấn",
+    "dịch vụ tư vấn"
+   ]
+  },
+  {
+   "en": "consultation",
+   "ipa": "/ˌkɑːnsəlˈteɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "buổi tư vấn, buổi khám (với bác sĩ, chuyên gia)",
+    "sự hỏi ý kiến, tham khảo ý kiến"
+   ]
+  },
+  {
+   "en": "contested",
+   "ipa": "/kənˈtestəd/",
+   "loai": "tính từ",
+   "vi": [
+    "bị tranh cãi, bị phản đối",
+    "có cạnh tranh gay gắt"
+   ]
+  },
+  {
+   "en": "contextual",
+   "ipa": "/kənˈtekstʃuəl/",
+   "loai": "tính từ",
+   "vi": [
+    "(thuộc) ngữ cảnh, theo ngữ cảnh"
+   ]
+  },
+  {
+   "en": "contextually",
+   "ipa": "/kənˈtekstʃuəli/",
+   "loai": "trạng từ",
+   "vi": [
+    "theo ngữ cảnh, về mặt ngữ cảnh"
+   ]
+  },
+  {
+   "en": "continuity",
+   "ipa": "/ˌkɑːntəˈnuːəti/",
+   "loai": "danh từ",
+   "vi": [
+    "sự liên tục, tính liên tục",
+    "sự nhất quán"
+   ]
+  },
+  {
+   "en": "contractor",
+   "ipa": "/ˈkɑːnˌtræktər/",
+   "loai": "danh từ",
+   "vi": [
+    "nhà thầu",
+    "người làm theo hợp đồng (không phải nhân viên chính thức)"
+   ]
+  },
+  {
+   "en": "convict",
+   "ipa": "/ˈkɑːnvɪkt/",
+   "loai": "động từ, danh từ",
+   "vi": [
+    "(động từ) kết án, tuyên có tội",
+    "(danh từ) người bị kết án, phạm nhân"
+   ]
+  },
+  {
+   "en": "conviction",
+   "ipa": "/kənˈvɪkʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "niềm tin vững chắc, sự tin chắc",
+    "sự kết án (tòa án)"
+   ]
+  },
+  {
+   "en": "convoluted",
+   "ipa": "/ˈkɑːnvəˌluːtəd/",
+   "loai": "tính từ",
+   "vi": [
+    "rắc rối, phức tạp, khó hiểu"
+   ]
+  },
+  {
+   "en": "corps",
+   "ipa": "/kɔːr/",
+   "loai": "danh từ",
+   "vi": [
+    "đoàn, đội (một nhóm người cùng nghề, vd press corps)",
+    "quân đoàn, binh chủng"
+   ]
+  },
+  {
+   "en": "cost-effective",
+   "ipa": "/ˌkɔːst ɪˈfektɪv/",
+   "loai": "tính từ",
+   "vi": [
+    "hiệu quả về chi phí, đáng đồng tiền"
+   ]
+  },
+  {
+   "en": "coupled",
+   "ipa": "/ˈkʌpəld/",
+   "loai": "tính từ",
+   "vi": [
+    "(coupled with) kết hợp với, cộng thêm",
+    "được nối, ghép với nhau"
+   ]
+  },
+  {
+   "en": "crave",
+   "ipa": "/kreɪv/",
+   "loai": "động từ",
+   "vi": [
+    "thèm, thèm muốn",
+    "khao khát (sự chú ý, tình cảm)"
+   ]
+  },
+  {
+   "en": "craving",
+   "ipa": "/ˈkreɪvɪŋ/",
+   "loai": "danh từ",
+   "vi": [
+    "cơn thèm, sự thèm muốn"
+   ]
+  },
+  {
+   "en": "creamy",
+   "ipa": "/ˈkriːmi/",
+   "loai": "tính từ",
+   "vi": [
+    "béo ngậy, mịn như kem",
+    "(màu) trắng kem"
+   ]
+  },
+  {
+   "en": "credential",
+   "ipa": "/krɪˈdenʃəl/",
+   "loai": "danh từ",
+   "vi": [
+    "(credentials) bằng cấp, trình độ chuyên môn",
+    "(credentials) giấy tờ xác minh, thông tin đăng nhập"
+   ]
+  },
+  {
+   "en": "credibility",
+   "ipa": "/ˌkredəˈbɪlɪti/",
+   "loai": "danh từ",
+   "vi": [
+    "sự tín nhiệm, uy tín",
+    "độ tin cậy"
+   ]
+  },
+  {
+   "en": "credible",
+   "ipa": "/ˈkredəbəl/",
+   "loai": "tính từ",
+   "vi": [
+    "đáng tin, đáng tin cậy",
+    "có sức thuyết phục"
+   ]
+  },
+  {
+   "en": "credibly",
+   "ipa": "/ˈkredəbli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách đáng tin, thuyết phục"
+   ]
+  },
+  {
+   "en": "crude",
+   "ipa": "/kruːd/",
+   "loai": "tính từ",
+   "vi": [
+    "thô, chưa tinh chế (dầu, nguyên liệu)",
+    "sơ sài, thô sơ",
+    "thô lỗ, khiếm nhã"
+   ]
+  },
+  {
+   "en": "crudely",
+   "ipa": "/ˈkruːdli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách thô sơ, sơ sài",
+    "một cách thô lỗ"
+   ]
+  },
+  {
+   "en": "crumb",
+   "ipa": "/krʌm/",
+   "loai": "danh từ",
+   "vi": [
+    "mẩu vụn (bánh mì, bánh)",
+    "một chút, mẩu nhỏ (thông tin, hy vọng)"
+   ]
+  },
+  {
+   "en": "crumble",
+   "ipa": "/ˈkrʌmbəl/",
+   "loai": "động từ",
+   "vi": [
+    "vỡ vụn, làm vỡ vụn",
+    "sụp đổ, tan rã dần"
+   ]
+  },
+  {
+   "en": "customary",
+   "ipa": "/ˈkʌstəˌmeri/",
+   "loai": "tính từ",
+   "vi": [
+    "theo thông lệ, theo phong tục",
+    "thường lệ, quen thuộc (của ai)"
+   ]
+  },
+  {
+   "en": "cynic",
+   "ipa": "/ˈsɪnɪk/",
+   "loai": "danh từ",
+   "vi": [
+    "người hoài nghi, người hay nghi ngờ động cơ người khác"
+   ]
+  },
+  {
+   "en": "cynical",
+   "ipa": "/ˈsɪnɪkəl/",
+   "loai": "tính từ",
+   "vi": [
+    "hoài nghi, yếm thế",
+    "vụ lợi, bất chấp (chỉ nghĩ cho mình)"
+   ]
+  },
+  {
+   "en": "cynically",
+   "ipa": "/ˈsɪnɪkəli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách hoài nghi, giễu cợt"
+   ]
+  },
+  {
+   "en": "cynicism",
+   "ipa": "/ˈsɪnɪˌsɪzəm/",
+   "loai": "danh từ",
+   "vi": [
+    "sự hoài nghi, thái độ yếm thế"
+   ]
+  },
+  {
+   "en": "damply",
+   "ipa": "/ˈdæmpli/",
+   "loai": "trạng từ",
+   "vi": [
+    "ẩm ướt, ươn ướt"
+   ]
+  },
+  {
+   "en": "darkroom",
+   "ipa": "/ˈdɑːrˌkruːm/",
+   "loai": "danh từ",
+   "vi": [
+    "phòng tối (để rửa ảnh phim)"
+   ]
+  },
+  {
+   "en": "daunt",
+   "ipa": "/dɔːnt/",
+   "loai": "động từ",
+   "vi": [
+    "làm nản lòng, làm nao núng"
+   ]
+  },
+  {
+   "en": "daunting",
+   "ipa": "/ˈdɔːntɪŋ/",
+   "loai": "tính từ",
+   "vi": [
+    "khó khăn đáng ngại, dễ làm nản lòng"
+   ]
+  },
+  {
+   "en": "daydream",
+   "ipa": "/ˈdeɪˌdriːm/",
+   "loai": "danh từ, động từ",
+   "vi": [
+    "(động từ) mơ mộng, mơ màng",
+    "(danh từ) giấc mơ giữa ban ngày, sự mơ mộng"
+   ]
+  },
+  {
+   "en": "debut",
+   "ipa": "/deɪˈbjuː/",
+   "loai": "danh từ, động từ",
+   "vi": [
+    "lần đầu ra mắt (nghệ sĩ, sản phẩm)",
+    "(động từ) ra mắt lần đầu"
+   ]
+  },
+  {
+   "en": "deceit",
+   "ipa": "/dəˈsiːt/",
+   "loai": "danh từ",
+   "vi": [
+    "sự lừa dối, sự gian dối"
+   ]
+  },
+  {
+   "en": "degradation",
+   "ipa": "/ˌdeɡrəˈdeɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự suy thoái, xuống cấp (môi trường, chất lượng)",
+    "sự hạ thấp phẩm giá, sự sỉ nhục"
+   ]
+  },
+  {
+   "en": "degrade",
+   "ipa": "/dɪˈɡreɪd/",
+   "loai": "động từ",
+   "vi": [
+    "xuống cấp, làm giảm chất lượng",
+    "phân hủy",
+    "hạ thấp phẩm giá"
+   ]
+  },
+  {
+   "en": "degrading",
+   "ipa": "/dɪˈɡreɪdɪŋ/",
+   "loai": "tính từ",
+   "vi": [
+    "hạ thấp phẩm giá, làm nhục"
+   ]
+  },
+  {
+   "en": "demise",
+   "ipa": "/dɪˈmaɪz/",
+   "loai": "danh từ",
+   "vi": [
+    "sự sụp đổ, sự chấm dứt (công ty, ý tưởng)",
+    "cái chết (trang trọng)"
+   ]
+  },
+  {
+   "en": "demo",
+   "ipa": "/ˈdemoʊ/",
+   "loai": "danh từ",
+   "vi": [
+    "bản dùng thử, bản demo",
+    "buổi trình diễn, giới thiệu sản phẩm",
+    "bản thu thử (âm nhạc)"
+   ]
+  },
+  {
+   "en": "demographic",
+   "ipa": "/ˌdeməˈɡræfɪk/",
+   "loai": "tính từ, danh từ",
+   "vi": [
+    "(tính từ) (thuộc) nhân khẩu học, dân số",
+    "(danh từ) nhóm khách hàng, nhóm dân số (theo tuổi, giới tính...)",
+    "(demographics) đặc điểm dân số"
+   ]
+  },
+  {
+   "en": "demographically",
+   "ipa": "/ˌdeməˈɡræfɪkli/",
+   "loai": "trạng từ",
+   "vi": [
+    "về mặt nhân khẩu học, về mặt dân số"
+   ]
+  },
+  {
+   "en": "demography",
+   "ipa": "/dɪˈmɑːɡrəfi/",
+   "loai": "danh từ",
+   "vi": [
+    "nhân khẩu học"
+   ]
+  },
+  {
+   "en": "demolition",
+   "ipa": "/ˌdeməˈlɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự phá dỡ (công trình)"
+   ]
+  },
+  {
+   "en": "depict",
+   "ipa": "/dɪˈpɪkt/",
+   "loai": "động từ",
+   "vi": [
+    "miêu tả, khắc họa (bằng tranh, lời, phim)"
+   ]
+  },
+  {
+   "en": "depiction",
+   "ipa": "/dɪˈpɪkʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự miêu tả, sự khắc họa"
+   ]
+  },
+  {
+   "en": "deprivation",
+   "ipa": "/ˌdeprəˈveɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự thiếu thốn",
+    "sự tước đoạt, thiếu hụt (vd sleep deprivation: thiếu ngủ)"
+   ]
+  },
+  {
+   "en": "descent",
+   "ipa": "/dɪˈsent/",
+   "loai": "danh từ",
+   "vi": [
+    "sự hạ xuống, sự đi xuống (máy bay, dốc)",
+    "dòng dõi, gốc gác"
+   ]
+  },
+  {
+   "en": "desertion",
+   "ipa": "/dɪˈzɜːrʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự bỏ rơi, ruồng bỏ",
+    "sự đào ngũ"
+   ]
+  },
+  {
+   "en": "detest",
+   "ipa": "/dɪˈtest/",
+   "loai": "động từ",
+   "vi": [
+    "ghét cay ghét đắng, căm ghét"
+   ]
+  },
+  {
+   "en": "detestable",
+   "ipa": "/dɪˈtestəbəl/",
+   "loai": "tính từ",
+   "vi": [
+    "đáng ghét, đáng ghê tởm"
+   ]
+  },
+  {
+   "en": "detriment",
+   "ipa": "/ˈdetrəmənt/",
+   "loai": "danh từ",
+   "vi": [
+    "sự tổn hại, điều bất lợi (to the detriment of)"
+   ]
+  },
+  {
+   "en": "detrimental",
+   "ipa": "/ˌdetrəˈmentəl/",
+   "loai": "tính từ",
+   "vi": [
+    "có hại, gây tổn hại"
+   ]
+  },
+  {
+   "en": "detrimentally",
+   "ipa": "/ˌdetrəˈmentəli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách có hại"
+   ]
+  },
+  {
+   "en": "detritus",
+   "ipa": "/dɪˈtraɪtəs/",
+   "loai": "danh từ",
+   "vi": [
+    "rác vụn, mảnh vụn (còn sót lại)"
+   ]
+  },
+  {
+   "en": "devotee",
+   "ipa": "/ˌdevəˈtiː/",
+   "loai": "danh từ",
+   "vi": [
+    "người hâm mộ cuồng nhiệt, người say mê",
+    "tín đồ"
+   ]
+  },
+  {
+   "en": "digitalization",
+   "ipa": "/ˌdɪdʒətələˈzeɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự số hóa, chuyển đổi số"
+   ]
+  },
+  {
+   "en": "digitalize",
+   "ipa": "/ˈdɪdʒɪtəˌlaɪz/",
+   "loai": "động từ",
+   "vi": [
+    "số hóa"
+   ]
+  },
+  {
+   "en": "discard",
+   "ipa": "/dɪˈskɑːrd/",
+   "loai": "động từ",
+   "vi": [
+    "vứt bỏ, loại bỏ",
+    "bỏ (lá bài)"
+   ]
+  },
+  {
+   "en": "discourse",
+   "ipa": "/ˈdɪskɔːrs/",
+   "loai": "danh từ",
+   "vi": [
+    "cuộc thảo luận, sự trao đổi (nghiêm túc)",
+    "diễn ngôn, bài nói/bài viết về một chủ đề"
+   ]
+  },
+  {
+   "en": "disdain",
+   "ipa": "/dɪsˈdeɪn/",
+   "loai": "danh từ",
+   "vi": [
+    "sự khinh thường, sự coi thường"
+   ]
+  },
+  {
+   "en": "disillusionment",
+   "ipa": "/ˌdɪsɪˈluːʒənmənt/",
+   "loai": "danh từ",
+   "vi": [
+    "sự vỡ mộng, sự thất vọng (vì thực tế không như mong đợi)"
+   ]
+  },
+  {
+   "en": "dislodge",
+   "ipa": "/dɪˈslɑːdʒ/",
+   "loai": "động từ",
+   "vi": [
+    "làm bật ra, đánh bật ra khỏi chỗ"
+   ]
+  },
+  {
+   "en": "dismal",
+   "ipa": "/ˈdɪzməl/",
+   "loai": "tính từ",
+   "vi": [
+    "ảm đạm, buồn tẻ",
+    "tồi tệ, thảm hại"
+   ]
+  },
+  {
+   "en": "dismally",
+   "ipa": "/ˈdɪzməli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách thảm hại, tệ hại",
+    "một cách ảm đạm"
+   ]
+  },
+  {
+   "en": "dismay",
+   "ipa": "/dɪˈsmeɪ/",
+   "loai": "danh từ, động từ",
+   "vi": [
+    "sự bàng hoàng, sự thất vọng",
+    "làm bàng hoàng, làm thất vọng"
+   ]
+  },
+  {
+   "en": "dispensary",
+   "ipa": "/dɪˈspensəri/",
+   "loai": "danh từ",
+   "vi": [
+    "phòng phát thuốc, quầy thuốc (ở trường, bệnh viện, cơ quan)"
+   ]
+  },
+  {
+   "en": "dispense",
+   "ipa": "/dɪˈspens/",
+   "loai": "động từ",
+   "vi": [
+    "phân phát, cấp phát (thuốc, hàng từ máy)",
+    "dispense with: bỏ qua, miễn, không cần đến"
+   ]
+  },
+  {
+   "en": "disquieting",
+   "ipa": "/dɪˈskwaɪətɪŋ/",
+   "loai": "tính từ",
+   "vi": [
+    "đáng lo ngại, gây bất an"
+   ]
+  },
+  {
+   "en": "dissect",
+   "ipa": "/daɪˈsekt/",
+   "loai": "động từ",
+   "vi": [
+    "mổ xẻ (để nghiên cứu)",
+    "phân tích kỹ, mổ xẻ (vấn đề)"
+   ]
+  },
+  {
+   "en": "dissection",
+   "ipa": "/daɪˈsekʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự mổ xẻ (để nghiên cứu)",
+    "sự phân tích kỹ"
+   ]
+  },
+  {
+   "en": "dither",
+   "ipa": "/ˈdɪðər/",
+   "loai": "động từ",
+   "vi": [
+    "do dự, lưỡng lự, chần chừ"
+   ]
+  },
+  {
+   "en": "diverge",
+   "ipa": "/dɪˈvɜːrdʒ/",
+   "loai": "động từ",
+   "vi": [
+    "rẽ ra, tách ra (theo hướng khác)",
+    "khác nhau, bất đồng"
+   ]
+  },
+  {
+   "en": "divergence",
+   "ipa": "/daɪˈvɜːrdʒəns/",
+   "loai": "danh từ",
+   "vi": [
+    "sự khác biệt, sự chênh lệch",
+    "sự tách ra, sự phân kỳ"
+   ]
+  },
+  {
+   "en": "divergent",
+   "ipa": "/daɪˈvɜːrdʒənt/",
+   "loai": "tính từ",
+   "vi": [
+    "khác nhau, bất đồng",
+    "tách xa nhau, phân kỳ"
+   ]
+  },
+  {
+   "en": "docile",
+   "ipa": "/ˈdɑːsəl/",
+   "loai": "tính từ",
+   "vi": [
+    "hiền lành, ngoan ngoãn, dễ bảo"
+   ]
+  },
+  {
+   "en": "docilely",
+   "ipa": "/ˈdɑːsəli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách ngoan ngoãn, dễ bảo"
+   ]
+  },
+  {
+   "en": "domestically",
+   "ipa": "/dəˈmestɪkli/",
+   "loai": "trạng từ",
+   "vi": [
+    "trong nước, nội địa",
+    "trong gia đình, việc nhà"
+   ]
+  },
+  {
+   "en": "domesticate",
+   "ipa": "/dəˈmestəˌkeɪt/",
+   "loai": "động từ",
+   "vi": [
+    "thuần hóa (động vật, cây trồng)"
+   ]
+  },
+  {
+   "en": "domestication",
+   "ipa": "/dəˌmestəˈkeɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự thuần hóa"
+   ]
+  },
+  {
+   "en": "dominant",
+   "ipa": "/ˈdɑːmənənt/",
+   "loai": "tính từ",
+   "vi": [
+    "chiếm ưu thế, chi phối",
+    "áp đảo, thích kiểm soát (tính cách)",
+    "trội (gen, tay thuận)"
+   ]
+  },
+  {
+   "en": "dominantly",
+   "ipa": "/ˈdɑːmənəntli/",
+   "loai": "trạng từ",
+   "vi": [
+    "chủ yếu, phần lớn",
+    "một cách áp đảo"
+   ]
+  },
+  {
+   "en": "domination",
+   "ipa": "/ˌdɑːməˈneɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự thống trị, sự chi phối"
+   ]
+  },
+  {
+   "en": "dramatist",
+   "ipa": "/ˈdrɑːmətɪst/",
+   "loai": "danh từ",
+   "vi": [
+    "nhà soạn kịch, nhà viết kịch"
+   ]
+  },
+  {
+   "en": "drawback",
+   "ipa": "/ˈdrɔːˌbæk/",
+   "loai": "danh từ",
+   "vi": [
+    "nhược điểm, mặt hạn chế"
+   ]
+  },
+  {
+   "en": "durable",
+   "ipa": "/ˈdʊrəbəl/",
+   "loai": "tính từ, danh từ",
+   "vi": [
+    "bền, lâu bền",
+    "(số nhiều durables) hàng tiêu dùng lâu bền"
+   ]
+  },
+  {
+   "en": "duration",
+   "ipa": "/dʊˈreɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "khoảng thời gian, thời lượng"
+   ]
+  },
+  {
+   "en": "dutiful",
+   "ipa": "/ˈduːtifəl/",
+   "loai": "tính từ",
+   "vi": [
+    "biết vâng lời, làm tròn bổn phận"
+   ]
+  },
+  {
+   "en": "dutifully",
+   "ipa": "/ˈduːtifəli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách tận tụy, đúng bổn phận",
+    "ngoan ngoãn làm theo"
+   ]
+  },
+  {
+   "en": "dynamically",
+   "ipa": "/daɪˈnæmɪkli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách năng động, sôi nổi",
+    "(kỹ thuật) theo kiểu động, tự thay đổi liên tục"
+   ]
+  },
+  {
+   "en": "eccentric",
+   "ipa": "/ɪkˈsentrɪk/",
+   "loai": "tính từ, danh từ",
+   "vi": [
+    "lập dị, kỳ quặc",
+    "người lập dị"
+   ]
+  },
+  {
+   "en": "eccentrically",
+   "ipa": "/ɪkˈsentrɪkli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách kỳ quặc, lập dị"
+   ]
+  },
+  {
+   "en": "eclectic",
+   "ipa": "/ɪˈklektɪk/",
+   "loai": "tính từ",
+   "vi": [
+    "đa dạng, chọn lọc từ nhiều nguồn/phong cách"
+   ]
+  },
+  {
+   "en": "eclectically",
+   "ipa": "/ɪˈklektɪkli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách đa dạng, pha trộn nhiều phong cách"
+   ]
+  },
+  {
+   "en": "ecstatically",
+   "ipa": "/ekˈstætɪkli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách vô cùng sung sướng, ngây ngất"
+   ]
+  },
+  {
+   "en": "effortless",
+   "ipa": "/ˈefərtləs/",
+   "loai": "tính từ",
+   "vi": [
+    "dễ dàng, không tốn sức",
+    "tự nhiên, nhẹ nhàng"
+   ]
+  },
+  {
+   "en": "ego",
+   "ipa": "/ˈiːɡoʊ/",
+   "loai": "danh từ",
+   "vi": [
+    "cái tôi, lòng tự tôn"
+   ]
+  },
+  {
+   "en": "elaborate",
+   "ipa": "/ɪˈlæbrət/",
+   "loai": "tính từ, động từ",
+   "vi": [
+    "tỉ mỉ, công phu, phức tạp",
+    "nói rõ thêm, trình bày chi tiết"
+   ]
+  },
+  {
+   "en": "elaboration",
+   "ipa": "/ɪˌlæbəˈreɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự trình bày chi tiết, sự giải thích thêm",
+    "sự trau chuốt, sự phát triển thêm"
+   ]
+  },
+  {
+   "en": "elastic",
+   "ipa": "/ɪˈlæstɪk/",
+   "loai": "tính từ, danh từ",
+   "vi": [
+    "co giãn, đàn hồi",
+    "dây thun, dây chun"
+   ]
+  },
+  {
+   "en": "elevate",
+   "ipa": "/ˈeləˌveɪt/",
+   "loai": "động từ",
+   "vi": [
+    "nâng lên, kê cao",
+    "nâng cao (vị thế, chất lượng, tinh thần)"
+   ]
+  },
+  {
+   "en": "elevation",
+   "ipa": "/ˌeləˈveɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "độ cao (so với mực nước biển)",
+    "sự nâng lên, sự thăng tiến"
+   ]
+  },
+  {
+   "en": "elitist",
+   "ipa": "/eɪˈliːtɪst/",
+   "loai": "danh từ, tính từ",
+   "vi": [
+    "người tự coi mình thuộc giới tinh hoa, người coi thường người khác",
+    "(có tính) tinh hoa, coi thường số đông"
+   ]
+  },
+  {
+   "en": "elongate",
+   "ipa": "/ɪˈlɔːŋɡeɪt/",
+   "loai": "động từ",
+   "vi": [
+    "kéo dài ra, làm dài ra"
+   ]
+  },
+  {
+   "en": "elude",
+   "ipa": "/ɪˈluːd/",
+   "loai": "động từ",
+   "vi": [
+    "lẩn tránh, thoát khỏi",
+    "(điều gì) khó nhớ ra, khó hiểu được"
+   ]
+  },
+  {
+   "en": "elusive",
+   "ipa": "/ɪˈluːsɪv/",
+   "loai": "tính từ",
+   "vi": [
+    "khó nắm bắt, khó tìm, khó đạt được"
+   ]
+  },
+  {
+   "en": "embark",
+   "ipa": "/emˈbɑːrk/",
+   "loai": "động từ",
+   "vi": [
+    "embark on: bắt tay vào, bắt đầu (việc mới)",
+    "lên tàu, lên máy bay"
+   ]
+  },
+  {
+   "en": "endorsement",
+   "ipa": "/enˈdɔːrsmənt/",
+   "loai": "danh từ",
+   "vi": [
+    "sự ủng hộ, sự tán thành",
+    "sự quảng bá (của người nổi tiếng cho sản phẩm)"
+   ]
+  },
+  {
+   "en": "engross",
+   "ipa": "/ɪnˈɡroʊs/",
+   "loai": "động từ",
+   "vi": [
+    "cuốn hút, làm mải mê (be engrossed in)"
+   ]
+  },
+  {
+   "en": "engrossing",
+   "ipa": "/ɪnˈɡroʊsɪŋ/",
+   "loai": "tính từ",
+   "vi": [
+    "lôi cuốn, hấp dẫn"
+   ]
+  },
+  {
+   "en": "enormously",
+   "ipa": "/ɪˈnɔːrməsli/",
+   "loai": "trạng từ",
+   "vi": [
+    "vô cùng, hết sức, rất nhiều"
+   ]
+  },
+  {
+   "en": "enterprising",
+   "ipa": "/ˈentərˌpraɪzɪŋ/",
+   "loai": "tính từ",
+   "vi": [
+    "dám nghĩ dám làm, nhiều sáng kiến",
+    "có đầu óc kinh doanh"
+   ]
+  },
+  {
+   "en": "enviable",
+   "ipa": "/ˈenviəbəl/",
+   "loai": "tính từ",
+   "vi": [
+    "đáng ghen tị, đáng mơ ước"
+   ]
+  },
+  {
+   "en": "envisage",
+   "ipa": "/enˈvɪzɪdʒ/",
+   "loai": "động từ",
+   "vi": [
+    "hình dung, dự tính (điều sẽ xảy ra)"
+   ],
+   "anhAnh": "envision"
+  },
+  {
+   "en": "estimation",
+   "ipa": "/ˌestəˈmeɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự đánh giá, ý kiến",
+    "sự ước tính"
+   ]
+  },
+  {
+   "en": "ethical",
+   "ipa": "/ˈeθɪkəl/",
+   "loai": "tính từ",
+   "vi": [
+    "(thuộc) đạo đức",
+    "hợp đạo đức, đúng đắn"
+   ]
+  },
+  {
+   "en": "ethically",
+   "ipa": "/ˈeθɪkəli/",
+   "loai": "trạng từ",
+   "vi": [
+    "về mặt đạo đức",
+    "một cách có đạo đức, có trách nhiệm"
+   ]
+  },
+  {
+   "en": "evoke",
+   "ipa": "/ɪˈvoʊk/",
+   "loai": "động từ",
+   "vi": [
+    "gợi lên (ký ức, cảm xúc, hình ảnh)"
+   ]
+  },
+  {
+   "en": "ewe",
+   "ipa": "/juː/",
+   "loai": "danh từ",
+   "vi": [
+    "cừu cái"
+   ]
+  },
+  {
+   "en": "exert",
+   "ipa": "/ɪɡˈzɜːrt/",
+   "loai": "động từ",
+   "vi": [
+    "dùng, tạo (sức ép, ảnh hưởng)",
+    "exert oneself: gắng sức, cố gắng"
+   ]
+  },
+  {
+   "en": "exhibitionist",
+   "ipa": "/ˌeksəˈbɪʃənɪst/",
+   "loai": "danh từ",
+   "vi": [
+    "người thích phô trương, thích gây chú ý"
+   ]
+  },
+  {
+   "en": "exhilarate",
+   "ipa": "/ɪɡˈzɪləˌreɪt/",
+   "loai": "động từ",
+   "vi": [
+    "làm phấn chấn, làm hồ hởi"
+   ]
+  },
+  {
+   "en": "exhilarating",
+   "ipa": "/ɪɡˈzɪləˌreɪtɪŋ/",
+   "loai": "tính từ",
+   "vi": [
+    "làm phấn khích, đầy hào hứng"
+   ]
+  },
+  {
+   "en": "exhilaration",
+   "ipa": "/ɪɡˌzɪləˈreɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự phấn khích, sự hồ hởi"
+   ]
+  },
+  {
+   "en": "exodus",
+   "ipa": "/ˈeksədəs/",
+   "loai": "danh từ",
+   "vi": [
+    "sự ra đi hàng loạt, làn sóng rời đi"
+   ]
+  },
+  {
+   "en": "exotically",
+   "ipa": "/ɪɡˈzɑːtɪkli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách lạ mắt, mang vẻ ngoại lai"
+   ]
+  },
+  {
+   "en": "expedite",
+   "ipa": "/ˈekspɪˌdaɪt/",
+   "loai": "động từ",
+   "vi": [
+    "đẩy nhanh, xúc tiến"
+   ]
+  },
+  {
+   "en": "expire",
+   "ipa": "/ɪkˈspaɪr/",
+   "loai": "động từ",
+   "vi": [
+    "hết hạn"
+   ]
+  },
+  {
+   "en": "explanatory",
+   "ipa": "/ɪkˈsplænəˌtɔːri/",
+   "loai": "tính từ",
+   "vi": [
+    "để giải thích, mang tính giải thích"
+   ]
+  },
+  {
+   "en": "exploitation",
+   "ipa": "/ˌeksplɔɪˈteɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự bóc lột, sự lợi dụng",
+    "sự khai thác (tài nguyên)"
+   ]
+  },
+  {
+   "en": "explosively",
+   "ipa": "/ekˈsploʊsɪvli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách bùng nổ, dữ dội"
+   ]
+  },
+  {
+   "en": "exterior",
+   "ipa": "/ɪkˈstɪriər/",
+   "loai": "danh từ, tính từ",
+   "vi": [
+    "mặt ngoài, bên ngoài",
+    "vẻ bề ngoài"
+   ]
+  },
+  {
+   "en": "extortion",
+   "ipa": "/ekˈstɔːrʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự tống tiền, sự cưỡng đoạt",
+    "(nói quá) giá cắt cổ"
+   ]
+  },
+  {
+   "en": "extravagance",
+   "ipa": "/ekˈstrævəɡəns/",
+   "loai": "danh từ",
+   "vi": [
+    "sự phung phí, sự hoang phí",
+    "sự xa hoa, món xa xỉ"
+   ]
+  },
+  {
+   "en": "exuberance",
+   "ipa": "/ɪɡˈzuːbərəns/",
+   "loai": "danh từ",
+   "vi": [
+    "sự hồ hởi, sự tràn đầy sức sống"
+   ]
+  },
+  {
+   "en": "exuberant",
+   "ipa": "/ɪɡˈzuːbərənt/",
+   "loai": "tính từ",
+   "vi": [
+    "hồ hởi, sôi nổi, tràn đầy sức sống"
+   ]
+  },
+  {
+   "en": "exuberantly",
+   "ipa": "/ɪɡˈzuːbərəntli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách hồ hởi, sảng khoái"
+   ]
+  },
+  {
+   "en": "fabulously",
+   "ipa": "/ˈfæbjuləsli/",
+   "loai": "trạng từ",
+   "vi": [
+    "cực kỳ, vô cùng",
+    "một cách tuyệt vời"
+   ]
+  },
+  {
+   "en": "facial",
+   "ipa": "/ˈfeɪʃəl/",
+   "loai": "tính từ, danh từ",
+   "vi": [
+    "(thuộc) khuôn mặt",
+    "liệu trình chăm sóc da mặt"
+   ]
+  },
+  {
+   "en": "facilitation",
+   "ipa": "/fəˌsɪləˈteɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự tạo điều kiện thuận lợi",
+    "sự điều phối (cuộc họp, buổi thảo luận)"
+   ]
+  },
+  {
+   "en": "faction",
+   "ipa": "/ˈfækʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "phe, phe phái (trong một nhóm, tổ chức)"
+   ]
+  },
+  {
+   "en": "fanatic",
+   "ipa": "/fəˈnætɪk/",
+   "loai": "danh từ, tính từ",
+   "vi": [
+    "người cuồng nhiệt, người mê (một thứ gì)",
+    "kẻ cuồng tín, người quá khích"
+   ]
+  },
+  {
+   "en": "fanatically",
+   "ipa": "/fəˈnætɪkəli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách cuồng nhiệt, quá mức"
+   ]
+  },
+  {
+   "en": "fanciful",
+   "ipa": "/ˈfænsɪfəl/",
+   "loai": "tính từ",
+   "vi": [
+    "viển vông, hão huyền",
+    "cầu kỳ, giàu trí tưởng tượng"
+   ]
+  },
+  {
+   "en": "farce",
+   "ipa": "/fɑːrs/",
+   "loai": "danh từ",
+   "vi": [
+    "trò hề, chuyện lố bịch",
+    "hài kịch (thể loại)"
+   ]
+  },
+  {
+   "en": "fatality",
+   "ipa": "/fəˈtælɪti/",
+   "loai": "danh từ",
+   "vi": [
+    "người chết, ca tử vong (do tai nạn, thiên tai)",
+    "tỷ lệ tử vong"
+   ]
+  },
+  {
+   "en": "fatigue",
+   "ipa": "/fəˈtiːɡ/",
+   "loai": "danh từ",
+   "vi": [
+    "sự mệt mỏi, kiệt sức",
+    "(kỹ thuật) sự mỏi (của vật liệu)"
+   ]
+  },
+  {
+   "en": "favorably",
+   "ipa": "/ˈfeɪvərəbli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách tích cực, có thiện cảm",
+    "một cách thuận lợi"
+   ]
+  },
+  {
+   "en": "ferocious",
+   "ipa": "/fəˈroʊʃəs/",
+   "loai": "tính từ",
+   "vi": [
+    "hung dữ, dữ tợn",
+    "dữ dội, khốc liệt"
+   ]
+  },
+  {
+   "en": "ferociously",
+   "ipa": "/fəˈroʊʃɪsli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách hung dữ, dữ dội"
+   ]
+  },
+  {
+   "en": "fiddle",
+   "ipa": "/ˈfɪdəl/",
+   "loai": "động từ, danh từ",
+   "vi": [
+    "nghịch, mân mê (fiddle with)",
+    "đàn vĩ cầm (cách gọi thân mật, nhạc dân gian)"
+   ]
+  },
+  {
+   "en": "fiddler",
+   "ipa": "/ˈfɪdələr/",
+   "loai": "danh từ",
+   "vi": [
+    "người chơi vĩ cầm (nhạc dân gian)"
+   ]
+  },
+  {
+   "en": "fiddly",
+   "ipa": "/ˈfɪdli/",
+   "loai": "tính từ",
+   "vi": [
+    "tỉ mẩn, khó làm (vì chi tiết nhỏ)"
+   ],
+   "anhAnh": "finicky"
+  },
+  {
+   "en": "fiend",
+   "ipa": "/fiːnd/",
+   "loai": "danh từ",
+   "vi": [
+    "người mê, người nghiền (một thứ gì)",
+    "kẻ độc ác, ác quỷ"
+   ]
+  },
+  {
+   "en": "fiendish",
+   "ipa": "/ˈfiːndɪʃ/",
+   "loai": "tính từ",
+   "vi": [
+    "quỷ quyệt, hiểm độc",
+    "cực kỳ khó, rắc rối"
+   ]
+  },
+  {
+   "en": "fiendishly",
+   "ipa": "/ˈfiːndɪʃli/",
+   "loai": "trạng từ",
+   "vi": [
+    "cực kỳ, vô cùng (khó, thông minh, lạnh...)"
+   ]
+  },
+  {
+   "en": "fiercely",
+   "ipa": "/ˈfɪrsli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách dữ dội, dữ tợn",
+    "một cách quyết liệt, mãnh liệt"
+   ]
+  },
+  {
+   "en": "firewall",
+   "ipa": "/ˈfaɪrwɑːl/",
+   "loai": "danh từ",
+   "vi": [
+    "tường lửa (bảo mật máy tính)"
+   ]
+  },
+  {
+   "en": "fissure",
+   "ipa": "/ˈfɪʃər/",
+   "loai": "danh từ",
+   "vi": [
+    "khe nứt, vết nứt (sâu, dài)"
+   ]
+  },
+  {
+   "en": "fixture",
+   "ipa": "/ˈfɪkstʃər/",
+   "loai": "danh từ",
+   "vi": [
+    "thiết bị gắn cố định (đèn, vòi, bồn rửa)",
+    "người/vật quen thuộc, gắn bó lâu năm"
+   ]
+  },
+  {
+   "en": "flashback",
+   "ipa": "/ˈflæʃˌbæk/",
+   "loai": "danh từ",
+   "vi": [
+    "cảnh hồi tưởng (phim, truyện)",
+    "ký ức ùa về đột ngột"
+   ]
+  },
+  {
+   "en": "flask",
+   "ipa": "/flæsk/",
+   "loai": "danh từ",
+   "vi": [
+    "bình giữ nhiệt, bình nhỏ mang theo",
+    "bình thí nghiệm"
+   ]
+  },
+  {
+   "en": "flatter",
+   "ipa": "/ˈflætər/",
+   "loai": "động từ",
+   "vi": [
+    "tâng bốc, nịnh",
+    "be flattered: thấy hãnh diện, vui (vì được khen)",
+    "làm (ai) trông đẹp hơn"
+   ]
+  },
+  {
+   "en": "flattery",
+   "ipa": "/ˈflætəri/",
+   "loai": "danh từ",
+   "vi": [
+    "lời tâng bốc, lời nịnh"
+   ]
+  },
+  {
+   "en": "flick",
+   "ipa": "/flɪk/",
+   "loai": "động từ",
+   "vi": [
+    "búng, phẩy, hất nhẹ",
+    "bật/tắt nhanh (công tắc)",
+    "flick through: lật/lướt nhanh"
+   ]
+  },
+  {
+   "en": "flicker",
+   "ipa": "/ˈflɪkər/",
+   "loai": "danh từ, động từ",
+   "vi": [
+    "ánh lập lòe, sự chập chờn",
+    "thoáng (hy vọng, cảm xúc)",
+    "(đèn, lửa) chập chờn, lập lòe"
+   ]
+  },
+  {
+   "en": "flourish",
+   "ipa": "/ˈflɜːrɪʃ/",
+   "loai": "động từ, danh từ",
+   "vi": [
+    "phát triển mạnh, phát đạt",
+    "cử chỉ khoa trương, nét hoa mỹ"
+   ]
+  },
+  {
+   "en": "folktale",
+   "ipa": "/ˈfoʊkˌteɪl/",
+   "loai": "danh từ",
+   "vi": [
+    "truyện dân gian"
+   ]
+  },
+  {
+   "en": "forensic",
+   "ipa": "/fəˈrensɪk/",
+   "loai": "tính từ",
+   "vi": [
+    "(thuộc) pháp y, khoa học điều tra",
+    "(kế toán, kiểm tra) mang tính điều tra, rất kỹ lưỡng"
+   ]
+  },
+  {
+   "en": "forfeit",
+   "ipa": "/ˈfɔːrfɪt/",
+   "loai": "động từ",
+   "vi": [
+    "mất, bị tước (do vi phạm quy định)",
+    "bị xử thua, bỏ cuộc"
+   ]
+  },
+  {
+   "en": "formality",
+   "ipa": "/fɔːrˈmæləti/",
+   "loai": "danh từ",
+   "vi": [
+    "thủ tục, nghi thức",
+    "sự trang trọng, khách sáo"
+   ]
+  },
+  {
+   "en": "formulate",
+   "ipa": "/ˈfɔːrmjəˌleɪt/",
+   "loai": "động từ",
+   "vi": [
+    "xây dựng, đề ra (kế hoạch, chiến lược)",
+    "diễn đạt (ý tưởng) một cách rõ ràng"
+   ]
+  },
+  {
+   "en": "fossil",
+   "ipa": "/ˈfɑːsəl/",
+   "loai": "danh từ",
+   "vi": [
+    "hóa thạch"
+   ]
+  },
+  {
+   "en": "fraction",
+   "ipa": "/ˈfrækʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "phần nhỏ, một phần",
+    "phân số"
+   ]
+  },
+  {
+   "en": "fragmentation",
+   "ipa": "/ˌfræɡmənˈteɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự phân mảnh, sự chia nhỏ"
+   ]
+  },
+  {
+   "en": "frostily",
+   "ipa": "/ˈfrɔːstɪli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách lạnh lùng, lạnh nhạt"
+   ]
+  },
+  {
+   "en": "frosty",
+   "ipa": "/ˈfrɔːsti/",
+   "loai": "tính từ",
+   "vi": [
+    "giá rét, phủ sương giá",
+    "lạnh nhạt, thiếu thân thiện"
+   ]
+  },
+  {
+   "en": "fuse",
+   "ipa": "/fjuːz/",
+   "loai": "động từ, danh từ",
+   "vi": [
+    "hợp nhất, kết hợp; nung chảy dính lại",
+    "cầu chì"
+   ]
+  },
+  {
+   "en": "fusion",
+   "ipa": "/ˈfjuːʒən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự kết hợp, sự hợp nhất",
+    "(vật lý) phản ứng tổng hợp hạt nhân"
+   ]
+  },
+  {
+   "en": "gadget",
+   "ipa": "/ˈɡædʒət/",
+   "loai": "danh từ",
+   "vi": [
+    "thiết bị nhỏ tiện ích, đồ công nghệ"
+   ]
+  },
+  {
+   "en": "gamely",
+   "ipa": "/ˈɡeɪmli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách gan dạ, sẵn lòng (dù khó khăn)"
+   ]
+  },
+  {
+   "en": "gape",
+   "ipa": "/ɡeɪp/",
+   "loai": "động từ",
+   "vi": [
+    "há hốc mồm nhìn",
+    "mở toang, hở rộng"
+   ]
+  },
+  {
+   "en": "gem",
+   "ipa": "/dʒem/",
+   "loai": "danh từ",
+   "vi": [
+    "đá quý",
+    "người/vật quý giá, tuyệt vời"
+   ]
+  },
+  {
+   "en": "genome",
+   "ipa": "/ˈdʒiːˌnoʊm/",
+   "loai": "danh từ",
+   "vi": [
+    "bộ gen"
+   ]
+  },
+  {
+   "en": "geological",
+   "ipa": "/ˌdʒiːəˈlɑːdʒɪkəl/",
+   "loai": "tính từ",
+   "vi": [
+    "(thuộc) địa chất"
+   ]
+  },
+  {
+   "en": "geologically",
+   "ipa": "/ˌdʒiːəˈlɑːdʒɪkli/",
+   "loai": "trạng từ",
+   "vi": [
+    "về mặt địa chất"
+   ]
+  },
+  {
+   "en": "ghostly",
+   "ipa": "/ˈɡoʊstli/",
+   "loai": "tính từ",
+   "vi": [
+    "như ma, mờ ảo",
+    "nhợt nhạt"
+   ]
+  },
+  {
+   "en": "gig",
+   "ipa": "/ɡɪɡ/",
+   "loai": "danh từ",
+   "vi": [
+    "buổi diễn (nhạc)",
+    "việc làm ngắn hạn, việc tự do",
+    "(khẩu ngữ) gigabyte"
+   ]
+  },
+  {
+   "en": "glean",
+   "ipa": "/ɡliːn/",
+   "loai": "động từ",
+   "vi": [
+    "thu lượm, góp nhặt (thông tin, kiến thức)"
+   ]
+  },
+  {
+   "en": "glum",
+   "ipa": "/ɡlʌm/",
+   "loai": "tính từ",
+   "vi": [
+    "rầu rĩ, ủ rũ"
+   ]
+  },
+  {
+   "en": "glumly",
+   "ipa": "/ˈɡlʌmli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách rầu rĩ, buồn bã"
+   ]
+  },
+  {
+   "en": "gnaw",
+   "ipa": "/nɔː/",
+   "loai": "động từ",
+   "vi": [
+    "gặm, nhấm",
+    "(lo lắng) giày vò, day dứt"
+   ]
+  },
+  {
+   "en": "goose",
+   "ipa": "/ɡuːs/",
+   "loai": "danh từ",
+   "vi": [
+    "con ngỗng"
+   ]
+  },
+  {
+   "en": "gourmet",
+   "ipa": "/ˈɡʊrˌmeɪ/",
+   "loai": "danh từ, tính từ",
+   "vi": [
+    "người sành ăn",
+    "(món ăn) cao cấp, tinh tế"
+   ]
+  },
+  {
+   "en": "graft",
+   "ipa": "/ɡræft/",
+   "loai": "động từ",
+   "vi": [
+    "ghép (cây, da, mô)"
+   ]
+  },
+  {
+   "en": "grapefruit",
+   "ipa": "/ˈɡreɪpˌfruːt/",
+   "loai": "danh từ",
+   "vi": [
+    "bưởi chùm"
+   ]
+  },
+  {
+   "en": "grounds",
+   "ipa": "/ɡraʊndz/",
+   "loai": "danh từ",
+   "vi": [
+    "lý do, căn cứ",
+    "khuôn viên (quanh tòa nhà)",
+    "bã (cà phê)"
+   ]
+  },
+  {
+   "en": "gruelling",
+   "ipa": "/ˈɡruːəlɪŋ/",
+   "loai": "tính từ",
+   "vi": [
+    "mệt nhọc, vất vả, khắc nghiệt"
+   ]
+  },
+  {
+   "en": "gruesome",
+   "ipa": "/ˈɡruːsəm/",
+   "loai": "tính từ",
+   "vi": [
+    "ghê rợn, khủng khiếp"
+   ]
+  },
+  {
+   "en": "gruesomely",
+   "ipa": "/ˈɡruːsəmli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách ghê rợn, khủng khiếp"
+   ]
+  },
+  {
+   "en": "grumble",
+   "ipa": "/ˈɡrʌmbəl/",
+   "loai": "động từ",
+   "vi": [
+    "càu nhàu, phàn nàn",
+    "(bụng) sôi, (sấm) ì ầm"
+   ]
+  },
+  {
+   "en": "gush",
+   "ipa": "/ɡʌʃ/",
+   "loai": "động từ, danh từ",
+   "vi": [
+    "phun ra, trào ra",
+    "khen nức nở, nói tuôn trào",
+    "dòng chảy mạnh"
+   ]
+  },
+  {
+   "en": "gushing",
+   "ipa": "/ˈɡʌʃɪŋ/",
+   "loai": "tính từ",
+   "vi": [
+    "tuôn trào, phun ra",
+    "(lời khen) nồng nhiệt thái quá"
+   ]
+  },
+  {
+   "en": "gushingly",
+   "ipa": "/ˈɡʌʃɪŋli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách nồng nhiệt thái quá, khen không ngớt"
+   ]
+  },
+  {
+   "en": "gusto",
+   "ipa": "/ˈɡʌˌstoʊ/",
+   "loai": "danh từ",
+   "vi": [
+    "sự hăng say, sự thích thú"
+   ]
+  },
+  {
+   "en": "gutsy",
+   "ipa": "/ˈɡʌtsi/",
+   "loai": "tính từ",
+   "vi": [
+    "gan dạ, can đảm"
+   ]
+  },
+  {
+   "en": "hack",
+   "ipa": "/hæk/",
+   "loai": "động từ, danh từ",
+   "vi": [
+    "chặt, đốn, phát (cây)",
+    "xâm nhập trái phép (máy tính)",
+    "mẹo, cách làm nhanh (life hack)"
+   ]
+  },
+  {
+   "en": "haggle",
+   "ipa": "/ˈhæɡəl/",
+   "loai": "động từ",
+   "vi": [
+    "mặc cả, trả giá"
+   ]
+  },
+  {
+   "en": "harass",
+   "ipa": "/həˈræs/",
+   "loai": "động từ",
+   "vi": [
+    "quấy rối",
+    "làm phiền liên tục, gây sức ép"
+   ]
+  },
+  {
+   "en": "harassment",
+   "ipa": "/həˈræsmənt/",
+   "loai": "danh từ",
+   "vi": [
+    "sự quấy rối"
+   ]
+  },
+  {
+   "en": "headstrong",
+   "ipa": "/ˈhedˌstrɔːŋ/",
+   "loai": "tính từ",
+   "vi": [
+    "bướng bỉnh, cứng đầu"
+   ]
+  },
+  {
+   "en": "hedgehog",
+   "ipa": "/ˈhedʒˌhɑːɡ/",
+   "loai": "danh từ",
+   "vi": [
+    "con nhím (loại nhỏ, lông gai)"
+   ]
+  },
+  {
+   "en": "heifer",
+   "ipa": "/ˈhefər/",
+   "loai": "danh từ",
+   "vi": [
+    "bò cái tơ (chưa đẻ)"
+   ]
+  },
+  {
+   "en": "heighten",
+   "ipa": "/ˈhaɪtən/",
+   "loai": "động từ",
+   "vi": [
+    "làm tăng, nâng cao (cảm xúc, nhận thức, nguy cơ)"
+   ]
+  },
+  {
+   "en": "heroine",
+   "ipa": "/ˈheroʊən/",
+   "loai": "danh từ",
+   "vi": [
+    "nữ anh hùng, người phụ nữ đáng khâm phục",
+    "nữ nhân vật chính (truyện, phim)"
+   ]
+  },
+  {
+   "en": "hibernate",
+   "ipa": "/ˈhaɪbərˌneɪt/",
+   "loai": "động từ",
+   "vi": [
+    "ngủ đông",
+    "(máy tính) chuyển sang chế độ ngủ đông"
+   ]
+  },
+  {
+   "en": "hibernation",
+   "ipa": "/ˌhaɪbərˈneɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự ngủ đông"
+   ]
+  },
+  {
+   "en": "homely",
+   "ipa": "/ˈhoʊmli/",
+   "loai": "tính từ",
+   "vi": [
+    "ấm cúng, giản dị như ở nhà (Anh–Anh)",
+    "(Mỹ, nói về người) không ưa nhìn, kém sắc"
+   ],
+   "anhAnh": "homey"
+  },
+  {
+   "en": "honk",
+   "ipa": "/hɑːŋk/",
+   "loai": "động từ, danh từ",
+   "vi": [
+    "bấm còi (xe)",
+    "(ngỗng) kêu",
+    "tiếng còi xe"
+   ]
+  },
+  {
+   "en": "hostess",
+   "ipa": "/ˈhoʊstəs/",
+   "loai": "danh từ",
+   "vi": [
+    "nữ chủ nhà (tiếp khách)",
+    "nhân viên đón khách (nhà hàng)"
+   ]
+  },
+  {
+   "en": "hostile",
+   "ipa": "/ˈhɑːstəl/",
+   "loai": "tính từ",
+   "vi": [
+    "thù địch, không thân thiện",
+    "chống đối, phản đối",
+    "khắc nghiệt (môi trường)"
+   ]
+  },
+  {
+   "en": "hostility",
+   "ipa": "/hɑːˈstɪləti/",
+   "loai": "danh từ",
+   "vi": [
+    "sự thù địch, thái độ thù địch",
+    "sự phản đối gay gắt"
+   ]
+  },
+  {
+   "en": "hypocrisy",
+   "ipa": "/hɪˈpɑːkrəsi/",
+   "loai": "danh từ",
+   "vi": [
+    "thói đạo đức giả"
+   ]
+  },
+  {
+   "en": "hypocrite",
+   "ipa": "/ˈhɪpəˌkrɪt/",
+   "loai": "danh từ",
+   "vi": [
+    "kẻ đạo đức giả"
+   ]
+  },
+  {
+   "en": "hypocritical",
+   "ipa": "/ˌhɪpəˈkrɪtɪkəl/",
+   "loai": "tính từ",
+   "vi": [
+    "đạo đức giả"
+   ]
+  },
+  {
+   "en": "hypocritically",
+   "ipa": "/ˌhɪpəˈkrɪtɪkli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách đạo đức giả"
+   ]
+  },
+  {
+   "en": "immense",
+   "ipa": "/ɪˈmens/",
+   "loai": "tính từ",
+   "vi": [
+    "to lớn, bao la, rất nhiều"
+   ]
+  },
+  {
+   "en": "immensely",
+   "ipa": "/ɪˈmensli/",
+   "loai": "trạng từ",
+   "vi": [
+    "vô cùng, hết sức"
+   ]
+  },
+  {
+   "en": "immortalize",
+   "ipa": "/ɪˈmɔːrtəlaɪz/",
+   "loai": "động từ",
+   "vi": [
+    "làm cho bất tử, lưu danh mãi mãi",
+    "lưu giữ mãi (khoảnh khắc, hình ảnh)"
+   ]
+  },
+  {
+   "en": "imp",
+   "ipa": "/ɪmp/",
+   "loai": "danh từ",
+   "vi": [
+    "tiểu quỷ (trong truyện)",
+    "đứa trẻ tinh nghịch"
+   ]
+  },
+  {
+   "en": "impede",
+   "ipa": "/ɪmˈpiːd/",
+   "loai": "động từ",
+   "vi": [
+    "cản trở, gây trở ngại"
+   ]
+  },
+  {
+   "en": "impediment",
+   "ipa": "/ɪmˈpedəmənt/",
+   "loai": "danh từ",
+   "vi": [
+    "trở ngại, chướng ngại",
+    "tật (về nói), speech impediment: tật nói ngọng, nói lắp"
+   ]
+  },
+  {
+   "en": "impersonal",
+   "ipa": "/ɪmˈpɜːrsənəl/",
+   "loai": "tính từ",
+   "vi": [
+    "thiếu tính cá nhân, lạnh lùng, thiếu gần gũi",
+    "khách quan, không nhắm vào ai"
+   ]
+  },
+  {
+   "en": "impersonally",
+   "ipa": "/ɪmˈpɜːrsənəli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách lạnh lùng, thiếu tính cá nhân"
+   ]
+  },
+  {
+   "en": "impersonate",
+   "ipa": "/ɪmˈpɜːrsəˌneɪt/",
+   "loai": "động từ",
+   "vi": [
+    "đóng giả, mạo danh",
+    "nhại, bắt chước (giọng, điệu bộ của ai)"
+   ]
+  },
+  {
+   "en": "impersonation",
+   "ipa": "/ˌɪmpərsəˈneɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự nhại, sự bắt chước (để gây cười)",
+    "sự mạo danh"
+   ]
+  },
+  {
+   "en": "impersonator",
+   "ipa": "/ɪmˈpɜːrsəneɪtər/",
+   "loai": "danh từ",
+   "vi": [
+    "người nhại, người đóng giả (nghệ sĩ)",
+    "kẻ mạo danh"
+   ]
+  },
+  {
+   "en": "impervious",
+   "ipa": "/ɪmˈpɜːrviəs/",
+   "loai": "tính từ",
+   "vi": [
+    "không thấm (nước, khí)",
+    "không bị ảnh hưởng, thờ ơ (trước lời chỉ trích...)"
+   ]
+  },
+  {
+   "en": "impish",
+   "ipa": "/ˈɪmpɪʃ/",
+   "loai": "tính từ",
+   "vi": [
+    "tinh nghịch, tinh quái"
+   ]
+  },
+  {
+   "en": "impishly",
+   "ipa": "/ˈɪmpɪʃli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách tinh nghịch"
+   ]
+  },
+  {
+   "en": "implicate",
+   "ipa": "/ˈɪmplɪˌkeɪt/",
+   "loai": "động từ",
+   "vi": [
+    "cho thấy (ai) có liên quan (đến việc xấu), làm liên lụy"
+   ]
+  },
+  {
+   "en": "impoverished",
+   "ipa": "/ɪmˈpɑːvrɪʃt/",
+   "loai": "tính từ",
+   "vi": [
+    "nghèo khổ, bần cùng",
+    "nghèo nàn, cạn kiệt (đất, tài nguyên)"
+   ]
+  },
+  {
+   "en": "incision",
+   "ipa": "/ɪnˈsɪʒən/",
+   "loai": "danh từ",
+   "vi": [
+    "vết rạch, đường mổ"
+   ]
+  },
+  {
+   "en": "incisor",
+   "ipa": "/ɪnˈsaɪzər/",
+   "loai": "danh từ",
+   "vi": [
+    "răng cửa"
+   ]
+  },
+  {
+   "en": "inclusion",
+   "ipa": "/ɪnˈkluːʒən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự bao gồm, sự đưa vào",
+    "sự hòa nhập, không phân biệt (ai cũng được tham gia)"
+   ]
+  },
+  {
+   "en": "inclusive",
+   "ipa": "/ɪnˈkluːsɪv/",
+   "loai": "tính từ",
+   "vi": [
+    "bao gồm, tính cả",
+    "hòa nhập, không loại trừ ai"
+   ]
+  },
+  {
+   "en": "inclusively",
+   "ipa": "/ɪnˈkluːsɪvli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách hòa nhập, không loại trừ ai",
+    "tính cả, bao gồm"
+   ]
+  },
+  {
+   "en": "indefinite",
+   "ipa": "/ɪnˈdefənət/",
+   "loai": "tính từ",
+   "vi": [
+    "không xác định, vô thời hạn",
+    "không rõ ràng"
+   ]
+  },
+  {
+   "en": "indefinitely",
+   "ipa": "/ɪnˈdefənətli/",
+   "loai": "trạng từ",
+   "vi": [
+    "vô thời hạn"
+   ]
+  },
+  {
+   "en": "individuality",
+   "ipa": "/ˌɪndəˌvɪdʒuˈæləti/",
+   "loai": "danh từ",
+   "vi": [
+    "cá tính, nét riêng"
+   ]
+  },
+  {
+   "en": "induct",
+   "ipa": "/ɪnˈdʌkt/",
+   "loai": "động từ",
+   "vi": [
+    "kết nạp, chính thức đưa vào (tổ chức, vị trí, danh sách vinh danh)"
+   ]
+  },
+  {
+   "en": "induction",
+   "ipa": "/ɪnˈdʌkʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự kết nạp, lễ nhậm chức",
+    "buổi đào tạo nhập môn cho người mới",
+    "(bếp) cảm ứng từ"
+   ]
+  },
+  {
+   "en": "inexcusable",
+   "ipa": "/ˌɪnɪkˈskjuːzəbəl/",
+   "loai": "tính từ",
+   "vi": [
+    "không thể tha thứ, không thể bào chữa"
+   ]
+  },
+  {
+   "en": "inexcusably",
+   "ipa": "/ˌɪnɪkˈskjuːzəbli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách không thể tha thứ, không thể chấp nhận"
+   ]
+  },
+  {
+   "en": "inexhaustible",
+   "ipa": "/ˌɪnɪɡˈzɔːstəbəl/",
+   "loai": "tính từ",
+   "vi": [
+    "vô tận, không bao giờ cạn"
+   ]
+  },
+  {
+   "en": "inexplicable",
+   "ipa": "/ˌɪnəkˈsplɪsəbəl/",
+   "loai": "tính từ",
+   "vi": [
+    "không thể giải thích được, khó hiểu"
+   ]
+  },
+  {
+   "en": "inexplicably",
+   "ipa": "/ˌɪnɪkˈsplɪkəbli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách khó hiểu, không thể giải thích"
+   ]
+  },
+  {
+   "en": "ingenious",
+   "ipa": "/ɪnˈdʒiːnjəs/",
+   "loai": "tính từ",
+   "vi": [
+    "tài tình, khéo léo, sáng tạo"
+   ]
+  },
+  {
+   "en": "ingenuity",
+   "ipa": "/ˌɪndʒəˈnuːəti/",
+   "loai": "danh từ",
+   "vi": [
+    "sự khéo léo, tài sáng tạo"
+   ]
+  },
+  {
+   "en": "inherent",
+   "ipa": "/ɪnˈhɪrənt/",
+   "loai": "tính từ",
+   "vi": [
+    "vốn có, cố hữu"
+   ]
+  },
+  {
+   "en": "inherently",
+   "ipa": "/ɪnˈhɪrəntli/",
+   "loai": "trạng từ",
+   "vi": [
+    "vốn dĩ, về bản chất"
+   ]
+  },
+  {
+   "en": "inheritance",
+   "ipa": "/ɪnˈherətəns/",
+   "loai": "danh từ",
+   "vi": [
+    "tài sản thừa kế, sự thừa kế",
+    "sự thừa hưởng (đặc điểm di truyền)"
+   ]
+  },
+  {
+   "en": "injustice",
+   "ipa": "/ɪnˈdʒʌstɪs/",
+   "loai": "danh từ",
+   "vi": [
+    "sự bất công, việc bất công"
+   ]
+  },
+  {
+   "en": "innovate",
+   "ipa": "/ˈɪnəˌveɪt/",
+   "loai": "động từ",
+   "vi": [
+    "đổi mới, sáng tạo (cái mới)"
+   ]
+  },
+  {
+   "en": "insecure",
+   "ipa": "/ˌɪnsɪˈkjʊr/",
+   "loai": "tính từ",
+   "vi": [
+    "thiếu tự tin, bất an",
+    "không an toàn, không chắc chắn"
+   ]
+  },
+  {
+   "en": "insecurely",
+   "ipa": "/ˌɪnsɪˈkjʊrli/",
+   "loai": "trạng từ",
+   "vi": [
+    "không chắc chắn, lỏng lẻo",
+    "một cách thiếu tự tin"
+   ]
+  },
+  {
+   "en": "insensitive",
+   "ipa": "/ɪnˈsensətɪv/",
+   "loai": "tính từ",
+   "vi": [
+    "vô tâm, thiếu tế nhị",
+    "không nhạy cảm, không phản ứng (với)"
+   ]
+  },
+  {
+   "en": "insensitively",
+   "ipa": "/ɪnˈsensətɪvli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách vô tâm, thiếu tế nhị"
+   ]
+  },
+  {
+   "en": "insightful",
+   "ipa": "/ˈɪnˌsaɪtfəl/",
+   "loai": "tính từ",
+   "vi": [
+    "sâu sắc, có hiểu biết sâu"
+   ]
+  },
+  {
+   "en": "insightfully",
+   "ipa": "/ˈɪnˌsaɪtfəli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách sâu sắc"
+   ]
+  },
+  {
+   "en": "instinctive",
+   "ipa": "/ɪnˈstɪŋktɪv/",
+   "loai": "tính từ",
+   "vi": [
+    "theo bản năng, tự nhiên"
+   ]
+  },
+  {
+   "en": "instinctively",
+   "ipa": "/ɪnˈstɪŋktɪvli/",
+   "loai": "trạng từ",
+   "vi": [
+    "theo bản năng"
+   ]
+  },
+  {
+   "en": "insubordinate",
+   "ipa": "/ˌɪnsəˈbɔːrdənət/",
+   "loai": "tính từ",
+   "vi": [
+    "không vâng lời, chống đối cấp trên"
+   ]
+  },
+  {
+   "en": "insubordinately",
+   "ipa": "/ˌɪnsəˈbɔːrdənətli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách bất tuân, chống đối cấp trên"
+   ]
+  },
+  {
+   "en": "insubordination",
+   "ipa": "/ˌɪnsəˌbɔːrdəˈneɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự bất tuân, sự chống lệnh cấp trên"
+   ]
+  },
+  {
+   "en": "integral",
+   "ipa": "/ˈɪntəɡrəl/",
+   "loai": "tính từ",
+   "vi": [
+    "không thể thiếu, thiết yếu",
+    "(toán) tích phân"
+   ]
+  },
+  {
+   "en": "intellect",
+   "ipa": "/ˈɪntəˌlekt/",
+   "loai": "danh từ",
+   "vi": [
+    "trí tuệ, trí năng",
+    "người có trí tuệ"
+   ]
+  },
+  {
+   "en": "interject",
+   "ipa": "/ˌɪntərˈdʒekt/",
+   "loai": "động từ",
+   "vi": [
+    "xen vào, nói chen vào"
+   ]
+  },
+  {
+   "en": "interjection",
+   "ipa": "/ˌɪntərˈdʒekʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "lời nói chen vào",
+    "(ngữ pháp) thán từ"
+   ]
+  },
+  {
+   "en": "intuit",
+   "ipa": "/ɪnˈtuːət/",
+   "loai": "động từ",
+   "vi": [
+    "cảm nhận bằng trực giác"
+   ]
+  },
+  {
+   "en": "intuition",
+   "ipa": "/ˌɪntuˈɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "trực giác"
+   ]
+  },
+  {
+   "en": "intuitive",
+   "ipa": "/ɪnˈtuːətɪv/",
+   "loai": "tính từ",
+   "vi": [
+    "dễ hiểu, dễ dùng (không cần hướng dẫn)",
+    "theo trực giác"
+   ]
+  },
+  {
+   "en": "intuitively",
+   "ipa": "/ɪnˈtuːɪtɪvli/",
+   "loai": "trạng từ",
+   "vi": [
+    "theo trực giác",
+    "một cách dễ hiểu, tự nhiên"
+   ]
+  },
+  {
+   "en": "invoice",
+   "ipa": "/ˈɪnvɔɪs/",
+   "loai": "danh từ",
+   "vi": [
+    "hóa đơn (đòi thanh toán)"
+   ]
+  },
+  {
+   "en": "irate",
+   "ipa": "/aɪˈreɪt/",
+   "loai": "tính từ",
+   "vi": [
+    "giận dữ, nổi giận"
+   ]
+  },
+  {
+   "en": "irately",
+   "ipa": "/aɪˈreɪtli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách giận dữ, tức tối"
+   ]
+  },
+  {
+   "en": "irony",
+   "ipa": "/ˈaɪrəni/",
+   "loai": "danh từ",
+   "vi": [
+    "sự trớ trêu, điều trớ trêu",
+    "lối nói mỉa mai"
+   ]
+  },
+  {
+   "en": "isolated",
+   "ipa": "/ˈaɪsəˌleɪtəd/",
+   "loai": "tính từ",
+   "vi": [
+    "bị cô lập, cô đơn",
+    "biệt lập, hẻo lánh",
+    "riêng lẻ, cá biệt"
+   ]
+  },
+  {
+   "en": "itinerary",
+   "ipa": "/aɪˈtɪnəˌreri/",
+   "loai": "danh từ",
+   "vi": [
+    "lịch trình (chuyến đi)"
+   ]
+  },
+  {
+   "en": "jersey",
+   "ipa": "/ˈdʒɜːrzi/",
+   "loai": "danh từ",
+   "vi": [
+    "áo đấu (thể thao)",
+    "áo len chui đầu"
+   ]
+  },
+  {
+   "en": "jurisdiction",
+   "ipa": "/ˌdʒʊrəsˈdɪkʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "quyền tài phán, thẩm quyền (xét xử, giải quyết)",
+    "phạm vi quyền hạn"
+   ]
+  },
+  {
+   "en": "justly",
+   "ipa": "/ˈdʒʌstli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách chính đáng, xứng đáng",
+    "một cách công bằng"
+   ]
+  },
+  {
+   "en": "juvenile",
+   "ipa": "/ˈdʒuːvənəl/",
+   "loai": "tính từ, danh từ",
+   "vi": [
+    "trẻ con, ấu trĩ",
+    "(thuộc) vị thành niên",
+    "người vị thành niên"
+   ]
+  },
+  {
+   "en": "knowledgeable",
+   "ipa": "/ˈnɑːlədʒəbəl/",
+   "loai": "tính từ",
+   "vi": [
+    "am hiểu, hiểu biết rộng"
+   ]
+  },
+  {
+   "en": "lackluster",
+   "ipa": "/ˈlækˌlʌstər/",
+   "loai": "tính từ",
+   "vi": [
+    "nhạt nhòa, thiếu sức sống, kém hấp dẫn"
+   ]
+  },
+  {
+   "en": "lapse",
+   "ipa": "/læps/",
+   "loai": "danh từ, động từ",
+   "vi": [
+    "sự sơ suất, sai sót nhất thời",
+    "khoảng thời gian trôi qua",
+    "hết hiệu lực (hợp đồng, bảo hiểm...)"
+   ]
+  },
+  {
+   "en": "latent",
+   "ipa": "/ˈleɪtənt/",
+   "loai": "tính từ",
+   "vi": [
+    "tiềm ẩn, ngấm ngầm"
+   ]
+  },
+  {
+   "en": "lavatory",
+   "ipa": "/ˈlævəˌtɔːri/",
+   "loai": "danh từ",
+   "vi": [
+    "nhà vệ sinh"
+   ]
+  },
+  {
+   "en": "legacy",
+   "ipa": "/ˈleɡəsi/",
+   "loai": "danh từ",
+   "vi": [
+    "di sản, điều để lại cho đời sau",
+    "tài sản thừa kế",
+    "(công nghệ) hệ thống cũ còn dùng"
+   ]
+  },
+  {
+   "en": "lethargic",
+   "ipa": "/ləˈθɑːrdʒɪk/",
+   "loai": "tính từ",
+   "vi": [
+    "uể oải, lờ đờ, thiếu năng lượng"
+   ]
+  },
+  {
+   "en": "lethargically",
+   "ipa": "/ləˈθɑːrdʒɪkli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách uể oải, lờ đờ"
+   ]
+  },
+  {
+   "en": "lethargy",
+   "ipa": "/ˈleθərdʒi/",
+   "loai": "danh từ",
+   "vi": [
+    "trạng thái uể oải, lờ đờ, thiếu sinh khí"
+   ]
+  },
+  {
+   "en": "liaison",
+   "ipa": "/liˈeɪˌzɑːn/",
+   "loai": "danh từ",
+   "vi": [
+    "sự liên lạc, phối hợp",
+    "người liên lạc, đầu mối liên hệ"
+   ]
+  },
+  {
+   "en": "likelihood",
+   "ipa": "/ˈlaɪkliˌhʊd/",
+   "loai": "danh từ",
+   "vi": [
+    "khả năng (xảy ra)"
+   ]
+  },
+  {
+   "en": "limitless",
+   "ipa": "/ˈlɪmətləs/",
+   "loai": "tính từ",
+   "vi": [
+    "vô hạn, không giới hạn"
+   ]
+  },
+  {
+   "en": "linear",
+   "ipa": "/ˈlɪniər/",
+   "loai": "tính từ",
+   "vi": [
+    "tuyến tính, theo đường thẳng",
+    "theo trình tự từng bước"
+   ]
+  },
+  {
+   "en": "linearly",
+   "ipa": "/ˈlɪniərli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách tuyến tính, đều đặn theo đường thẳng"
+   ]
+  },
+  {
+   "en": "loom",
+   "ipa": "/luːm/",
+   "loai": "động từ",
+   "vi": [
+    "hiện ra lờ mờ, lù lù",
+    "sắp xảy ra, đến gần (gây lo lắng)"
+   ]
+  },
+  {
+   "en": "ludicrous",
+   "ipa": "/ˈluːdəkrəs/",
+   "loai": "tính từ",
+   "vi": [
+    "lố bịch, nực cười, vô lý"
+   ]
+  },
+  {
+   "en": "ludicrously",
+   "ipa": "/ˈluːdəkrəsli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách lố bịch, vô lý"
+   ]
+  },
+  {
+   "en": "lust",
+   "ipa": "/lʌst/",
+   "loai": "danh từ",
+   "vi": [
+    "sự khao khát mãnh liệt, lòng ham muốn"
+   ]
+  },
+  {
+   "en": "macabre",
+   "ipa": "/məˈkɑːbrə/",
+   "loai": "tính từ",
+   "vi": [
+    "rùng rợn, ghê rợn (liên quan cái chết)"
+   ]
+  },
+  {
+   "en": "magnetic",
+   "ipa": "/mæɡˈnetɪk/",
+   "loai": "tính từ",
+   "vi": [
+    "có từ tính, (thuộc) nam châm",
+    "có sức hút, lôi cuốn"
+   ]
+  },
+  {
+   "en": "magnetically",
+   "ipa": "/mæɡˈnetɪkəli/",
+   "loai": "trạng từ",
+   "vi": [
+    "bằng lực từ, bằng nam châm",
+    "một cách lôi cuốn"
+   ]
+  },
+  {
+   "en": "magnetism",
+   "ipa": "/ˈmæɡnəˌtɪzəm/",
+   "loai": "danh từ",
+   "vi": [
+    "từ tính, hiện tượng từ",
+    "sức hút, sức quyến rũ"
+   ]
+  },
+  {
+   "en": "malfunction",
+   "ipa": "/mælˈfʌŋkʃən/",
+   "loai": "động từ, danh từ",
+   "vi": [
+    "trục trặc, hoạt động sai",
+    "sự trục trặc, sự cố"
+   ]
+  },
+  {
+   "en": "maneuver",
+   "ipa": "/məˈnuːvər/",
+   "loai": "động từ, danh từ",
+   "vi": [
+    "điều khiển, xoay xở (khéo léo)",
+    "thao tác khéo léo, nước đi"
+   ]
+  },
+  {
+   "en": "manicure",
+   "ipa": "/ˈmænɪkjər/",
+   "loai": "danh từ, động từ",
+   "vi": [
+    "sự làm móng tay",
+    "làm móng tay"
+   ]
+  },
+  {
+   "en": "manipulation",
+   "ipa": "/məˌnɪpjəˈleɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự thao túng, sự lôi kéo",
+    "sự xử lý, điều khiển (dữ liệu, máy móc)"
+   ]
+  },
+  {
+   "en": "marginal",
+   "ipa": "/ˈmɑːrdʒənəl/",
+   "loai": "tính từ",
+   "vi": [
+    "nhỏ, không đáng kể",
+    "bên lề, ngoài lề"
+   ]
+  },
+  {
+   "en": "marginally",
+   "ipa": "/ˈmɑːrdʒənəli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một chút, không đáng kể"
+   ]
+  },
+  {
+   "en": "mark-up",
+   "ipa": "/ˈmɑːrkˌʌp/",
+   "loai": "danh từ",
+   "vi": [
+    "phần tiền lời cộng thêm vào giá vốn, mức chênh giá"
+   ]
+  },
+  {
+   "en": "marvel",
+   "ipa": "/ˈmɑːrvəl/",
+   "loai": "động từ",
+   "vi": [
+    "kinh ngạc, thán phục"
+   ]
+  },
+  {
+   "en": "maternal",
+   "ipa": "/məˈtɜːrnəl/",
+   "loai": "tính từ",
+   "vi": [
+    "(thuộc) người mẹ, như mẹ",
+    "bên ngoại (họ hàng)"
+   ]
+  },
+  {
+   "en": "maternalistic",
+   "ipa": "/məˌtɜːrnəˈlɪstɪk/",
+   "loai": "tính từ",
+   "vi": [
+    "bao bọc, che chở theo kiểu người mẹ (quản lý, chăm sóc)"
+   ]
+  },
+  {
+   "en": "meaningless",
+   "ipa": "/ˈmiːnɪŋləs/",
+   "loai": "tính từ",
+   "vi": [
+    "vô nghĩa"
+   ]
+  },
+  {
+   "en": "meaninglessly",
+   "ipa": "/ˈmiːnɪŋləsli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách vô nghĩa"
+   ]
+  },
+  {
+   "en": "methodical",
+   "ipa": "/məˈθɑːdəkəl/",
+   "loai": "tính từ",
+   "vi": [
+    "có phương pháp, cẩn thận, ngăn nắp"
+   ]
+  },
+  {
+   "en": "midwife",
+   "ipa": "/ˈmɪdˌwaɪf/",
+   "loai": "danh từ",
+   "vi": [
+    "nữ hộ sinh, bà đỡ"
+   ]
+  },
+  {
+   "en": "mingle",
+   "ipa": "/ˈmɪŋɡəl/",
+   "loai": "động từ",
+   "vi": [
+    "giao lưu, trò chuyện (với nhiều người)",
+    "hòa lẫn, trộn lẫn"
+   ]
+  },
+  {
+   "en": "minutiae",
+   "ipa": "/mɪˈnuːʃiə/",
+   "loai": "danh từ",
+   "vi": [
+    "những chi tiết vụn vặt, tiểu tiết"
+   ]
+  },
+  {
+   "en": "misplace",
+   "ipa": "/mɪˈspleɪs/",
+   "loai": "động từ",
+   "vi": [
+    "để thất lạc, để quên đâu mất"
+   ]
+  },
+  {
+   "en": "monotonous",
+   "ipa": "/məˈnɑːtənəs/",
+   "loai": "tính từ",
+   "vi": [
+    "đơn điệu, tẻ nhạt"
+   ]
+  },
+  {
+   "en": "monotonously",
+   "ipa": "/məˈnɑːtənəsli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách đơn điệu, đều đều"
+   ]
+  },
+  {
+   "en": "monotony",
+   "ipa": "/məˈnɑːtəni/",
+   "loai": "danh từ",
+   "vi": [
+    "sự đơn điệu, sự tẻ nhạt"
+   ]
+  },
+  {
+   "en": "motley",
+   "ipa": "/ˈmɑːtli/",
+   "loai": "tính từ",
+   "vi": [
+    "hổ lốn, pha tạp, đủ loại"
+   ]
+  },
+  {
+   "en": "mountaineer",
+   "ipa": "/ˌmaʊntəˈnɪr/",
+   "loai": "danh từ",
+   "vi": [
+    "người leo núi"
+   ]
+  },
+  {
+   "en": "munch",
+   "ipa": "/mʌntʃ/",
+   "loai": "động từ",
+   "vi": [
+    "nhai nhóp nhép, nhấm nháp (đồ ăn vặt)"
+   ]
+  },
+  {
+   "en": "muscular",
+   "ipa": "/ˈmʌskjələr/",
+   "loai": "tính từ",
+   "vi": [
+    "vạm vỡ, nhiều cơ bắp",
+    "(thuộc) cơ"
+   ]
+  },
+  {
+   "en": "mutually",
+   "ipa": "/ˈmjuːtʃuəli/",
+   "loai": "trạng từ",
+   "vi": [
+    "lẫn nhau, cho cả hai bên"
+   ]
+  },
+  {
+   "en": "mythological",
+   "ipa": "/ˌmɪθəˈlɑːdʒɪkəl/",
+   "loai": "tính từ",
+   "vi": [
+    "(thuộc) thần thoại"
+   ]
+  },
+  {
+   "en": "mythology",
+   "ipa": "/məˈθɑːlədʒi/",
+   "loai": "danh từ",
+   "vi": [
+    "thần thoại, hệ thống thần thoại"
+   ]
+  },
+  {
+   "en": "naive",
+   "ipa": "/naɪˈiːv/",
+   "loai": "tính từ",
+   "vi": [
+    "ngây thơ, cả tin"
+   ]
+  },
+  {
+   "en": "naively",
+   "ipa": "/naɪˈiːvli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách ngây thơ, cả tin"
+   ]
+  },
+  {
+   "en": "naivety",
+   "ipa": "/naɪˈiːvəti/",
+   "loai": "danh từ",
+   "vi": [
+    "sự ngây thơ, sự cả tin"
+   ]
+  },
+  {
+   "en": "naturalness",
+   "ipa": "/ˈnætʃərəlnəs/",
+   "loai": "danh từ",
+   "vi": [
+    "sự tự nhiên"
+   ]
+  },
+  {
+   "en": "neglectful",
+   "ipa": "/nɪˈɡlektfəl/",
+   "loai": "tính từ",
+   "vi": [
+    "lơ là, sao nhãng, thiếu quan tâm"
+   ]
+  },
+  {
+   "en": "negligent",
+   "ipa": "/ˈneɡlədʒənt/",
+   "loai": "tính từ",
+   "vi": [
+    "cẩu thả, tắc trách",
+    "(pháp lý) thiếu trách nhiệm, sơ suất"
+   ]
+  },
+  {
+   "en": "negligently",
+   "ipa": "/ˈneɡlɪdʒəntli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách cẩu thả, tắc trách"
+   ]
+  },
+  {
+   "en": "negligible",
+   "ipa": "/ˈneɡlədʒəbəl/",
+   "loai": "tính từ",
+   "vi": [
+    "không đáng kể, rất nhỏ"
+   ]
+  },
+  {
+   "en": "neutralization",
+   "ipa": "/ˌnuːtrələˈzeɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự trung hòa",
+    "sự vô hiệu hóa, làm mất tác dụng"
+   ]
+  },
+  {
+   "en": "neutralize",
+   "ipa": "/ˈnuːtrəˌlaɪz/",
+   "loai": "động từ",
+   "vi": [
+    "trung hòa",
+    "vô hiệu hóa, làm mất tác dụng"
+   ]
+  },
+  {
+   "en": "niche",
+   "ipa": "/nɪtʃ/",
+   "loai": "danh từ",
+   "vi": [
+    "thị trường ngách",
+    "vị trí, công việc phù hợp với mình"
+   ]
+  },
+  {
+   "en": "nocturnal",
+   "ipa": "/nɑːkˈtɜːrnəl/",
+   "loai": "tính từ",
+   "vi": [
+    "(hoạt động) về đêm"
+   ]
+  },
+  {
+   "en": "nondescript",
+   "ipa": "/ˌnɑːndɪˈskrɪpt/",
+   "loai": "tính từ",
+   "vi": [
+    "bình thường, không có gì nổi bật"
+   ]
+  },
+  {
+   "en": "norms",
+   "ipa": "/nɔːrmz/",
+   "loai": "danh từ",
+   "vi": [
+    "chuẩn mực, quy tắc (xã hội)"
+   ]
+  },
+  {
+   "en": "notable",
+   "ipa": "/ˈnoʊtəbəl/",
+   "loai": "tính từ",
+   "vi": [
+    "đáng chú ý, nổi bật",
+    "nổi tiếng, có tiếng"
+   ]
+  },
+  {
+   "en": "notwithstanding",
+   "ipa": "/ˌnɑːtwɪθˈstændɪŋ/",
+   "loai": "giới từ",
+   "vi": [
+    "mặc dù, bất chấp"
+   ]
+  },
+  {
+   "en": "numb",
+   "ipa": "/nʌm/",
+   "loai": "tính từ, động từ",
+   "vi": [
+    "tê, tê cóng",
+    "đờ đẫn, chết lặng",
+    "làm tê"
+   ]
+  },
+  {
+   "en": "oblige",
+   "ipa": "/əˈblaɪdʒ/",
+   "loai": "động từ",
+   "vi": [
+    "bắt buộc, buộc phải",
+    "giúp đỡ, chiều theo (yêu cầu)"
+   ]
+  },
+  {
+   "en": "obscure",
+   "ipa": "/əbˈskjʊr/",
+   "loai": "tính từ, động từ",
+   "vi": [
+    "khó hiểu, mơ hồ",
+    "ít người biết đến",
+    "che khuất, làm mờ"
+   ]
+  },
+  {
+   "en": "obscurely",
+   "ipa": "/əbˈskjʊrli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách khó hiểu, mơ hồ"
+   ]
+  },
+  {
+   "en": "occupant",
+   "ipa": "/ˈɑːkjəpənt/",
+   "loai": "danh từ",
+   "vi": [
+    "người ở, người sử dụng (nhà, phòng, xe)"
+   ]
+  },
+  {
+   "en": "occupational",
+   "ipa": "/ˌɑːkjəˈpeɪʃənəl/",
+   "loai": "tính từ",
+   "vi": [
+    "(thuộc) nghề nghiệp"
+   ]
+  },
+  {
+   "en": "oddity",
+   "ipa": "/ˈɑːdəti/",
+   "loai": "danh từ",
+   "vi": [
+    "điều kỳ lạ, vật kỳ quặc",
+    "sự kỳ quặc"
+   ]
+  },
+  {
+   "en": "offspring",
+   "ipa": "/ˈɔːfˌsprɪŋ/",
+   "loai": "danh từ",
+   "vi": [
+    "con cái, con cháu",
+    "con non (động vật)"
+   ]
+  },
+  {
+   "en": "orchard",
+   "ipa": "/ˈɔːrtʃərd/",
+   "loai": "danh từ",
+   "vi": [
+    "vườn cây ăn quả"
+   ]
+  },
+  {
+   "en": "ordinarily",
+   "ipa": "/ˌɔːrdəˈnerəli/",
+   "loai": "trạng từ",
+   "vi": [
+    "thông thường, bình thường"
+   ]
+  },
+  {
+   "en": "organizational",
+   "ipa": "/ˌɔːrɡənəˈzeɪʃənəl/",
+   "loai": "tính từ",
+   "vi": [
+    "(thuộc) tổ chức",
+    "(thuộc) việc sắp xếp, tổ chức công việc"
+   ]
+  },
+  {
+   "en": "ornamental",
+   "ipa": "/ˌɔːrnəˈmentəl/",
+   "loai": "tính từ",
+   "vi": [
+    "để trang trí, làm cảnh"
+   ]
+  },
+  {
+   "en": "otter",
+   "ipa": "/ˈɑːtər/",
+   "loai": "danh từ",
+   "vi": [
+    "con rái cá"
+   ]
+  },
+  {
+   "en": "outset",
+   "ipa": "/ˈaʊtˌset/",
+   "loai": "danh từ",
+   "vi": [
+    "lúc bắt đầu, từ đầu"
+   ]
+  },
+  {
+   "en": "overalls",
+   "ipa": "/ˈoʊvəˌrɔːlz/",
+   "loai": "danh từ",
+   "vi": [
+    "quần yếm",
+    "quần áo bảo hộ liền thân"
+   ]
+  },
+  {
+   "en": "overdraft",
+   "ipa": "/ˈoʊvərˌdræft/",
+   "loai": "danh từ",
+   "vi": [
+    "khoản thấu chi (rút quá số dư tài khoản)"
+   ]
+  },
+  {
+   "en": "oversee",
+   "ipa": "/ˌoʊvərˈsiː/",
+   "loai": "động từ",
+   "vi": [
+    "giám sát, quản lý"
+   ]
+  },
+  {
+   "en": "overseer",
+   "ipa": "/ˈoʊvərˌsiːər/",
+   "loai": "danh từ",
+   "vi": [
+    "người giám sát, đốc công"
+   ]
+  },
+  {
+   "en": "panorama",
+   "ipa": "/ˌpænəˈræmə/",
+   "loai": "danh từ",
+   "vi": [
+    "toàn cảnh, cảnh rộng lớn",
+    "ảnh toàn cảnh"
+   ]
+  },
+  {
+   "en": "panoramic",
+   "ipa": "/ˌpænəˈræmɪk/",
+   "loai": "tính từ",
+   "vi": [
+    "toàn cảnh, nhìn bao quát"
+   ]
+  },
+  {
+   "en": "parasite",
+   "ipa": "/ˈperəˌsaɪt/",
+   "loai": "danh từ",
+   "vi": [
+    "ký sinh trùng, sinh vật ký sinh",
+    "kẻ ăn bám"
+   ]
+  },
+  {
+   "en": "paternal",
+   "ipa": "/pəˈtɜːrnəl/",
+   "loai": "tính từ",
+   "vi": [
+    "(thuộc) người cha, như cha",
+    "bên nội (họ hàng)"
+   ]
+  },
+  {
+   "en": "paternalistic",
+   "ipa": "/pəˌtɜːrnəˈlɪstɪk/",
+   "loai": "tính từ",
+   "vi": [
+    "gia trưởng, quản lý kiểu bao bọc (quyết thay người khác)"
+   ]
+  },
+  {
+   "en": "pathos",
+   "ipa": "/ˈpeɪθɑːs/",
+   "loai": "danh từ",
+   "vi": [
+    "sự bi thương, sức gợi cảm xúc thương cảm"
+   ]
+  },
+  {
+   "en": "paywall",
+   "ipa": "/ˈpeɪˌwɔːl/",
+   "loai": "danh từ",
+   "vi": [
+    "tường phí (nội dung phải trả tiền mới xem được)"
+   ]
+  },
+  {
+   "en": "peacock",
+   "ipa": "/ˈpiːˌkɑːk/",
+   "loai": "danh từ",
+   "vi": [
+    "con công (trống)"
+   ]
+  },
+  {
+   "en": "peasant",
+   "ipa": "/ˈpezənt/",
+   "loai": "danh từ",
+   "vi": [
+    "nông dân (thời xưa, nghèo)"
+   ]
+  },
+  {
+   "en": "pedicure",
+   "ipa": "/ˈpedɪkjər/",
+   "loai": "danh từ",
+   "vi": [
+    "sự làm móng chân"
+   ]
+  },
+  {
+   "en": "pendulous",
+   "ipa": "/ˈpendʒələs/",
+   "loai": "tính từ",
+   "vi": [
+    "rủ xuống, lủng lẳng"
+   ]
+  },
+  {
+   "en": "pendulum",
+   "ipa": "/ˈpendʒələm/",
+   "loai": "danh từ",
+   "vi": [
+    "con lắc, quả lắc (đồng hồ)"
+   ]
+  },
+  {
+   "en": "peninsula",
+   "ipa": "/pəˈnɪnsələ/",
+   "loai": "danh từ",
+   "vi": [
+    "bán đảo"
+   ]
+  },
+  {
+   "en": "perceptive",
+   "ipa": "/pərˈseptɪv/",
+   "loai": "tính từ",
+   "vi": [
+    "tinh ý, nhạy bén, sâu sắc"
+   ]
+  },
+  {
+   "en": "perceptively",
+   "ipa": "/pərˈseptɪvli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách tinh ý, sâu sắc"
+   ]
+  },
+  {
+   "en": "perpetuate",
+   "ipa": "/pərˈpetʃəˌweɪt/",
+   "loai": "động từ",
+   "vi": [
+    "duy trì, kéo dài (điều xấu, quan niệm cũ)"
+   ]
+  },
+  {
+   "en": "persecute",
+   "ipa": "/ˈpɜːrsəˌkjuːt/",
+   "loai": "động từ",
+   "vi": [
+    "ngược đãi, khủng bố, đàn áp",
+    "quấy rầy, làm phiền liên tục"
+   ]
+  },
+  {
+   "en": "persecution",
+   "ipa": "/ˌpɜːrsəˈkjuːʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự ngược đãi, sự đàn áp"
+   ]
+  },
+  {
+   "en": "personalization",
+   "ipa": "/ˌpɜːrsənələˈzeɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự cá nhân hóa"
+   ]
+  },
+  {
+   "en": "personalize",
+   "ipa": "/ˈpɜːrsənəˌlaɪz/",
+   "loai": "động từ",
+   "vi": [
+    "cá nhân hóa, điều chỉnh theo từng người",
+    "in tên, khắc tên riêng lên (đồ vật)"
+   ]
+  },
+  {
+   "en": "persuasively",
+   "ipa": "/pərˈsweɪsɪvli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách thuyết phục"
+   ]
+  },
+  {
+   "en": "pertain to",
+   "ipa": "/pərˈteɪn tuː/",
+   "loai": "động từ",
+   "vi": [
+    "liên quan đến, thuộc về"
+   ]
+  },
+  {
+   "en": "pertinent",
+   "ipa": "/ˈpɜːrtɪnɪnt/",
+   "loai": "tính từ",
+   "vi": [
+    "thích đáng, liên quan trực tiếp, đúng trọng tâm"
+   ]
+  },
+  {
+   "en": "phenomenal",
+   "ipa": "/fəˈnɑːmənəl/",
+   "loai": "tính từ",
+   "vi": [
+    "phi thường, tuyệt vời"
+   ]
+  },
+  {
+   "en": "phenomenally",
+   "ipa": "/fəˈnɑːmənəli/",
+   "loai": "trạng từ",
+   "vi": [
+    "cực kỳ, phi thường"
+   ]
+  },
+  {
+   "en": "physicality",
+   "ipa": "/ˌfɪzɪˈkæləti/",
+   "loai": "danh từ",
+   "vi": [
+    "yếu tố thể chất, sức mạnh thể lực"
+   ]
+  },
+  {
+   "en": "physique",
+   "ipa": "/fəˈziːk/",
+   "loai": "danh từ",
+   "vi": [
+    "vóc dáng, thể hình"
+   ]
+  },
+  {
+   "en": "pigeon",
+   "ipa": "/ˈpɪdʒən/",
+   "loai": "danh từ",
+   "vi": [
+    "chim bồ câu"
+   ]
+  },
+  {
+   "en": "pinnacle",
+   "ipa": "/ˈpɪnəkəl/",
+   "loai": "danh từ",
+   "vi": [
+    "đỉnh cao, tột đỉnh (thành công)",
+    "đỉnh núi nhọn"
+   ]
+  },
+  {
+   "en": "pioneer",
+   "ipa": "/ˌpaɪəˈnɪr/",
+   "loai": "danh từ, động từ",
+   "vi": [
+    "người tiên phong, người mở đường",
+    "đi đầu, khởi xướng"
+   ]
+  },
+  {
+   "en": "placid",
+   "ipa": "/ˈplæsəd/",
+   "loai": "tính từ",
+   "vi": [
+    "điềm tĩnh, hiền hòa",
+    "phẳng lặng, yên ả"
+   ]
+  },
+  {
+   "en": "placidly",
+   "ipa": "/ˈplæsɪdli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách điềm tĩnh, bình thản"
+   ]
+  },
+  {
+   "en": "plaque",
+   "ipa": "/plæk/",
+   "loai": "danh từ",
+   "vi": [
+    "tấm biển (kỷ niệm, khắc chữ)",
+    "cao răng, mảng bám"
+   ]
+  },
+  {
+   "en": "plaster",
+   "ipa": "/ˈplæstər/",
+   "loai": "danh từ, động từ",
+   "vi": [
+    "vữa, thạch cao",
+    "trát, dán đầy"
+   ]
+  },
+  {
+   "en": "plausibility",
+   "ipa": "/ˌplɔːzɪˈbɪlɪti/",
+   "loai": "danh từ",
+   "vi": [
+    "tính hợp lý, mức độ đáng tin"
+   ]
+  },
+  {
+   "en": "plausible",
+   "ipa": "/ˈplɔːzəbəl/",
+   "loai": "tính từ",
+   "vi": [
+    "hợp lý, nghe có vẻ đúng"
+   ]
+  },
+  {
+   "en": "plausibly",
+   "ipa": "/ˈplɔːzəbli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách hợp lý, có thể tin được"
+   ]
+  },
+  {
+   "en": "pleasurable",
+   "ipa": "/ˈpleʒərəbəl/",
+   "loai": "tính từ",
+   "vi": [
+    "thú vị, dễ chịu, mang lại niềm vui"
+   ]
+  },
+  {
+   "en": "ploy",
+   "ipa": "/plɔɪ/",
+   "loai": "danh từ",
+   "vi": [
+    "mưu mẹo, thủ đoạn"
+   ]
+  },
+  {
+   "en": "plumbing",
+   "ipa": "/ˈplʌmɪŋ/",
+   "loai": "danh từ",
+   "vi": [
+    "hệ thống ống nước",
+    "nghề sửa ống nước"
+   ]
+  },
+  {
+   "en": "plummet",
+   "ipa": "/ˈplʌmət/",
+   "loai": "động từ",
+   "vi": [
+    "giảm mạnh, tụt dốc",
+    "rơi thẳng xuống"
+   ]
+  },
+  {
+   "en": "plunge",
+   "ipa": "/plʌndʒ/",
+   "loai": "động từ, danh từ",
+   "vi": [
+    "giảm mạnh, lao dốc",
+    "lao xuống, nhảy xuống",
+    "sự lao xuống, sự giảm mạnh"
+   ]
+  },
+  {
+   "en": "poetess",
+   "ipa": "/ˈpoʊətəs/",
+   "loai": "danh từ",
+   "vi": [
+    "nữ thi sĩ, nhà thơ nữ"
+   ]
+  },
+  {
+   "en": "poise",
+   "ipa": "/pɔɪz/",
+   "loai": "danh từ",
+   "vi": [
+    "sự điềm tĩnh, tự tin",
+    "dáng điệu đĩnh đạc"
+   ]
+  },
+  {
+   "en": "popularization",
+   "ipa": "/ˌpɑːpjələrəˈzeɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự phổ biến, sự đại chúng hóa"
+   ]
+  },
+  {
+   "en": "portable",
+   "ipa": "/ˈpɔːrtəbəl/",
+   "loai": "tính từ, danh từ",
+   "vi": [
+    "xách tay, mang theo được",
+    "thiết bị xách tay"
+   ]
+  },
+  {
+   "en": "portray",
+   "ipa": "/pɔːrˈtreɪ/",
+   "loai": "động từ",
+   "vi": [
+    "miêu tả, khắc họa",
+    "đóng vai (nhân vật)"
+   ]
+  },
+  {
+   "en": "portrayal",
+   "ipa": "/pɔːrˈtreɪəl/",
+   "loai": "danh từ",
+   "vi": [
+    "sự miêu tả, sự khắc họa",
+    "sự thể hiện vai diễn"
+   ]
+  },
+  {
+   "en": "possessor",
+   "ipa": "/pəˈzesər/",
+   "loai": "danh từ",
+   "vi": [
+    "người sở hữu, người có"
+   ]
+  },
+  {
+   "en": "posture",
+   "ipa": "/ˈpɑːstʃər/",
+   "loai": "danh từ",
+   "vi": [
+    "tư thế, dáng đứng ngồi",
+    "thái độ, lập trường"
+   ]
+  },
+  {
+   "en": "pounce",
+   "ipa": "/paʊns/",
+   "loai": "động từ",
+   "vi": [
+    "vồ, chồm lấy",
+    "chớp lấy (cơ hội), bắt bẻ ngay (lỗi)"
+   ]
+  },
+  {
+   "en": "preach",
+   "ipa": "/priːtʃ/",
+   "loai": "động từ",
+   "vi": [
+    "thuyết giảng, giảng đạo",
+    "lên lớp, giảng giải (đạo lý)"
+   ]
+  },
+  {
+   "en": "preacher",
+   "ipa": "/ˈpriːtʃər/",
+   "loai": "danh từ",
+   "vi": [
+    "người thuyết giảng, mục sư"
+   ]
+  },
+  {
+   "en": "precision",
+   "ipa": "/priˈsɪʒən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự chính xác, độ chính xác"
+   ]
+  },
+  {
+   "en": "predecessor",
+   "ipa": "/ˈpredəˌsesər/",
+   "loai": "danh từ",
+   "vi": [
+    "người tiền nhiệm",
+    "phiên bản trước, thứ có trước"
+   ]
+  },
+  {
+   "en": "premier",
+   "ipa": "/preˈmɪr/",
+   "loai": "tính từ, danh từ",
+   "vi": [
+    "hàng đầu, hạng nhất",
+    "thủ tướng"
+   ]
+  },
+  {
+   "en": "premises",
+   "ipa": "/ˈpreməsəz/",
+   "loai": "danh từ",
+   "vi": [
+    "khuôn viên, cơ sở (nhà cửa, đất đai của một nơi)"
+   ]
+  },
+  {
+   "en": "primitively",
+   "ipa": "/ˈprɪmətɪvli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách thô sơ, nguyên thủy"
+   ]
+  },
+  {
+   "en": "principally",
+   "ipa": "/ˈprɪnsəpli/",
+   "loai": "trạng từ",
+   "vi": [
+    "chủ yếu, phần lớn"
+   ]
+  },
+  {
+   "en": "privileged",
+   "ipa": "/ˈprɪvlədʒd/",
+   "loai": "tính từ",
+   "vi": [
+    "có đặc quyền, được ưu đãi",
+    "vinh dự, may mắn (được làm gì)"
+   ]
+  },
+  {
+   "en": "profess",
+   "ipa": "/prəˈfes/",
+   "loai": "động từ",
+   "vi": [
+    "tự nhận, tuyên bố (thường không đúng)",
+    "bày tỏ công khai"
+   ]
+  },
+  {
+   "en": "professionalism",
+   "ipa": "/prəˈfeʃənəˌlɪzəm/",
+   "loai": "danh từ",
+   "vi": [
+    "sự chuyên nghiệp, tác phong chuyên nghiệp"
+   ]
+  },
+  {
+   "en": "profound",
+   "ipa": "/proʊˈfaʊnd/",
+   "loai": "tính từ",
+   "vi": [
+    "sâu sắc, sâu xa",
+    "rất lớn, mạnh mẽ (ảnh hưởng, cảm xúc)"
+   ]
+  },
+  {
+   "en": "profoundly",
+   "ipa": "/proʊˈfaʊndli/",
+   "loai": "trạng từ",
+   "vi": [
+    "sâu sắc, hết sức"
+   ]
+  },
+  {
+   "en": "prohibitive",
+   "ipa": "/proʊˈhɪbətɪv/",
+   "loai": "tính từ",
+   "vi": [
+    "(giá) quá cao, không kham nổi",
+    "mang tính ngăn cấm"
+   ]
+  },
+  {
+   "en": "prohibitively",
+   "ipa": "/proʊˈhɪbətɪvli/",
+   "loai": "trạng từ",
+   "vi": [
+    "(đắt) đến mức không kham nổi"
+   ]
+  },
+  {
+   "en": "proliferate",
+   "ipa": "/proʊˈlɪfəˌreɪt/",
+   "loai": "động từ",
+   "vi": [
+    "sinh sôi, tăng nhanh, nở rộ"
+   ]
+  },
+  {
+   "en": "prolific",
+   "ipa": "/proʊˈlɪfɪk/",
+   "loai": "tính từ",
+   "vi": [
+    "(người) sáng tác nhiều, làm ra nhiều",
+    "sinh sôi nhiều"
+   ]
+  },
+  {
+   "en": "prolifically",
+   "ipa": "/proʊˈlɪfɪkli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách dồi dào, (sáng tác) rất nhiều"
+   ]
+  },
+  {
+   "en": "prop",
+   "ipa": "/prɑːp/",
+   "loai": "động từ, danh từ",
+   "vi": [
+    "chống, đỡ, dựa vào",
+    "vật chống đỡ",
+    "đạo cụ (sân khấu, phim)"
+   ]
+  },
+  {
+   "en": "prophet",
+   "ipa": "/ˈprɑːfət/",
+   "loai": "danh từ",
+   "vi": [
+    "nhà tiên tri",
+    "người dự đoán (tương lai)"
+   ]
+  },
+  {
+   "en": "prophetic",
+   "ipa": "/prəˈfetɪk/",
+   "loai": "tính từ",
+   "vi": [
+    "có tính tiên tri, đoán trước được"
+   ]
+  },
+  {
+   "en": "prospective",
+   "ipa": "/prəˈspektɪv/",
+   "loai": "tính từ",
+   "vi": [
+    "tiềm năng, có khả năng sẽ là",
+    "sắp tới, tương lai"
+   ]
+  },
+  {
+   "en": "protagonist",
+   "ipa": "/proʊˈtæɡənəst/",
+   "loai": "danh từ",
+   "vi": [
+    "nhân vật chính",
+    "người đi đầu, người ủng hộ chính (một ý tưởng)"
+   ]
+  },
+  {
+   "en": "provisions",
+   "ipa": "/prəˈvɪʒənz/",
+   "loai": "danh từ",
+   "vi": [
+    "lương thực, đồ dự trữ",
+    "điều khoản (hợp đồng, luật)"
+   ]
+  },
+  {
+   "en": "provocative",
+   "ipa": "/proʊˈvɑːkətɪv/",
+   "loai": "tính từ",
+   "vi": [
+    "khiêu khích, gây tranh cãi",
+    "khêu gợi"
+   ]
+  },
+  {
+   "en": "provocatively",
+   "ipa": "/proʊˈvɑːkətɪvli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách khiêu khích"
+   ]
+  },
+  {
+   "en": "provoke",
+   "ipa": "/prəˈvoʊk/",
+   "loai": "động từ",
+   "vi": [
+    "khiêu khích, chọc tức",
+    "gây ra, khơi dậy (phản ứng)"
+   ]
+  },
+  {
+   "en": "prowl",
+   "ipa": "/praʊl/",
+   "loai": "động từ",
+   "vi": [
+    "rình mò, lảng vảng",
+    "đi lùng sục"
+   ]
+  },
+  {
+   "en": "psyche",
+   "ipa": "/ˈsaɪki/",
+   "loai": "danh từ",
+   "vi": [
+    "tâm lý, tâm hồn"
+   ]
+  },
+  {
+   "en": "psychiatric",
+   "ipa": "/ˌsaɪkiˈætrɪk/",
+   "loai": "tính từ",
+   "vi": [
+    "(thuộc) tâm thần học, tâm thần"
+   ]
+  },
+  {
+   "en": "psychiatrist",
+   "ipa": "/səˈkaɪətrəst/",
+   "loai": "danh từ",
+   "vi": [
+    "bác sĩ tâm thần"
+   ]
+  },
+  {
+   "en": "purity",
+   "ipa": "/ˈpjʊrəti/",
+   "loai": "danh từ",
+   "vi": [
+    "sự tinh khiết, độ nguyên chất",
+    "sự trong sáng"
+   ]
+  },
+  {
+   "en": "quarry",
+   "ipa": "/ˈkwɔːri/",
+   "loai": "danh từ",
+   "vi": [
+    "mỏ đá",
+    "con mồi (bị săn đuổi)"
+   ]
+  },
+  {
+   "en": "quest",
+   "ipa": "/kwest/",
+   "loai": "danh từ",
+   "vi": [
+    "cuộc tìm kiếm, sự theo đuổi (lâu dài)",
+    "hành trình (tìm kiếm điều gì)"
+   ]
+  },
+  {
+   "en": "quip",
+   "ipa": "/kwɪp/",
+   "loai": "danh từ, động từ",
+   "vi": [
+    "câu nói đùa dí dỏm",
+    "nói đùa dí dỏm"
+   ]
+  },
+  {
+   "en": "quirk",
+   "ipa": "/kwɜːrk/",
+   "loai": "danh từ",
+   "vi": [
+    "nét kỳ quặc, thói quen lạ",
+    "sự trùng hợp kỳ lạ"
+   ]
+  },
+  {
+   "en": "quirky",
+   "ipa": "/ˈkwɜːrki/",
+   "loai": "tính từ",
+   "vi": [
+    "độc đáo, khác lạ, kỳ quặc (một cách thú vị)"
+   ]
+  },
+  {
+   "en": "radiator",
+   "ipa": "/ˈreɪdiˌeɪtər/",
+   "loai": "danh từ",
+   "vi": [
+    "lò sưởi (bằng nước nóng)",
+    "bộ tản nhiệt (xe hơi)"
+   ]
+  },
+  {
+   "en": "rapport",
+   "ipa": "/ræˈpɔːr/",
+   "loai": "danh từ",
+   "vi": [
+    "mối quan hệ hòa hợp, sự ăn ý"
+   ]
+  },
+  {
+   "en": "rarity",
+   "ipa": "/ˈrerəti/",
+   "loai": "danh từ",
+   "vi": [
+    "vật hiếm, điều hiếm có",
+    "sự hiếm"
+   ]
+  },
+  {
+   "en": "raunchily",
+   "ipa": "/ˈrɔːntʃɪli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách tục tĩu, khiêu dâm"
+   ]
+  },
+  {
+   "en": "raunchy",
+   "ipa": "/ˈrɔːntʃi/",
+   "loai": "tính từ",
+   "vi": [
+    "tục tĩu, khiêu dâm"
+   ]
+  },
+  {
+   "en": "readable",
+   "ipa": "/ˈriːdəbəl/",
+   "loai": "tính từ",
+   "vi": [
+    "dễ đọc, đọc dễ hiểu",
+    "đọc được (chữ rõ ràng)"
+   ]
+  },
+  {
+   "en": "realism",
+   "ipa": "/ˈriːəlɪzəm/",
+   "loai": "danh từ",
+   "vi": [
+    "tính chân thực, sự giống thật",
+    "chủ nghĩa hiện thực, óc thực tế"
+   ]
+  },
+  {
+   "en": "realist",
+   "ipa": "/ˈriːəlɪst/",
+   "loai": "danh từ",
+   "vi": [
+    "người thực tế"
+   ]
+  },
+  {
+   "en": "reap",
+   "ipa": "/riːp/",
+   "loai": "động từ",
+   "vi": [
+    "gặt hái, thu được (kết quả)",
+    "gặt (lúa)"
+   ]
+  },
+  {
+   "en": "reassurance",
+   "ipa": "/ˌriːəˈʃʊrəns/",
+   "loai": "danh từ",
+   "vi": [
+    "sự trấn an, lời trấn an"
+   ]
+  },
+  {
+   "en": "reassure",
+   "ipa": "/ˌriːəˈʃʊr/",
+   "loai": "động từ",
+   "vi": [
+    "trấn an, làm yên lòng"
+   ]
+  },
+  {
+   "en": "recess",
+   "ipa": "/rɪˈses/",
+   "loai": "danh từ",
+   "vi": [
+    "giờ ra chơi",
+    "thời gian tạm nghỉ (họp, phiên tòa)",
+    "hốc tường, chỗ thụt vào"
+   ]
+  },
+  {
+   "en": "recessive",
+   "ipa": "/rəˈsesɪv/",
+   "loai": "tính từ",
+   "vi": [
+    "(gen) lặn"
+   ]
+  },
+  {
+   "en": "recharge",
+   "ipa": "/riˈtʃɑːrdʒ/",
+   "loai": "động từ",
+   "vi": [
+    "sạc lại (pin)",
+    "nạp lại năng lượng, nghỉ ngơi lấy sức"
+   ]
+  },
+  {
+   "en": "recognizable",
+   "ipa": "/ˌrekəɡˈnaɪzəbəl/",
+   "loai": "tính từ",
+   "vi": [
+    "có thể nhận ra, dễ nhận biết"
+   ]
+  },
+  {
+   "en": "recognizably",
+   "ipa": "/ˌrekəɡˈnaɪzəbli/",
+   "loai": "trạng từ",
+   "vi": [
+    "có thể nhận ra được, rõ ràng"
+   ]
+  },
+  {
+   "en": "rediscover",
+   "ipa": "/ˌriːdɪˈskʌvər/",
+   "loai": "động từ",
+   "vi": [
+    "khám phá lại, tìm lại"
+   ]
+  },
+  {
+   "en": "reenact",
+   "ipa": "/ˌriːɪˈnækt/",
+   "loai": "động từ",
+   "vi": [
+    "tái hiện, diễn lại (sự kiện)"
+   ]
+  },
+  {
+   "en": "refreshing",
+   "ipa": "/rɪˈfreʃɪŋ/",
+   "loai": "tính từ",
+   "vi": [
+    "mới mẻ, dễ chịu (khác thường lệ)",
+    "làm sảng khoái, mát mẻ"
+   ]
+  },
+  {
+   "en": "refreshingly",
+   "ipa": "/riˈfreʃɪŋli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách mới mẻ, dễ chịu"
+   ]
+  },
+  {
+   "en": "refurbish",
+   "ipa": "/riˈfɜːrbɪʃ/",
+   "loai": "động từ",
+   "vi": [
+    "tân trang, sửa sang lại"
+   ]
+  },
+  {
+   "en": "refurbishment",
+   "ipa": "/riˈfɜːrbɪʃmənt/",
+   "loai": "danh từ",
+   "vi": [
+    "sự tân trang, sự sửa sang lại"
+   ]
+  },
+  {
+   "en": "relapse",
+   "ipa": "/riˈlæps/",
+   "loai": "động từ, danh từ",
+   "vi": [
+    "tái phát (bệnh)",
+    "quay lại thói xấu cũ",
+    "sự tái phát"
+   ]
+  },
+  {
+   "en": "relinquish",
+   "ipa": "/rɪˈlɪŋkwɪʃ/",
+   "loai": "động từ",
+   "vi": [
+    "từ bỏ, nhường lại (quyền, quyền kiểm soát)"
+   ]
+  },
+  {
+   "en": "reluctantly",
+   "ipa": "/rɪˈlʌktəntli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách miễn cưỡng"
+   ]
+  },
+  {
+   "en": "remedial",
+   "ipa": "/rɪˈmiːdiəl/",
+   "loai": "tính từ",
+   "vi": [
+    "phụ đạo (lớp học cho người học yếu)",
+    "khắc phục, sửa chữa"
+   ]
+  },
+  {
+   "en": "reminisce",
+   "ipa": "/ˌreməˈnɪs/",
+   "loai": "động từ",
+   "vi": [
+    "hồi tưởng, ôn lại kỷ niệm"
+   ]
+  },
+  {
+   "en": "reminiscent",
+   "ipa": "/ˌreməˈnɪsənt/",
+   "loai": "tính từ",
+   "vi": [
+    "gợi nhớ, khiến liên tưởng đến"
+   ]
+  },
+  {
+   "en": "remorse",
+   "ipa": "/rɪˈmɔːrs/",
+   "loai": "danh từ",
+   "vi": [
+    "sự hối hận, ăn năn"
+   ]
+  },
+  {
+   "en": "remorsefully",
+   "ipa": "/rɪˈmɔːrsfəli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách hối hận, ăn năn"
+   ]
+  },
+  {
+   "en": "remorseless",
+   "ipa": "/rɪˈmɔːrsləs/",
+   "loai": "tính từ",
+   "vi": [
+    "không ngừng, dai dẳng (khó chịu)",
+    "nhẫn tâm, không chút hối hận"
+   ]
+  },
+  {
+   "en": "remorselessly",
+   "ipa": "/rɪˈmɔːrsləsli/",
+   "loai": "trạng từ",
+   "vi": [
+    "không ngừng, dai dẳng",
+    "một cách nhẫn tâm"
+   ]
+  },
+  {
+   "en": "remotely",
+   "ipa": "/riˈmoʊtli/",
+   "loai": "trạng từ",
+   "vi": [
+    "từ xa",
+    "(trong câu phủ định) chút nào, một chút"
+   ]
+  },
+  {
+   "en": "removed",
+   "ipa": "/riˈmuːvd/",
+   "loai": "tính từ",
+   "vi": [
+    "cách xa, khác xa"
+   ]
+  },
+  {
+   "en": "render",
+   "ipa": "/ˈrendər/",
+   "loai": "động từ",
+   "vi": [
+    "làm cho, khiến trở nên",
+    "đưa ra, cung cấp (dịch vụ, sự giúp đỡ, phán quyết)",
+    "dựng hình, kết xuất (đồ họa)"
+   ]
+  },
+  {
+   "en": "rendering",
+   "ipa": "/ˈrendərɪŋ/",
+   "loai": "danh từ",
+   "vi": [
+    "bản dựng hình, bản phối cảnh",
+    "sự thể hiện, cách trình bày (bài hát, vai diễn)"
+   ]
+  },
+  {
+   "en": "renown",
+   "ipa": "/rɪˈnaʊn/",
+   "loai": "danh từ",
+   "vi": [
+    "danh tiếng, tiếng tăm"
+   ]
+  },
+  {
+   "en": "repel",
+   "ipa": "/rɪˈpel/",
+   "loai": "động từ",
+   "vi": [
+    "xua đuổi, đẩy lùi",
+    "làm ghê sợ, gây phản cảm"
+   ]
+  },
+  {
+   "en": "repellant",
+   "ipa": "/rɪˈpelənt/",
+   "loai": "danh từ, tính từ",
+   "vi": [
+    "thuốc xua đuổi (côn trùng)",
+    "gây ghê sợ, kinh tởm"
+   ]
+  },
+  {
+   "en": "repertory",
+   "ipa": "/ˈrepərˌtɔːri/",
+   "loai": "danh từ",
+   "vi": [
+    "(sân khấu) lối diễn luân phiên nhiều vở",
+    "vốn tiết mục"
+   ]
+  },
+  {
+   "en": "repute",
+   "ipa": "/riˈpjuːt/",
+   "loai": "động từ",
+   "vi": [
+    "(bị động) được cho là, được đồn là"
+   ]
+  },
+  {
+   "en": "resent",
+   "ipa": "/rɪˈzent/",
+   "loai": "động từ",
+   "vi": [
+    "bực bội, oán giận, phật ý"
+   ]
+  },
+  {
+   "en": "resilience",
+   "ipa": "/rɪˈzɪliəns/",
+   "loai": "danh từ",
+   "vi": [
+    "khả năng phục hồi, sức bật",
+    "sự kiên cường"
+   ]
+  },
+  {
+   "en": "resilient",
+   "ipa": "/rɪˈzɪljənt/",
+   "loai": "tính từ",
+   "vi": [
+    "kiên cường, mau phục hồi",
+    "bền, đàn hồi"
+   ]
+  },
+  {
+   "en": "resin",
+   "ipa": "/ˈrezən/",
+   "loai": "danh từ",
+   "vi": [
+    "nhựa (cây), nhựa tổng hợp"
+   ]
+  },
+  {
+   "en": "resonate",
+   "ipa": "/ˈrezəˌneɪt/",
+   "loai": "động từ",
+   "vi": [
+    "gây đồng cảm, chạm đến lòng người",
+    "vang vọng, cộng hưởng"
+   ]
+  },
+  {
+   "en": "respite",
+   "ipa": "/ˈrespɪt/",
+   "loai": "danh từ",
+   "vi": [
+    "sự tạm nghỉ, sự tạm ngơi",
+    "sự hoãn lại"
+   ]
+  },
+  {
+   "en": "restoration",
+   "ipa": "/ˌrestəˈreɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự trùng tu, phục chế",
+    "sự khôi phục"
+   ]
+  },
+  {
+   "en": "restorative",
+   "ipa": "/rəˈstɔːrətɪv/",
+   "loai": "tính từ",
+   "vi": [
+    "phục hồi sức khỏe, giúp hồi sức"
+   ]
+  },
+  {
+   "en": "retention",
+   "ipa": "/riˈtenʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự giữ chân (nhân viên, khách hàng)",
+    "sự ghi nhớ",
+    "sự giữ lại"
+   ]
+  },
+  {
+   "en": "retrace",
+   "ipa": "/riˈtreɪs/",
+   "loai": "động từ",
+   "vi": [
+    "đi lại, lần lại (con đường đã đi)",
+    "nhớ lại, lần lại (các bước, diễn biến sự việc)"
+   ]
+  },
+  {
+   "en": "revealing",
+   "ipa": "/rɪˈviːlɪŋ/",
+   "loai": "tính từ",
+   "vi": [
+    "cho thấy nhiều điều, tiết lộ nhiều thông tin",
+    "hở hang (quần áo)"
+   ]
+  },
+  {
+   "en": "revere",
+   "ipa": "/rɪˈvɪr/",
+   "loai": "động từ",
+   "vi": [
+    "tôn kính, kính trọng sâu sắc"
+   ]
+  },
+  {
+   "en": "riveting",
+   "ipa": "/ˈrɪvətɪŋ/",
+   "loai": "tính từ",
+   "vi": [
+    "cực kỳ hấp dẫn, lôi cuốn (khiến không rời mắt được)"
+   ]
+  },
+  {
+   "en": "robust",
+   "ipa": "/roʊˈbʌst/",
+   "loai": "tính từ",
+   "vi": [
+    "chắc chắn, bền, vững chắc",
+    "khỏe mạnh, cường tráng",
+    "(hệ thống, kế hoạch) ổn định, chịu được nhiều tình huống"
+   ]
+  },
+  {
+   "en": "robustly",
+   "ipa": "/roʊˈbʌstli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách vững chắc, chắc chắn",
+    "một cách mạnh mẽ"
+   ]
+  },
+  {
+   "en": "rotate",
+   "ipa": "/ˈroʊˌteɪt/",
+   "loai": "động từ",
+   "vi": [
+    "quay, xoay (quanh một trục)",
+    "luân phiên, thay phiên (công việc, ca làm)",
+    "đảo (lốp xe)"
+   ]
+  },
+  {
+   "en": "roundup",
+   "ipa": "/ˈraʊnˌdʌp/",
+   "loai": "danh từ",
+   "vi": [
+    "bản tóm tắt tin tức, phần điểm tin"
+   ]
+  },
+  {
+   "en": "rudimentary",
+   "ipa": "/ˌruːdəˈmentəri/",
+   "loai": "tính từ",
+   "vi": [
+    "sơ đẳng, cơ bản",
+    "thô sơ, đơn giản"
+   ]
+  },
+  {
+   "en": "rudiments",
+   "ipa": "/ˈruːdɪmənts/",
+   "loai": "danh từ",
+   "vi": [
+    "những kiến thức cơ bản, những điều sơ đẳng (của một môn, một nghề)"
+   ]
+  },
+  {
+   "en": "rumble",
+   "ipa": "/ˈrʌmbəl/",
+   "loai": "động từ, danh từ",
+   "vi": [
+    "kêu ầm ầm, rền ì ầm (sấm, xe cộ)",
+    "(bụng) sôi ùng ục",
+    "(danh từ) tiếng ầm ầm, tiếng ì ầm"
+   ]
+  },
+  {
+   "en": "rustle",
+   "ipa": "/ˈrʌsəl/",
+   "loai": "động từ, danh từ",
+   "vi": [
+    "kêu sột soạt, xào xạc",
+    "(danh từ) tiếng sột soạt, tiếng xào xạc"
+   ]
+  },
+  {
+   "en": "ruthless",
+   "ipa": "/ˈruːθləs/",
+   "loai": "tính từ",
+   "vi": [
+    "tàn nhẫn, nhẫn tâm",
+    "quyết liệt, không khoan nhượng (để đạt mục tiêu)"
+   ]
+  },
+  {
+   "en": "ruthlessness",
+   "ipa": "/ˈruːθləsnəs/",
+   "loai": "danh từ",
+   "vi": [
+    "sự tàn nhẫn, sự nhẫn tâm",
+    "sự quyết liệt, không khoan nhượng"
+   ]
+  },
+  {
+   "en": "sacrifice",
+   "ipa": "/ˈsækrəˌfaɪs/",
+   "loai": "danh từ, động từ",
+   "vi": [
+    "sự hy sinh",
+    "hy sinh (từ bỏ điều gì để đạt được điều khác)"
+   ]
+  },
+  {
+   "en": "salivate",
+   "ipa": "/ˈsæləˌveɪt/",
+   "loai": "động từ",
+   "vi": [
+    "tiết nước bọt, chảy nước miếng",
+    "thèm thuồng, háo hức (trước điều hấp dẫn)"
+   ]
+  },
+  {
+   "en": "saloon",
+   "ipa": "/səˈluːn/",
+   "loai": "danh từ",
+   "vi": [
+    "quán rượu (kiểu miền Tây nước Mỹ xưa)",
+    "(Anh–Anh) xe sedan, xe bốn chỗ"
+   ],
+   "anhAnh": "sedan (nghĩa xe hơi)"
+  },
+  {
+   "en": "salvage",
+   "ipa": "/ˈsælvədʒ/",
+   "loai": "động từ",
+   "vi": [
+    "cứu (đồ đạc, tài sản khỏi bị hỏng, mất)",
+    "cứu vãn (tình hình, danh tiếng)"
+   ]
+  },
+  {
+   "en": "salvation",
+   "ipa": "/sælˈveɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "cứu cánh, sự cứu nguy (thứ giúp thoát khỏi khó khăn)",
+    "(tôn giáo) sự cứu rỗi"
+   ]
+  },
+  {
+   "en": "salve",
+   "ipa": "/sɑːv/",
+   "loai": "danh từ",
+   "vi": [
+    "thuốc mỡ, thuốc bôi (vết thương, vết bỏng)"
+   ]
+  },
+  {
+   "en": "sanctity",
+   "ipa": "/ˈsæŋktɪti/",
+   "loai": "danh từ",
+   "vi": [
+    "sự thiêng liêng, tính bất khả xâm phạm"
+   ]
+  },
+  {
+   "en": "sap",
+   "ipa": "/sæp/",
+   "loai": "danh từ",
+   "vi": [
+    "nhựa cây"
+   ]
+  },
+  {
+   "en": "sarcasm",
+   "ipa": "/ˈsɑːrˌkæzəm/",
+   "loai": "danh từ",
+   "vi": [
+    "sự mỉa mai, lời châm biếm"
+   ]
+  },
+  {
+   "en": "sarcastic",
+   "ipa": "/sɑːrˈkæstɪk/",
+   "loai": "tính từ",
+   "vi": [
+    "mỉa mai, châm biếm"
+   ]
+  },
+  {
+   "en": "sarcastically",
+   "ipa": "/sɑːrˈkæstɪkli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách mỉa mai, châm biếm"
+   ]
+  },
+  {
+   "en": "sauna",
+   "ipa": "/ˈsɔːnə/",
+   "loai": "danh từ",
+   "vi": [
+    "phòng xông hơi (khô)",
+    "sự tắm hơi"
+   ]
+  },
+  {
+   "en": "scathing",
+   "ipa": "/ˈskeɪðɪŋ/",
+   "loai": "tính từ",
+   "vi": [
+    "gay gắt, cay độc (lời phê bình, chỉ trích)"
+   ]
+  },
+  {
+   "en": "scenario",
+   "ipa": "/sɪˈnerioʊ/",
+   "loai": "danh từ",
+   "vi": [
+    "tình huống, kịch bản (có thể xảy ra)"
+   ]
+  },
+  {
+   "en": "scoff",
+   "ipa": "/skɔːf/",
+   "loai": "động từ",
+   "vi": [
+    "chế giễu, coi thường (thường dùng scoff at)"
+   ]
+  },
+  {
+   "en": "scorn",
+   "ipa": "/skɔːrn/",
+   "loai": "danh từ",
+   "vi": [
+    "sự khinh bỉ, sự coi thường"
+   ]
+  },
+  {
+   "en": "scornful",
+   "ipa": "/ˈskɔːrnfəl/",
+   "loai": "tính từ",
+   "vi": [
+    "khinh bỉ, khinh miệt"
+   ]
+  },
+  {
+   "en": "scornfully",
+   "ipa": "/ˈskɔːrnfəli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách khinh bỉ, khinh miệt"
+   ]
+  },
+  {
+   "en": "screenplay",
+   "ipa": "/ˈskriːnˌpleɪ/",
+   "loai": "danh từ",
+   "vi": [
+    "kịch bản phim"
+   ]
+  },
+  {
+   "en": "screenwriter",
+   "ipa": "/ˈskriːnˌraɪtər/",
+   "loai": "danh từ",
+   "vi": [
+    "nhà biên kịch (phim, truyền hình)"
+   ]
+  },
+  {
+   "en": "scrutinize",
+   "ipa": "/ˈskruːtəˌnaɪz/",
+   "loai": "động từ",
+   "vi": [
+    "xem xét kỹ lưỡng, soi xét"
+   ]
+  },
+  {
+   "en": "scrutiny",
+   "ipa": "/ˈskruːtəni/",
+   "loai": "danh từ",
+   "vi": [
+    "sự xem xét kỹ lưỡng, sự giám sát chặt chẽ"
+   ]
+  },
+  {
+   "en": "sedate",
+   "ipa": "/sɪˈdeɪt/",
+   "loai": "động từ, tính từ",
+   "vi": [
+    "cho dùng thuốc an thần",
+    "(tính từ) điềm tĩnh, chậm rãi, từ tốn"
+   ]
+  },
+  {
+   "en": "sedately",
+   "ipa": "/sɪˈdeɪtli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách điềm tĩnh, chậm rãi, từ tốn"
+   ]
+  },
+  {
+   "en": "sedentary",
+   "ipa": "/ˈsedənˌteri/",
+   "loai": "tính từ",
+   "vi": [
+    "ít vận động (lối sống, công việc)"
+   ]
+  },
+  {
+   "en": "seedling",
+   "ipa": "/ˈsiːdlɪŋ/",
+   "loai": "danh từ",
+   "vi": [
+    "cây con, cây giống (mới mọc từ hạt)"
+   ]
+  },
+  {
+   "en": "self-conscious",
+   "ipa": "/selfˈkɑːnʃəs/",
+   "loai": "tính từ",
+   "vi": [
+    "ngại ngùng, mất tự nhiên (vì lo người khác để ý mình)",
+    "tự ti (về một điểm của bản thân)"
+   ]
+  },
+  {
+   "en": "self-worth",
+   "ipa": "/ˌselfˈwɜːrθ/",
+   "loai": "danh từ",
+   "vi": [
+    "giá trị bản thân, lòng tự trọng"
+   ]
+  },
+  {
+   "en": "sentient",
+   "ipa": "/ˈsenʃənt/",
+   "loai": "tính từ",
+   "vi": [
+    "có tri giác, có cảm giác"
+   ]
+  },
+  {
+   "en": "sentiment",
+   "ipa": "/ˈsentəmənt/",
+   "loai": "danh từ",
+   "vi": [
+    "quan điểm, ý kiến (mang màu sắc cảm xúc)",
+    "tình cảm, cảm xúc",
+    "sự đa cảm, ủy mị"
+   ]
+  },
+  {
+   "en": "sentimental",
+   "ipa": "/ˌsentəˈmentəl/",
+   "loai": "tính từ",
+   "vi": [
+    "đa cảm, ủy mị",
+    "(giá trị) tinh thần, mang tính kỷ niệm"
+   ]
+  },
+  {
+   "en": "sentimentally",
+   "ipa": "/ˌsentəˈmentəli/",
+   "loai": "trạng từ",
+   "vi": [
+    "về mặt tình cảm",
+    "một cách đa cảm, ủy mị"
+   ]
+  },
+  {
+   "en": "sequel",
+   "ipa": "/ˈsiːkwəl/",
+   "loai": "danh từ",
+   "vi": [
+    "phần tiếp theo (phim, sách, trò chơi)"
+   ]
+  },
+  {
+   "en": "settee",
+   "ipa": "/seˈtiː/",
+   "loai": "danh từ",
+   "vi": [
+    "ghế sofa dài, ghế trường kỷ"
+   ],
+   "anhAnh": "sofa, couch"
+  },
+  {
+   "en": "shambles",
+   "ipa": "/ˈʃæmbəlz/",
+   "loai": "danh từ",
+   "vi": [
+    "tình trạng hỗn độn, bừa bộn, lộn xộn"
+   ]
+  },
+  {
+   "en": "shortlist",
+   "ipa": "/ˈʃɔːrtlɪst/",
+   "loai": "danh từ, động từ",
+   "vi": [
+    "danh sách rút gọn (ứng viên được chọn vào vòng sau)",
+    "(động từ) đưa vào danh sách rút gọn"
+   ]
+  },
+  {
+   "en": "showy",
+   "ipa": "/ˈʃoʊi/",
+   "loai": "tính từ",
+   "vi": [
+    "phô trương, sặc sỡ, lòe loẹt"
+   ]
+  },
+  {
+   "en": "silhouette",
+   "ipa": "/ˌsɪləˈwet/",
+   "loai": "danh từ",
+   "vi": [
+    "hình bóng, bóng đen (in trên nền sáng)",
+    "dáng, đường nét (cơ thể, quần áo)"
+   ]
+  },
+  {
+   "en": "simplicity",
+   "ipa": "/sɪmˈplɪsəti/",
+   "loai": "danh từ",
+   "vi": [
+    "sự đơn giản, tính giản dị"
+   ]
+  },
+  {
+   "en": "sketchbook",
+   "ipa": "/ˈsketʃˌbʊk/",
+   "loai": "danh từ",
+   "vi": [
+    "sổ vẽ, sổ phác thảo"
+   ]
+  },
+  {
+   "en": "slack",
+   "ipa": "/slæk/",
+   "loai": "tính từ, động từ, danh từ",
+   "vi": [
+    "lỏng, chùng (dây); (kinh doanh) ế ẩm, chậm",
+    "lơ là, làm việc chểnh mảng (slack off)",
+    "(danh từ) sự nới tay, khoan dung (cut someone some slack)"
+   ]
+  },
+  {
+   "en": "slackly",
+   "ipa": "/ˈslækli/",
+   "loai": "trạng từ",
+   "vi": [
+    "lỏng lẻo, chùng xuống",
+    "một cách uể oải, lơ là"
+   ]
+  },
+  {
+   "en": "slob",
+   "ipa": "/slɑːb/",
+   "loai": "danh từ",
+   "vi": [
+    "người luộm thuộm, lôi thôi, bừa bộn"
+   ]
+  },
+  {
+   "en": "smug",
+   "ipa": "/smʌɡ/",
+   "loai": "tính từ",
+   "vi": [
+    "tự mãn, vênh váo"
+   ]
+  },
+  {
+   "en": "smugly",
+   "ipa": "/ˈsmʌɡli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách tự mãn, vênh váo"
+   ]
+  },
+  {
+   "en": "snail",
+   "ipa": "/sneɪl/",
+   "loai": "danh từ",
+   "vi": [
+    "con ốc sên"
+   ]
+  },
+  {
+   "en": "snooze",
+   "ipa": "/snuːz/",
+   "loai": "động từ",
+   "vi": [
+    "chợp mắt, ngủ một giấc ngắn",
+    "bấm báo thức lại (nút snooze trên điện thoại, đồng hồ)"
+   ]
+  },
+  {
+   "en": "socialization",
+   "ipa": "/ˌsoʊʃəlɪˈzeɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự xã hội hóa (quá trình học cách sống hòa nhập với xã hội)",
+    "sự giao lưu, hòa nhập với mọi người"
+   ]
+  },
+  {
+   "en": "somber",
+   "ipa": "/ˈsɑːmbər/",
+   "loai": "tính từ",
+   "vi": [
+    "u ám, ảm đạm",
+    "nghiêm trang, trầm buồn (không khí, tâm trạng)",
+    "(màu sắc) tối, trầm"
+   ]
+  },
+  {
+   "en": "somberly",
+   "ipa": "/ˈsɑːmbərli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách trầm buồn, nghiêm trang"
+   ]
+  },
+  {
+   "en": "somersault",
+   "ipa": "/ˈsʌmərˌsɔːlt/",
+   "loai": "danh từ, động từ",
+   "vi": [
+    "cú lộn nhào, cú nhào lộn",
+    "(động từ) lộn nhào"
+   ]
+  },
+  {
+   "en": "spacious",
+   "ipa": "/ˈspeɪʃəs/",
+   "loai": "tính từ",
+   "vi": [
+    "rộng rãi"
+   ]
+  },
+  {
+   "en": "spartan",
+   "ipa": "/ˈspɑːrtən/",
+   "loai": "tính từ",
+   "vi": [
+    "đơn sơ, giản dị tối đa (không có tiện nghi)",
+    "khắc khổ, kham khổ"
+   ]
+  },
+  {
+   "en": "specification",
+   "ipa": "/ˌspesɪfɪˈkeɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "thông số kỹ thuật (thường dùng số nhiều)",
+    "bản mô tả yêu cầu chi tiết, bản đặc tả"
+   ]
+  },
+  {
+   "en": "specimen",
+   "ipa": "/ˈspesəmən/",
+   "loai": "danh từ",
+   "vi": [
+    "mẫu (để xét nghiệm, kiểm tra)",
+    "mẫu vật, tiêu bản (để nghiên cứu)"
+   ]
+  },
+  {
+   "en": "speculate",
+   "ipa": "/ˈspekjəˌleɪt/",
+   "loai": "động từ",
+   "vi": [
+    "suy đoán, phỏng đoán",
+    "đầu cơ (tài chính)"
+   ]
+  },
+  {
+   "en": "speculation",
+   "ipa": "/ˌspekjəˈleɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự suy đoán, lời đồn đoán",
+    "sự đầu cơ"
+   ]
+  },
+  {
+   "en": "speculative",
+   "ipa": "/ˈspekjələtɪv/",
+   "loai": "tính từ",
+   "vi": [
+    "mang tính suy đoán, phỏng đoán",
+    "(đầu tư) mang tính đầu cơ, nhiều rủi ro"
+   ]
+  },
+  {
+   "en": "sponsorship",
+   "ipa": "/ˈspɑːnsərˌʃɪp/",
+   "loai": "danh từ",
+   "vi": [
+    "sự tài trợ",
+    "khoản tài trợ"
+   ]
+  },
+  {
+   "en": "spontaneous",
+   "ipa": "/spɑːnˈteɪniəs/",
+   "loai": "tính từ",
+   "vi": [
+    "tự phát, tự nhiên (không chuẩn bị trước)",
+    "(tính cách) ngẫu hứng, thích làm theo cảm hứng"
+   ]
+  },
+  {
+   "en": "spontaneously",
+   "ipa": "/spɑːnˈteɪniəsli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách tự phát, tự nhiên, ngẫu hứng"
+   ]
+  },
+  {
+   "en": "sprawl",
+   "ipa": "/sprɔːl/",
+   "loai": "động từ, danh từ",
+   "vi": [
+    "nằm dài, nằm ườn (tay chân dang ra)",
+    "(thành phố) lan rộng, phát triển tràn lan",
+    "(danh từ) sự lan rộng tràn lan (urban sprawl)"
+   ]
+  },
+  {
+   "en": "sprout",
+   "ipa": "/spraʊt/",
+   "loai": "động từ, danh từ",
+   "vi": [
+    "nảy mầm, đâm chồi",
+    "(danh từ) mầm, chồi non",
+    "mọc lên nhanh, xuất hiện nhiều (sprout up)"
+   ]
+  },
+  {
+   "en": "squander",
+   "ipa": "/ˈskwɑːndər/",
+   "loai": "động từ",
+   "vi": [
+    "phung phí, lãng phí (tiền, thời gian, cơ hội)"
+   ]
+  },
+  {
+   "en": "staccato",
+   "ipa": "/stəˈkɑːˌtoʊ/",
+   "loai": "tính từ, trạng từ",
+   "vi": [
+    "(âm nhạc) ngắt âm, nảy từng nốt",
+    "(âm thanh, lời nói) ngắt quãng, dồn dập từng tiếng"
+   ]
+  },
+  {
+   "en": "staggering",
+   "ipa": "/ˈstæɡərɪŋ/",
+   "loai": "tính từ",
+   "vi": [
+    "đáng kinh ngạc, choáng váng (về số lượng, mức độ)"
+   ]
+  },
+  {
+   "en": "stamina",
+   "ipa": "/ˈstæmənə/",
+   "loai": "danh từ",
+   "vi": [
+    "sức bền, sức chịu đựng"
+   ]
+  },
+  {
+   "en": "staple",
+   "ipa": "/ˈsteɪpəl/",
+   "loai": "danh từ",
+   "vi": [
+    "thứ thiết yếu, lương thực chính (dùng hằng ngày)",
+    "ghim bấm (giấy)"
+   ]
+  },
+  {
+   "en": "startling",
+   "ipa": "/ˈstɑːrtlɪŋ/",
+   "loai": "tính từ",
+   "vi": [
+    "gây giật mình, đáng ngạc nhiên"
+   ]
+  },
+  {
+   "en": "startlingly",
+   "ipa": "/ˈstɑːrtlɪŋli/",
+   "loai": "trạng từ",
+   "vi": [
+    "đến mức đáng ngạc nhiên, bất ngờ"
+   ]
+  },
+  {
+   "en": "stately",
+   "ipa": "/ˈsteɪtli/",
+   "loai": "tính từ",
+   "vi": [
+    "trang nghiêm, uy nghi, bệ vệ"
+   ]
+  },
+  {
+   "en": "stiffen",
+   "ipa": "/ˈstɪfən/",
+   "loai": "động từ",
+   "vi": [
+    "cứng người lại, đơ ra (vì sợ, căng thẳng)",
+    "làm cứng, làm chắc thêm",
+    "(quyết tâm, sự phản đối) mạnh thêm"
+   ]
+  },
+  {
+   "en": "stimuli",
+   "ipa": "/ˈstɪmjəˌlaɪ/",
+   "loai": "danh từ",
+   "vi": [
+    "các tác nhân kích thích"
+   ]
+  },
+  {
+   "en": "stoke",
+   "ipa": "/stoʊk/",
+   "loai": "động từ",
+   "vi": [
+    "cho thêm nhiên liệu, cời (lửa, lò)",
+    "khơi dậy, thổi bùng (cảm xúc, nỗi lo)"
+   ]
+  },
+  {
+   "en": "strap",
+   "ipa": "/stræp/",
+   "loai": "danh từ, động từ",
+   "vi": [
+    "dây đeo, quai, dây đai",
+    "(động từ) buộc chặt, cài dây (bằng dây đai)"
+   ]
+  },
+  {
+   "en": "strapping",
+   "ipa": "/ˈstræpɪŋ/",
+   "loai": "tính từ",
+   "vi": [
+    "(người) cao to, vạm vỡ"
+   ]
+  },
+  {
+   "en": "stray",
+   "ipa": "/streɪ/",
+   "loai": "tính từ, động từ, danh từ",
+   "vi": [
+    "(động vật) đi lạc, hoang",
+    "đi lạc, lạc khỏi (đường, chủ đề)",
+    "(danh từ) con vật đi lạc"
+   ]
+  },
+  {
+   "en": "stressfully",
+   "ipa": "/ˈstresfəli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách căng thẳng"
+   ]
+  },
+  {
+   "en": "stretching",
+   "ipa": "/ˈstretʃɪŋ/",
+   "loai": "danh từ",
+   "vi": [
+    "sự giãn cơ, các động tác kéo giãn (thể dục)"
+   ]
+  },
+  {
+   "en": "structurally",
+   "ipa": "/ˈstrʌktʃərəli/",
+   "loai": "trạng từ",
+   "vi": [
+    "về mặt kết cấu, cấu trúc"
+   ]
+  },
+  {
+   "en": "stuffily",
+   "ipa": "/ˈstʌfɪli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách cứng nhắc, kiểu cách",
+    "một cách ngột ngạt, bí bách"
+   ]
+  },
+  {
+   "en": "stuffiness",
+   "ipa": "/ˈstʌfinəs/",
+   "loai": "danh từ",
+   "vi": [
+    "sự ngột ngạt, bí hơi",
+    "sự nghẹt mũi",
+    "sự cứng nhắc, kiểu cách"
+   ]
+  },
+  {
+   "en": "stuffy",
+   "ipa": "/ˈstʌfi/",
+   "loai": "tính từ",
+   "vi": [
+    "ngột ngạt, bí hơi (phòng)",
+    "nghẹt (mũi)",
+    "cứng nhắc, kiểu cách, trịnh trọng"
+   ]
+  },
+  {
+   "en": "stylistic",
+   "ipa": "/staɪˈlɪstɪk/",
+   "loai": "tính từ",
+   "vi": [
+    "(thuộc) văn phong, phong cách"
+   ]
+  },
+  {
+   "en": "stylistically",
+   "ipa": "/staɪˈlɪstɪkli/",
+   "loai": "trạng từ",
+   "vi": [
+    "về mặt văn phong, phong cách"
+   ]
+  },
+  {
+   "en": "subordinate",
+   "ipa": "/səˈbɔːrdənət/",
+   "loai": "danh từ",
+   "vi": [
+    "cấp dưới, người dưới quyền",
+    "(tính từ) phụ, thứ yếu, ở cấp thấp hơn"
+   ]
+  },
+  {
+   "en": "substantially",
+   "ipa": "/səbˈstænʃəli/",
+   "loai": "trạng từ",
+   "vi": [
+    "đáng kể, nhiều",
+    "về cơ bản, phần lớn"
+   ]
+  },
+  {
+   "en": "subtly",
+   "ipa": "/ˈsʌtəli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách tinh tế, khéo léo",
+    "một cách khó nhận ra, nhẹ nhàng"
+   ]
+  },
+  {
+   "en": "suburban",
+   "ipa": "/səˈbɜːrbən/",
+   "loai": "tính từ",
+   "vi": [
+    "(thuộc) ngoại ô"
+   ]
+  },
+  {
+   "en": "suburbia",
+   "ipa": "/səˈbɜːrbiə/",
+   "loai": "danh từ",
+   "vi": [
+    "vùng ngoại ô (và lối sống ở đó)"
+   ]
+  },
+  {
+   "en": "succession",
+   "ipa": "/səkˈseʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự liên tiếp, chuỗi liên tiếp",
+    "sự kế nhiệm, kế vị"
+   ]
+  },
+  {
+   "en": "succulent",
+   "ipa": "/ˈsʌkjəlɪnt/",
+   "loai": "tính từ, danh từ",
+   "vi": [
+    "(thức ăn) mọng nước, ngon ngọt",
+    "(danh từ) cây mọng nước (sen đá, xương rồng...)"
+   ]
+  },
+  {
+   "en": "succulently",
+   "ipa": "/ˈsʌkjələntli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách mọng nước, ngon ngọt"
+   ]
+  },
+  {
+   "en": "suds",
+   "ipa": "/sʌdz/",
+   "loai": "danh từ",
+   "vi": [
+    "bọt xà phòng"
+   ]
+  },
+  {
+   "en": "suffice",
+   "ipa": "/səˈfaɪs/",
+   "loai": "động từ",
+   "vi": [
+    "đủ, đáp ứng đủ (trang trọng)"
+   ]
+  },
+  {
+   "en": "suitor",
+   "ipa": "/ˈsuːtər/",
+   "loai": "danh từ",
+   "vi": [
+    "người theo đuổi, người cầu hôn (cách nói cũ)",
+    "bên muốn mua lại (một công ty)"
+   ]
+  },
+  {
+   "en": "superficial",
+   "ipa": "/ˌsuːpərˈfɪʃəl/",
+   "loai": "tính từ",
+   "vi": [
+    "hời hợt, nông cạn",
+    "ở bề ngoài, bề mặt, không sâu (vết thương, thay đổi)"
+   ]
+  },
+  {
+   "en": "superficially",
+   "ipa": "/ˌsuːpərˈfɪʃəli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách hời hợt, qua loa",
+    "bề ngoài, thoạt nhìn"
+   ]
+  },
+  {
+   "en": "supple",
+   "ipa": "/ˈsʌpəl/",
+   "loai": "tính từ",
+   "vi": [
+    "dẻo dai, mềm dẻo (cơ thể)",
+    "mềm mại (da, chất liệu)"
+   ]
+  },
+  {
+   "en": "suspension",
+   "ipa": "/səˈspenʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự đình chỉ, tạm ngừng (công việc, học tập, dịch vụ)",
+    "hệ thống treo (xe)",
+    "sự treo"
+   ]
+  },
+  {
+   "en": "sustainable",
+   "ipa": "/səˈsteɪnəbəl/",
+   "loai": "tính từ",
+   "vi": [
+    "bền vững (không hại môi trường, có thể duy trì lâu dài)"
+   ]
+  },
+  {
+   "en": "sustainably",
+   "ipa": "/səˈsteɪnəbli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách bền vững"
+   ]
+  },
+  {
+   "en": "swap",
+   "ipa": "/swɑːp/",
+   "loai": "động từ, danh từ",
+   "vi": [
+    "đổi, trao đổi",
+    "(danh từ) sự đổi chác, trao đổi"
+   ]
+  },
+  {
+   "en": "symptomatic",
+   "ipa": "/ˌsɪmptəˈmætɪk/",
+   "loai": "tính từ",
+   "vi": [
+    "có triệu chứng (bệnh)",
+    "là dấu hiệu của (một vấn đề lớn hơn)"
+   ]
+  },
+  {
+   "en": "synopsis",
+   "ipa": "/sɪˈnɑːpsɪs/",
+   "loai": "danh từ",
+   "vi": [
+    "bản tóm tắt (nội dung phim, sách)"
+   ]
+  },
+  {
+   "en": "synthetic",
+   "ipa": "/sɪnˈθetɪk/",
+   "loai": "tính từ",
+   "vi": [
+    "tổng hợp, nhân tạo"
+   ]
+  },
+  {
+   "en": "synthetically",
+   "ipa": "/sɪnˈθetɪkli/",
+   "loai": "trạng từ",
+   "vi": [
+    "bằng phương pháp tổng hợp, nhân tạo"
+   ]
+  },
+  {
+   "en": "tact",
+   "ipa": "/tækt/",
+   "loai": "danh từ",
+   "vi": [
+    "sự khéo léo, tế nhị (trong cách cư xử, ăn nói)"
+   ]
+  },
+  {
+   "en": "tactful",
+   "ipa": "/ˈtæktfəl/",
+   "loai": "tính từ",
+   "vi": [
+    "khéo léo, tế nhị"
+   ]
+  },
+  {
+   "en": "tactfully",
+   "ipa": "/ˈtæktfəli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách khéo léo, tế nhị"
+   ]
+  },
+  {
+   "en": "tailor",
+   "ipa": "/ˈteɪlər/",
+   "loai": "danh từ, động từ",
+   "vi": [
+    "thợ may (may đo)",
+    "(động từ) điều chỉnh cho phù hợp, thiết kế riêng (tailor something to)"
+   ]
+  },
+  {
+   "en": "tangle",
+   "ipa": "/ˈtæŋɡəl/",
+   "loai": "động từ, danh từ",
+   "vi": [
+    "làm rối, bị rối (dây, tóc)",
+    "(danh từ) mớ rối, tình trạng rối rắm"
+   ]
+  },
+  {
+   "en": "tangled",
+   "ipa": "/ˈtæŋɡəld/",
+   "loai": "tính từ",
+   "vi": [
+    "rối (dây, tóc)",
+    "rắc rối, phức tạp"
+   ]
+  },
+  {
+   "en": "tantamount",
+   "ipa": "/ˈtæntəˌmaʊnt/",
+   "loai": "tính từ",
+   "vi": [
+    "tương đương với, chẳng khác gì (tantamount to, thường chỉ điều không tốt)"
+   ]
+  },
+  {
+   "en": "tantrum",
+   "ipa": "/ˈtæntrəm/",
+   "loai": "danh từ",
+   "vi": [
+    "cơn ăn vạ, cơn giận dỗi (nhất là của trẻ con)"
+   ]
+  },
+  {
+   "en": "tastebud",
+   "ipa": "/ˈteɪstbʌd/",
+   "loai": "danh từ",
+   "vi": [
+    "nụ vị giác"
+   ]
+  },
+  {
+   "en": "taut",
+   "ipa": "/tɔːt/",
+   "loai": "tính từ",
+   "vi": [
+    "căng (dây, da)",
+    "căng thẳng (nét mặt, thần kinh)",
+    "(văn, phim) chặt chẽ, súc tích"
+   ]
+  },
+  {
+   "en": "tautly",
+   "ipa": "/ˈtɔːtli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách căng, căng thẳng"
+   ]
+  },
+  {
+   "en": "tedious",
+   "ipa": "/ˈtiːdiəs/",
+   "loai": "tính từ",
+   "vi": [
+    "tẻ nhạt, nhàm chán (vì dài, lặp đi lặp lại)"
+   ]
+  },
+  {
+   "en": "tediously",
+   "ipa": "/ˈtiːdiəsli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách tẻ nhạt, nhàm chán"
+   ]
+  },
+  {
+   "en": "tedium",
+   "ipa": "/ˈtiːdiəm/",
+   "loai": "danh từ",
+   "vi": [
+    "sự nhàm chán, sự tẻ nhạt"
+   ]
+  },
+  {
+   "en": "telltale",
+   "ipa": "/ˈtelˌteɪl/",
+   "loai": "tính từ",
+   "vi": [
+    "để lộ ra, cho thấy rõ (dấu hiệu)"
+   ]
+  },
+  {
+   "en": "temperament",
+   "ipa": "/ˈtemprəmənt/",
+   "loai": "danh từ",
+   "vi": [
+    "tính khí, tính tình"
+   ]
+  },
+  {
+   "en": "temperamental",
+   "ipa": "/ˌtemprəˈmentəl/",
+   "loai": "tính từ",
+   "vi": [
+    "(tính khí) thất thường, dễ nổi nóng",
+    "(máy móc) chập chờn, lúc chạy lúc không"
+   ]
+  },
+  {
+   "en": "temperamentally",
+   "ipa": "/ˌtemprəˈmentəli/",
+   "loai": "trạng từ",
+   "vi": [
+    "về mặt tính khí, tính cách"
+   ]
+  },
+  {
+   "en": "terrain",
+   "ipa": "/təˈreɪn/",
+   "loai": "danh từ",
+   "vi": [
+    "địa hình"
+   ]
+  },
+  {
+   "en": "testament",
+   "ipa": "/ˈtestəmənt/",
+   "loai": "danh từ",
+   "vi": [
+    "minh chứng, bằng chứng (cho điều gì)",
+    "di chúc (last will and testament)"
+   ]
+  },
+  {
+   "en": "thereby",
+   "ipa": "/ˌðerˈbaɪ/",
+   "loai": "trạng từ",
+   "vi": [
+    "nhờ đó, bằng cách đó, do đó (trang trọng)"
+   ]
+  },
+  {
+   "en": "timid",
+   "ipa": "/ˈtɪmɪd/",
+   "loai": "tính từ",
+   "vi": [
+    "rụt rè, nhút nhát"
+   ]
+  },
+  {
+   "en": "tinker",
+   "ipa": "/ˈtɪŋkər/",
+   "loai": "động từ",
+   "vi": [
+    "mày mò sửa, vọc (máy móc)",
+    "chỉnh sửa lặt vặt (tinker with)"
+   ]
+  },
+  {
+   "en": "torment",
+   "ipa": "/ˈtɔːrˌment/",
+   "loai": "động từ, danh từ",
+   "vi": [
+    "dằn vặt, giày vò",
+    "(danh từ) nỗi đau khổ, sự dằn vặt"
+   ]
+  },
+  {
+   "en": "torturous",
+   "ipa": "/ˈtɔːrtʃərəs/",
+   "loai": "tính từ",
+   "vi": [
+    "đau đớn, khổ sở như cực hình"
+   ]
+  },
+  {
+   "en": "toughness",
+   "ipa": "/ˈtʌfnəs/",
+   "loai": "danh từ",
+   "vi": [
+    "sự cứng rắn, kiên cường",
+    "độ bền, độ dai (vật liệu, thịt)"
+   ]
+  },
+  {
+   "en": "tract",
+   "ipa": "/trækt/",
+   "loai": "danh từ",
+   "vi": [
+    "(cơ thể) đường, ống (tiêu hóa, hô hấp)",
+    "vùng, dải đất rộng"
+   ]
+  },
+  {
+   "en": "trampoline",
+   "ipa": "/ˌtræmpəˈliːn/",
+   "loai": "danh từ",
+   "vi": [
+    "tấm bạt nhún, bạt lò xo"
+   ]
+  },
+  {
+   "en": "tranquil",
+   "ipa": "/ˈtræŋkwəl/",
+   "loai": "tính từ",
+   "vi": [
+    "yên tĩnh, thanh bình"
+   ]
+  },
+  {
+   "en": "tranquility",
+   "ipa": "/træŋˈkwɪlɪti/",
+   "loai": "danh từ",
+   "vi": [
+    "sự yên tĩnh, thanh bình"
+   ]
+  },
+  {
+   "en": "transatlantic",
+   "ipa": "/ˌtrænzətˈlæntɪk/",
+   "loai": "tính từ",
+   "vi": [
+    "xuyên Đại Tây Dương",
+    "(giữa) châu Âu và Bắc Mỹ"
+   ]
+  },
+  {
+   "en": "transfix",
+   "ipa": "/trænsˈfɪks/",
+   "loai": "động từ",
+   "vi": [
+    "làm sững sờ, khiến đứng chết lặng (vì ngạc nhiên, say mê, sợ hãi)"
+   ]
+  },
+  {
+   "en": "transit",
+   "ipa": "/ˈtrænzɪt/",
+   "loai": "danh từ",
+   "vi": [
+    "sự vận chuyển, quá trình chuyên chở",
+    "(sân bay) quá cảnh",
+    "phương tiện giao thông công cộng (public transit, Mỹ)"
+   ]
+  },
+  {
+   "en": "trauma",
+   "ipa": "/ˈtrɔːmə/",
+   "loai": "danh từ",
+   "vi": [
+    "sang chấn, chấn thương tâm lý",
+    "(y học) chấn thương (cơ thể)"
+   ]
+  },
+  {
+   "en": "traumatic",
+   "ipa": "/trɔːˈmætɪk/",
+   "loai": "tính từ",
+   "vi": [
+    "gây sang chấn, gây đau buồn, kinh hoàng"
+   ]
+  },
+  {
+   "en": "trying",
+   "ipa": "/ˈtraɪɪŋ/",
+   "loai": "tính từ",
+   "vi": [
+    "mệt mỏi, khó khăn, thử thách sự kiên nhẫn"
+   ]
+  },
+  {
+   "en": "turmoil",
+   "ipa": "/ˈtɜːrˌmɔɪl/",
+   "loai": "danh từ",
+   "vi": [
+    "sự hỗn loạn, rối ren",
+    "(cảm xúc) sự xáo trộn, rối bời"
+   ]
+  },
+  {
+   "en": "turn to",
+   "ipa": "/tɜːrn tuː/",
+   "loai": "cụm động từ",
+   "vi": [
+    "tìm đến, nhờ cậy (ai để được giúp đỡ)",
+    "chuyển sang (chủ đề, trang sách, việc khác)"
+   ]
+  },
+  {
+   "en": "twitch",
+   "ipa": "/twɪtʃ/",
+   "loai": "động từ, danh từ",
+   "vi": [
+    "giật giật, co giật nhẹ (cơ, mí mắt)",
+    "(danh từ) cái giật, sự co giật"
+   ]
+  },
+  {
+   "en": "tycoon",
+   "ipa": "/taɪˈkuːn/",
+   "loai": "danh từ",
+   "vi": [
+    "ông trùm (kinh doanh), đại gia"
+   ]
+  },
+  {
+   "en": "unassisted",
+   "ipa": "/ˌʌnəˈsɪstɪd/",
+   "loai": "tính từ",
+   "vi": [
+    "không cần trợ giúp, tự mình làm"
+   ]
+  },
+  {
+   "en": "unconventional",
+   "ipa": "/ˌʌnkənˈvenʃənəl/",
+   "loai": "tính từ",
+   "vi": [
+    "khác thường, không theo lối thông thường"
+   ]
+  },
+  {
+   "en": "unconvincing",
+   "ipa": "/ˌʌnkənˈvɪnsɪŋ/",
+   "loai": "tính từ",
+   "vi": [
+    "không thuyết phục"
+   ]
+  },
+  {
+   "en": "unconvincingly",
+   "ipa": "/ˌʌnkənˈvɪnsɪŋli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách thiếu thuyết phục, gượng gạo"
+   ]
+  },
+  {
+   "en": "undaunted",
+   "ipa": "/ənˈdɔːntɪd/",
+   "loai": "tính từ",
+   "vi": [
+    "không nản lòng, không nao núng"
+   ]
+  },
+  {
+   "en": "unenviable",
+   "ipa": "/ʌnˈenviəbəl/",
+   "loai": "tính từ",
+   "vi": [
+    "chẳng ai muốn, không đáng ghen tị (vì khó khăn, khó chịu)"
+   ]
+  },
+  {
+   "en": "unenviably",
+   "ipa": "/ʌnˈenviəbli/",
+   "loai": "trạng từ",
+   "vi": [
+    "đến mức chẳng ai muốn, khó khăn"
+   ]
+  },
+  {
+   "en": "uneventful",
+   "ipa": "/ˌʌniˈventfəl/",
+   "loai": "tính từ",
+   "vi": [
+    "bình lặng, không có gì đặc biệt xảy ra"
+   ]
+  },
+  {
+   "en": "uniformity",
+   "ipa": "/ˌjuːnəˈfɔːrməti/",
+   "loai": "danh từ",
+   "vi": [
+    "tính đồng nhất, sự đồng đều"
+   ]
+  },
+  {
+   "en": "uninspiring",
+   "ipa": "/ˌʌnɪnˈspaɪrɪŋ/",
+   "loai": "tính từ",
+   "vi": [
+    "tẻ nhạt, không gây hứng thú, không truyền cảm hứng"
+   ]
+  },
+  {
+   "en": "unison",
+   "ipa": "/ˈjuːnəsən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự đồng thanh, cùng một lúc (in unison)",
+    "sự nhất trí, đồng lòng"
+   ]
+  },
+  {
+   "en": "unmanageable",
+   "ipa": "/ənˈmænɪdʒəbəl/",
+   "loai": "tính từ",
+   "vi": [
+    "không kiểm soát nổi, quá sức xử lý",
+    "khó bảo, khó trị"
+   ]
+  },
+  {
+   "en": "unmanned",
+   "ipa": "/ənˈmænd/",
+   "loai": "tính từ",
+   "vi": [
+    "không người lái, không có người điều khiển",
+    "không có người trực"
+   ]
+  },
+  {
+   "en": "unmusical",
+   "ipa": "/ʌnˈmjuːzɪkəl/",
+   "loai": "tính từ",
+   "vi": [
+    "không có năng khiếu âm nhạc",
+    "(âm thanh) không êm tai, chói tai"
+   ]
+  },
+  {
+   "en": "unmusically",
+   "ipa": "/ʌnˈmjuːzɪkli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách không êm tai, thiếu nhạc tính"
+   ]
+  },
+  {
+   "en": "unoccupied",
+   "ipa": "/əˈnɑːkjəˌpaɪd/",
+   "loai": "tính từ",
+   "vi": [
+    "bỏ trống, không có người (nhà, phòng, ghế)"
+   ]
+  },
+  {
+   "en": "unplug",
+   "ipa": "/ənˈplʌɡ/",
+   "loai": "động từ",
+   "vi": [
+    "rút phích cắm, ngắt điện",
+    "(thân mật) tạm rời xa thiết bị điện tử để nghỉ ngơi"
+   ]
+  },
+  {
+   "en": "unreliably",
+   "ipa": "/ˌʌnrɪˈlaɪəbli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách không đáng tin cậy, thất thường"
+   ]
+  },
+  {
+   "en": "unsettle",
+   "ipa": "/ənˈsetəl/",
+   "loai": "động từ",
+   "vi": [
+    "làm bất an, làm lo lắng",
+    "làm xáo trộn"
+   ]
+  },
+  {
+   "en": "unsettling",
+   "ipa": "/ənˈsetəlɪŋ/",
+   "loai": "tính từ",
+   "vi": [
+    "gây bất an, khiến lo lắng"
+   ]
+  },
+  {
+   "en": "unsustainable",
+   "ipa": "/ˌʌnsəˈsteɪnəbəl/",
+   "loai": "tính từ",
+   "vi": [
+    "không bền vững, không thể duy trì lâu dài"
+   ]
+  },
+  {
+   "en": "unsustainably",
+   "ipa": "/ˌʌnsəˈsteɪnəbli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách không bền vững"
+   ]
+  },
+  {
+   "en": "untangle",
+   "ipa": "/ənˈtæŋɡəl/",
+   "loai": "động từ",
+   "vi": [
+    "gỡ rối (dây, tóc)",
+    "làm sáng tỏ, gỡ rối (vấn đề phức tạp)"
+   ]
+  },
+  {
+   "en": "untangled",
+   "ipa": "/ʌnˈtæŋɡəld/",
+   "loai": "tính từ",
+   "vi": [
+    "đã được gỡ rối, không còn rối"
+   ]
+  },
+  {
+   "en": "unwavering",
+   "ipa": "/ənˈweɪvərɪŋ/",
+   "loai": "tính từ",
+   "vi": [
+    "kiên định, không lay chuyển"
+   ]
+  },
+  {
+   "en": "unwaveringly",
+   "ipa": "/ʌnˈweɪvərɪŋli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách kiên định, không lay chuyển"
+   ]
+  },
+  {
+   "en": "upheaval",
+   "ipa": "/əpˈhiːvəl/",
+   "loai": "danh từ",
+   "vi": [
+    "sự biến động, xáo trộn lớn"
+   ]
+  },
+  {
+   "en": "utensil",
+   "ipa": "/juˈtensəl/",
+   "loai": "danh từ",
+   "vi": [
+    "dụng cụ (nhà bếp, ăn uống)"
+   ]
+  },
+  {
+   "en": "vegetation",
+   "ipa": "/ˌvedʒəˈteɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "thảm thực vật, cây cối"
+   ]
+  },
+  {
+   "en": "venerate",
+   "ipa": "/ˈvenəˌreɪt/",
+   "loai": "động từ",
+   "vi": [
+    "tôn kính, sùng kính"
+   ]
+  },
+  {
+   "en": "veneration",
+   "ipa": "/ˌvenəˈreɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự tôn kính, lòng sùng kính"
+   ]
+  },
+  {
+   "en": "ventilate",
+   "ipa": "/ˈventəˌleɪt/",
+   "loai": "động từ",
+   "vi": [
+    "làm thông gió, làm thông thoáng"
+   ]
+  },
+  {
+   "en": "ventilation",
+   "ipa": "/ˌventəˈleɪʃən/",
+   "loai": "danh từ",
+   "vi": [
+    "sự thông gió",
+    "hệ thống thông gió"
+   ]
+  },
+  {
+   "en": "verandah",
+   "ipa": "/vəˈrændə/",
+   "loai": "danh từ",
+   "vi": [
+    "hiên nhà, hàng hiên"
+   ]
+  },
+  {
+   "en": "verdict",
+   "ipa": "/ˈvɜːrdɪkt/",
+   "loai": "danh từ",
+   "vi": [
+    "phán quyết (của bồi thẩm đoàn, tòa án)",
+    "ý kiến, nhận định (sau khi xem xét)"
+   ]
+  },
+  {
+   "en": "versatile",
+   "ipa": "/ˈvɜːrsətəl/",
+   "loai": "tính từ",
+   "vi": [
+    "đa tài, đa năng (người)",
+    "đa dụng, dùng được nhiều cách (đồ vật)"
+   ]
+  },
+  {
+   "en": "versatility",
+   "ipa": "/ˌvɜːrsəˈtɪləti/",
+   "loai": "danh từ",
+   "vi": [
+    "tính linh hoạt, tính đa năng"
+   ]
+  },
+  {
+   "en": "vertical",
+   "ipa": "/ˈvɜːrtɪkəl/",
+   "loai": "tính từ",
+   "vi": [
+    "thẳng đứng, dọc"
+   ]
+  },
+  {
+   "en": "verve",
+   "ipa": "/vɜːrv/",
+   "loai": "danh từ",
+   "vi": [
+    "sự hăng hái, nhiệt huyết, sinh động"
+   ]
+  },
+  {
+   "en": "vicious",
+   "ipa": "/ˈvɪʃəs/",
+   "loai": "tính từ",
+   "vi": [
+    "hung dữ, tàn bạo",
+    "ác ý, độc địa (lời nói)"
+   ]
+  },
+  {
+   "en": "viciously",
+   "ipa": "/ˈvɪʃəsli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách hung dữ, tàn bạo",
+    "một cách ác ý, cay độc"
+   ]
+  },
+  {
+   "en": "victorious",
+   "ipa": "/vɪkˈtɔːriəs/",
+   "loai": "tính từ",
+   "vi": [
+    "chiến thắng, thắng lợi"
+   ]
+  },
+  {
+   "en": "victoriously",
+   "ipa": "/vɪkˈtɔːriəsli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách đắc thắng, trong niềm vui chiến thắng"
+   ]
+  },
+  {
+   "en": "violet",
+   "ipa": "/ˈvaɪəlɪt/",
+   "loai": "tính từ, danh từ",
+   "vi": [
+    "(màu) tím, tím nhạt",
+    "(danh từ) hoa violet, hoa vi-ô-lét"
+   ]
+  },
+  {
+   "en": "vitality",
+   "ipa": "/vaɪˈtæləti/",
+   "loai": "danh từ",
+   "vi": [
+    "sức sống, sinh lực",
+    "sự sôi nổi, sinh động"
+   ]
+  },
+  {
+   "en": "voluntarily",
+   "ipa": "/ˌvɑːlənˈterəli/",
+   "loai": "trạng từ",
+   "vi": [
+    "tự nguyện, tình nguyện"
+   ]
+  },
+  {
+   "en": "voracious",
+   "ipa": "/vɔːˈreɪʃəs/",
+   "loai": "tính từ",
+   "vi": [
+    "ham mê, ngấu nghiến (đọc sách, học hỏi)",
+    "phàm ăn, háu ăn"
+   ]
+  },
+  {
+   "en": "voraciously",
+   "ipa": "/vɔːˈreɪʃəsli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách ngấu nghiến, say mê"
+   ]
+  },
+  {
+   "en": "wares",
+   "ipa": "/werz/",
+   "loai": "danh từ",
+   "vi": [
+    "hàng hóa (bày bán, thường ở chợ, quầy hàng)"
+   ]
+  },
+  {
+   "en": "wary",
+   "ipa": "/ˈweri/",
+   "loai": "tính từ",
+   "vi": [
+    "thận trọng, cảnh giác (wary of)"
+   ]
+  },
+  {
+   "en": "washtub",
+   "ipa": "/ˈwɑːʃˌtʌb/",
+   "loai": "danh từ",
+   "vi": [
+    "chậu giặt, thùng giặt"
+   ]
+  },
+  {
+   "en": "waterfront",
+   "ipa": "/ˈwɔːtərˌfrʌnt/",
+   "loai": "danh từ",
+   "vi": [
+    "khu ven sông, ven biển (trong thành phố)"
+   ]
+  },
+  {
+   "en": "wayside",
+   "ipa": "/ˈweɪˌsaɪd/",
+   "loai": "danh từ",
+   "vi": [
+    "lề đường, ven đường"
+   ]
+  },
+  {
+   "en": "wicked",
+   "ipa": "/ˈwɪkəd/",
+   "loai": "tính từ",
+   "vi": [
+    "độc ác, xấu xa",
+    "tinh quái, tinh nghịch (nụ cười, khiếu hài hước)",
+    "(Mỹ, thân mật) cực kỳ, rất"
+   ]
+  },
+  {
+   "en": "wickedly",
+   "ipa": "/ˈwɪkɪdli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách tinh quái, tinh nghịch",
+    "một cách độc ác"
+   ]
+  },
+  {
+   "en": "withdrawn",
+   "ipa": "/wɪθˈdrɔːn/",
+   "loai": "tính từ",
+   "vi": [
+    "thu mình, khép kín, ít nói"
+   ]
+  },
+  {
+   "en": "wizened",
+   "ipa": "/ˈwaɪzənd/",
+   "loai": "tính từ",
+   "vi": [
+    "nhăn nheo, héo quắt (vì tuổi già, để lâu)"
+   ]
+  },
+  {
+   "en": "woo",
+   "ipa": "/wuː/",
+   "loai": "động từ",
+   "vi": [
+    "tán tỉnh, theo đuổi (cách nói cũ)",
+    "lôi kéo, chiêu dụ (khách hàng, nhà đầu tư, cử tri)"
+   ]
+  },
+  {
+   "en": "wooded",
+   "ipa": "/ˈwʊdɪd/",
+   "loai": "tính từ",
+   "vi": [
+    "có nhiều cây, rậm cây"
+   ]
+  },
+  {
+   "en": "wrangle",
+   "ipa": "/ˈræŋɡəl/",
+   "loai": "động từ, danh từ",
+   "vi": [
+    "cãi cọ, tranh cãi kéo dài",
+    "(danh từ) cuộc tranh chấp, cãi vã kéo dài"
+   ]
+  },
+  {
+   "en": "wrench",
+   "ipa": "/rentʃ/",
+   "loai": "động từ, danh từ",
+   "vi": [
+    "giật mạnh, vặn mạnh",
+    "làm trẹo, làm bong gân (cổ tay, vai)",
+    "(danh từ) cờ lê"
+   ]
+  },
+  {
+   "en": "wry",
+   "ipa": "/raɪ/",
+   "loai": "tính từ",
+   "vi": [
+    "(nụ cười, giọng) hóm hỉnh pha chút mỉa mai, gượng gạo"
+   ]
+  },
+  {
+   "en": "wryly",
+   "ipa": "/ˈraɪli/",
+   "loai": "trạng từ",
+   "vi": [
+    "một cách hóm hỉnh pha mỉa mai, gượng gạo"
+   ]
+  },
+  {
+   "en": "zany",
+   "ipa": "/ˈzeɪni/",
+   "loai": "tính từ",
+   "vi": [
+    "kỳ quặc, ngộ nghĩnh, vui nhộn kiểu tưng tửng"
+   ]
+  }
+ ]
+}
